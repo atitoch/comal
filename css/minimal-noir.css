@@ -1,0 +1,288 @@
+/* ==========================================================================
+   Minimal Noir — sistema visual minimalista (negro + champagne)
+   Origen: mockup del Dashboard de GymApp (dic 2026), descartado para GymApp
+   y guardado para reutilizar (p. ej. una app de cocina).
+   Vista de referencia: https://claude.ai/artifact/RinvbVZWcYCMxs29d4jeyf
+
+   Uso:
+   - CSS puro: importa este archivo y usa las variables --mn-* y las clases .mn-*.
+   - Tailwind v4: importa este archivo DESPUÉS de `@import "tailwindcss";`
+     y el bloque @theme crea utilidades (bg-ink, text-paper, border-line,
+     bg-accent, rounded-sharp, font-display…).
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&display=swap');
+
+:root {
+  /* --- Superficies (de más profunda a más elevada) --- */
+  --mn-ink:        #0a0a0a; /* fondo de página */
+  --mn-surface-1:  #0f0f0f; /* filas / listas */
+  --mn-surface-2:  #111111; /* tarjetas */
+  --mn-surface-3:  #141414; /* paneles, hover de filas: #151515 */
+  --mn-surface-active: #141210; /* fila seleccionada: negro con un toque cálido */
+
+  /* --- Líneas (bordes de 1px, nunca sombras de color) --- */
+  --mn-line-soft:  #1c1c1c; /* borde de filas */
+  --mn-line:       #1f1f1f; /* divisores, bordes de franjas */
+  --mn-line-strong:#2a2a2a; /* botones de icono, pastillas */
+  --mn-line-ctrl:  #333333; /* botón secundario */
+  --mn-line-hover: #3a3a3a; /* hover de filas/tarjetas */
+
+  /* --- Texto (contraste comprobado sobre #0a0a0a) --- */
+  --mn-text:          #f5f3ef; /* principal: blanco cálido  (~18:1) */
+  --mn-text-2:        #cfcfcf; /* botones secundarios        (~13:1) */
+  --mn-text-3:        #9a9a9a; /* secundario / descripciones (~7:1)  */
+  --mn-text-label:    #8f8f8f; /* etiquetas en mayúsculas    (~6:1)  */
+  --mn-text-muted:    #7d7d7d; /* metadatos                  (~4.8:1) */
+  --mn-text-faint:    #6f6f6f; /* unidades junto a números (solo ≥18px) */
+  --mn-text-index:    #5f5f5f; /* números de índice decorativos (01, 02…) */
+
+  /* --- Acento: champagne, usado con moderación ---
+     Solo para: acción principal, progreso, estado activo, enlaces. */
+  --mn-accent:        #c8a96a;
+  --mn-accent-hover:  #d6bb80; /* hover del botón principal */
+  --mn-accent-link-hover: #e0c88f;
+  --mn-on-accent:     #0a0a0a; /* texto sobre champagne */
+  /* Variantes probadas del acento: #b89565 (bronce), #d4c4a0 (arena), #e8e4dc (marfil) */
+
+  /* --- Semántica --- */
+  --mn-done:    var(--mn-accent); /* completado / aprobado */
+  --mn-pending: #8a8a8a;          /* pendiente: plata neutra, nunca amarillo */
+  --mn-error:   #f87171;          /* error: único color "fuera" de la paleta */
+
+  /* --- Geometría --- */
+  --mn-radius-sharp: 2px;  /* botones, filas, pastillas, tarjetas */
+  --mn-radius-round: 9999px; /* avatares y botón de perfil */
+  --mn-hairline: 1px;
+  --mn-control-h: 48px;    /* altura de botones */
+  --mn-icon-btn: 44px;     /* botón de icono (touch target mínimo) */
+  --mn-progress-h: 2px;    /* barras de progreso finas */
+
+  /* --- Tipografía --- */
+  --mn-font: 'Inter Tight', system-ui, sans-serif;
+  --mn-display-size: 52px;   /* 40px en móvil */
+  --mn-display-weight: 300;  /* la palabra clave en 500 */
+  --mn-display-tracking: -0.02em;
+  --mn-display-leading: 1.05;
+  --mn-h2-size: 24px;  --mn-h2-weight: 400; --mn-h2-tracking: -0.01em;
+  --mn-stat-size: 44px; --mn-stat-weight: 300; /* números grandes, tabulares */
+  --mn-body-size: 16px;
+  --mn-label-size: 11px; --mn-label-weight: 500; --mn-label-tracking: 0.2em; /* MAYÚSCULAS */
+  --mn-eyebrow-tracking: 0.24em; /* fecha/encabezado pequeño en champagne */
+  --mn-wordmark-size: 13px; --mn-wordmark-weight: 600; --mn-wordmark-tracking: 0.32em;
+
+  /* --- Espaciado --- */
+  --mn-page-max: 1120px;
+  --mn-page-pad-x: 40px;  /* 24px en móvil */
+  --mn-page-pad-top: 64px; /* 40px en móvil */
+  --mn-section-gap: 72px;
+  --mn-row-pad: 22px 28px;
+  --mn-card-pad: 28px 28px 32px; /* 20px en móvil */
+
+  /* --- Movimiento: lento y contenido --- */
+  --mn-ease: cubic-bezier(0.23, 1, 0.32, 1);
+  --mn-dur-hover: 200ms;   /* filas: 250ms */
+  --mn-dur-enter: 700ms;
+  --mn-enter-offset: 10px;
+  --mn-stagger: 80ms;      /* retraso entre bloques al entrar */
+  --mn-press-scale: 0.97;
+}
+
+/* --- Tailwind v4 (ignorado si no usas Tailwind) --- */
+@theme {
+  --font-display: 'Inter Tight', system-ui, sans-serif;
+  --color-ink: #0a0a0a;
+  --color-surface-1: #0f0f0f;
+  --color-surface-2: #111111;
+  --color-surface-3: #141414;
+  --color-line: #1f1f1f;
+  --color-line-strong: #2a2a2a;
+  --color-paper: #f5f3ef;
+  --color-mute: #9a9a9a;
+  --color-label: #8f8f8f;
+  --color-accent: #c8a96a;
+  --color-accent-hover: #d6bb80;
+  --radius-sharp: 2px;
+}
+
+/* ==========================================================================
+   Componentes de referencia
+   ========================================================================== */
+
+body {
+  margin: 0;
+  background: var(--mn-ink);
+  color: var(--mn-text);
+  font-family: var(--mn-font);
+  -webkit-font-smoothing: antialiased;
+}
+
+.mn-wordmark {
+  font-size: var(--mn-wordmark-size);
+  font-weight: var(--mn-wordmark-weight);
+  letter-spacing: var(--mn-wordmark-tracking);
+  text-transform: uppercase;
+  color: var(--mn-text);
+}
+
+.mn-eyebrow {
+  margin: 0 0 16px;
+  font-size: var(--mn-label-size);
+  font-weight: 500;
+  letter-spacing: var(--mn-eyebrow-tracking);
+  text-transform: uppercase;
+  color: var(--mn-accent);
+}
+
+.mn-display {
+  margin: 0;
+  font-size: var(--mn-display-size);
+  font-weight: var(--mn-display-weight);
+  line-height: var(--mn-display-leading);
+  letter-spacing: var(--mn-display-tracking);
+}
+.mn-display strong { font-weight: 500; }
+
+.mn-label {
+  margin: 0;
+  font-size: var(--mn-label-size);
+  font-weight: var(--mn-label-weight);
+  letter-spacing: var(--mn-label-tracking);
+  text-transform: uppercase;
+  color: var(--mn-text-label);
+}
+
+.mn-stat {
+  margin: 0;
+  font-size: var(--mn-stat-size);
+  font-weight: var(--mn-stat-weight);
+  font-variant-numeric: tabular-nums;
+}
+.mn-stat small { font-size: 18px; color: var(--mn-text-faint); }
+
+/* Botones: rectos, planos, sin sombra */
+.mn-btn {
+  height: var(--mn-control-h);
+  padding: 0 28px;
+  border: 0;
+  border-radius: var(--mn-radius-sharp);
+  font: 600 14px var(--mn-font);
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  background: var(--mn-accent);
+  color: var(--mn-on-accent);
+  transition: background-color var(--mn-dur-hover) var(--mn-ease),
+              transform 160ms var(--mn-ease);
+}
+.mn-btn:hover  { background: var(--mn-accent-hover); }
+.mn-btn:active { transform: scale(var(--mn-press-scale)); }
+
+.mn-btn-ghost {
+  height: var(--mn-control-h);
+  padding: 0 24px;
+  border: 1px solid var(--mn-line-ctrl);
+  border-radius: var(--mn-radius-sharp);
+  background: transparent;
+  color: var(--mn-text-2);
+  font: 500 14px var(--mn-font);
+  cursor: pointer;
+  transition: border-color var(--mn-dur-hover), color var(--mn-dur-hover);
+}
+.mn-btn-ghost:hover { border-color: #5a5a5a; color: #fafafa; }
+
+.mn-icon-btn {
+  width: var(--mn-icon-btn);
+  height: var(--mn-icon-btn);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--mn-line-strong);
+  border-radius: var(--mn-radius-sharp);
+  background: transparent;
+  color: var(--mn-text-3);
+  cursor: pointer;
+}
+
+/* Franja de estadísticas: celdas separadas por líneas de 1px (gap + fondo) */
+.mn-stat-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1px;
+  background: var(--mn-line);
+  border: 1px solid var(--mn-line);
+}
+.mn-stat-strip > * { background: var(--mn-ink); padding: 28px 28px 32px; }
+
+/* Filas de lista (ej. días, recetas, pasos) */
+.mn-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: var(--mn-row-pad);
+  border: 1px solid var(--mn-line-soft);
+  border-radius: var(--mn-radius-sharp);
+  background: var(--mn-surface-1);
+  text-align: left;
+  font-family: inherit;
+  color: inherit;
+  transition: border-color 250ms var(--mn-ease), background-color 250ms var(--mn-ease);
+}
+.mn-row:hover { border-color: var(--mn-line-hover); background: #151515; }
+.mn-row[aria-current="true"] { border-color: var(--mn-accent); background: var(--mn-surface-active); }
+.mn-row > * { min-width: 0; } /* nada se encima en pantallas angostas */
+
+/* Pastillas de estado */
+.mn-pill {
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 8px 14px;
+  border-radius: var(--mn-radius-sharp);
+  white-space: nowrap;
+  border: 1px solid var(--mn-line-strong);
+  color: #8a8a8a;
+}
+.mn-pill--active { border-color: transparent; background: var(--mn-accent); color: var(--mn-on-accent); font-weight: 600; }
+
+.mn-progress { height: var(--mn-progress-h); background: var(--mn-line); }
+.mn-progress > span { display: block; height: 100%; background: var(--mn-accent); }
+
+.mn-avatar {
+  width: 52px; height: 52px;
+  border-radius: var(--mn-radius-round);
+  border: 1px solid var(--mn-accent);
+  color: var(--mn-accent);
+  display: inline-flex; align-items: center; justify-content: center;
+  font-weight: 500;
+}
+
+/* Entrada escalonada */
+@keyframes mn-rise {
+  from { opacity: 0; transform: translateY(var(--mn-enter-offset)); }
+  to   { opacity: 1; transform: none; }
+}
+.mn-rise { animation: mn-rise var(--mn-dur-enter) var(--mn-ease) both; }
+
+/* Móvil */
+@media (max-width: 720px) {
+  :root {
+    --mn-display-size: 40px;
+    --mn-stat-size: 34px;
+    --mn-page-pad-x: 24px;
+    --mn-page-pad-top: 40px;
+  }
+  .mn-stat-strip > * { padding: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mn-rise { animation: none; }
+}
+
+/* Reglas del estilo (no son código, pero definen el look):
+   - Prohibido: glows, sombras de color, gradientes de fondo, orbes difuminados,
+     rejillas decorativas, emojis como iconos, iconos genéricos en cuadros de color.
+   - La marca es solo tipografía (wordmark), sin logo.
+   - El acento aparece en 3–4 lugares por pantalla como máximo.
+   - Jerarquía con peso y tamaño de letra, no con color. */

@@ -1,0 +1,9 @@
+{
+  "name": "que-hago-de-comer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bunx serve .",
+    "test": "bun js/logic.test.js"
+  }
+}

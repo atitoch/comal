@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comal — ¿Qué hago de comer?</title>
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/minimal-noir.css">
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <span class="mn-wordmark">Comal</span>
+    <span class="top-meta" id="fecha"></span>
+  </header>
+
+  <main class="page">
+    <section class="hero mn-rise">
+      <p class="mn-eyebrow">Comida de diario</p>
+      <h1 class="mn-display">¿Qué hago de <strong>comer</strong>?</h1>
+      <p class="lede">Dime cuántas ganas tienes, cuánto quieres gastar y qué hay en la cocina.</p>
+    </section>
+
+    <div class="layout">
+      <form class="filters mn-rise" style="animation-delay:80ms" id="filtros" onsubmit="return false">
+        <fieldset class="block">
+          <legend class="block-head"><span class="idx">01</span><span class="mn-label">Ganas de cocinar</span></legend>
+          <div class="options" id="ganas"></div>
+        </fieldset>
+
+        <fieldset class="block">
+          <legend class="block-head"><span class="idx">02</span><span class="mn-label">Presupuesto</span></legend>
+          <div class="segmented">
+            <label><input type="radio" name="modo" value="solo"><span>Solo con lo que tengo</span></label>
+            <label><input type="radio" name="modo" value="comprar"><span>Puedo ir a la tienda</span></label>
+          </div>
+          <div class="budget" id="budget">
+            <div class="budget-row">
+              <label for="presupuesto" class="budget-label">Hasta</label>
+              <output class="mn-stat" id="presupuesto-out" for="presupuesto"></output>
+            </div>
+            <input type="range" id="presupuesto" min="0" max="600" step="10">
+          </div>
+        </fieldset>
+
+        <fieldset class="block">
+          <legend class="block-head"><span class="idx">03</span><span class="mn-label">Lo que tengo</span><span class="count" id="conteo"></span></legend>
+          <div class="pantry-actions">
+            <button type="button" class="link" id="siempre">Lo de siempre</button>
+            <button type="button" class="link" id="limpiar">Limpiar</button>
+          </div>
+          <div id="despensa"></div>
+          <p class="note">Damos por hecho sal, aceite, pimienta y consomé. Precios de Alsuper al 22 de diciembre de 2026, por presentación de compra.</p>
+        </fieldset>
+      </form>
+
+      <section class="results mn-rise" style="animation-delay:160ms" aria-live="polite" aria-label="Sugerencias">
+        <div class="mn-stat-strip" id="resumen"></div>
+        <div id="listas"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
