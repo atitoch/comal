@@ -1,5 +1,5 @@
 import { GRUPOS, INGREDIENTES, RECETAS, GANAS, LO_DE_SIEMPRE } from './data.js';
-import { sugerir } from './logic.js';
+import { sugerir, evaluar, buscar } from './logic.js';
 
 const KEY = 'comal:v1';
 const guardado = (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } })();
@@ -9,8 +9,9 @@ const state = {
   presupuesto: guardado.presupuesto ?? 150,
   tengo: new Set((guardado.tengo ?? LO_DE_SIEMPRE).filter(id => INGREDIENTES[id])),
   abierta: null,
+  q: '',
 };
-const guardar = () => localStorage.setItem(KEY, JSON.stringify({ ...state, tengo: [...state.tengo], abierta: undefined }));
+const guardar = () => localStorage.setItem(KEY, JSON.stringify({ ...state, tengo: [...state.tengo], abierta: undefined, q: undefined }));
 
 const $ = id => document.getElementById(id);
 const peso = n => `$${n.toLocaleString('es-MX')}`;
@@ -61,18 +62,20 @@ $('siempre').addEventListener('click', () => { LO_DE_SIEMPRE.forEach(id => state
 $('limpiar').addEventListener('click', () => { state.tengo.clear(); actualizar(); });
 
 // --- Resultados ---
+const cant = (r, id) => r.cant[id] ? `<span class="qty">${r.cant[id]}</span>` : '';
 function fila(e, i, tipo) {
   const r = e.receta;
   const abierta = state.abierta === r.id;
   const meta = [`${r.min >= 90 ? `${Math.round(r.min / 60 * 2) / 2} h` : `${r.min} min`}`, ganasNombre(r.ganas)];
   if (e.extras) meta.push(`+${e.extras} de lo que tienes`);
   const pill = tipo === 'comprando' ? `<span class="mn-pill">+${peso(e.costo)}</span>`
-    : tipo === 'casi' ? `<span class="mn-pill">Falta ${nombre(e.faltan[0]).toLowerCase()}</span>` : '';
+    : tipo === 'casi' ? `<span class="mn-pill">Falta ${nombre(e.faltan[0]).toLowerCase()}</span>`
+    : tipo === 'busqueda' ? `<span class="mn-pill">${e.costo ? `+${peso(e.costo)}` : 'Tienes todo'}</span>` : '';
   const ing = r.req.map(id => {
     const falta = e.faltan.includes(id);
-    return `<li class="${falta ? 'missing' : 'have'}">${nombre(id)}${falta ? `<span class="price">${INGREDIENTES[id].unidad} · ${peso(INGREDIENTES[id].precio)}</span>` : ''}</li>`;
+    return `<li class="${falta ? 'missing' : 'have'}">${nombre(id)}${cant(r, id)}${falta ? `<span class="price">${INGREDIENTES[id].unidad} · ${peso(INGREDIENTES[id].precio)}</span>` : ''}</li>`;
   }).join('');
-  const opc = r.opc.map(id => `<li class="${state.tengo.has(id) ? 'have' : 'missing'}">${nombre(id)}</li>`).join('');
+  const opc = r.opc.map(id => `<li class="${state.tengo.has(id) ? 'have' : 'missing'}">${nombre(id)}${cant(r, id)}</li>`).join('');
   return `
     <li class="recipe ${abierta ? 'open' : ''}" style="animation-delay:${Math.min(i, 8) * 30}ms">
       <button type="button" class="mn-row" data-id="${r.id}" aria-expanded="${abierta}" aria-controls="d-${r.id}">
@@ -81,7 +84,7 @@ function fila(e, i, tipo) {
       </button>
       <div class="detail" id="d-${r.id}" ${abierta ? '' : 'inert'}><div><div class="detail-body">
         <div>
-          <h3 class="mn-label">Necesitas</h3><ul class="ing">${ing}</ul>
+          <h3 class="mn-label">Necesitas · para 4</h3><ul class="ing">${ing}</ul>
           ${opc ? `<h3 class="mn-label">Si hay, súmale</h3><ul class="ing">${opc}</ul>` : ''}
         </div>
         <div><h3 class="mn-label">Cómo</h3><ol class="steps">${r.pasos.map(p => `<li>${p}</li>`).join('')}</ol></div>
@@ -97,6 +100,8 @@ function lista(titulo, nota, items, tipo) {
 
 let ultimaClave = '';
 function pintarResultados() {
+  if (state.q.trim()) return pintarBusqueda();
+  $('resumen').hidden = false;
   const { listas, comprando, casi } = sugerir(RECETAS, state, INGREDIENTES);
   const stat = (label, n, extra = '') => `<div><p class="mn-label">${label}</p><p class="mn-stat ${n ? '' : 'is-zero'}">${n}${extra}</p></div>`;
   const minimo = comprando[0]?.costo;
@@ -120,6 +125,21 @@ function pintarResultados() {
   if (clave !== ultimaClave) document.querySelectorAll('#listas .rows').forEach(ul => ul.classList.add('animate'));
   ultimaClave = clave;
 }
+
+function pintarBusqueda() {
+  const res = buscar(RECETAS, state.q, INGREDIENTES)
+    .map(r => evaluar(r, state.tengo, INGREDIENTES))
+    .sort((a, b) => a.costo - b.costo || a.receta.nombre.localeCompare(b.receta.nombre));
+  $('resumen').hidden = true;
+  $('listas').innerHTML = lista('Resultados', `${res.length} ${res.length === 1 ? 'receta' : 'recetas'} · sin filtros`, res, 'busqueda')
+    || '<div class="empty"><strong>No encontré esa receta.</strong>Prueba con otro nombre o con un ingrediente, como “nopales” o “chipotle”.</div>';
+  const clave = 'q:' + res.map(e => e.receta.id).join();
+  if (clave !== ultimaClave) document.querySelectorAll('#listas .rows').forEach(ul => ul.classList.add('animate'));
+  ultimaClave = clave;
+}
+
+$('buscar').addEventListener('input', e => { state.q = e.target.value; pintarResultados(); });
+$('buscar').addEventListener('keydown', e => { if (e.key === 'Escape') { e.target.value = ''; state.q = ''; pintarResultados(); } });
 
 $('listas').addEventListener('click', e => {
   const btn = e.target.closest('.mn-row[data-id]');

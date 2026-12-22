@@ -19,3 +19,13 @@ export function sugerir(recetas, { tengo, ganas, comprar, presupuesto }, ingredi
     casi: comprar ? [] : pendientes.filter(e => e.faltan.length === 1),
   };
 }
+
+const normal = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+
+// Busca por nombre de receta o de ingrediente, sin importar acentos ni mayúsculas.
+export function buscar(recetas, q, ingredientes) {
+  const n = normal(q);
+  if (!n) return [];
+  return recetas.filter(r => normal(r.nombre).includes(n)
+    || [...r.req, ...r.opc].some(id => normal(ingredientes[id].nombre).includes(n)));
+}

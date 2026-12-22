@@ -6,6 +6,8 @@ import { RECETAS, INGREDIENTES, GRUPOS } from './data.js';
 for (const r of RECETAS) {
   for (const id of [...r.req, ...r.opc]) assert.ok(INGREDIENTES[id], `${r.id}: ingrediente desconocido ${id}`);
   assert.ok([1, 2, 3].includes(r.ganas) && r.pasos.length > 0, r.id);
+  for (const id of r.req) assert.ok(r.cant[id], `${r.id}: falta la cantidad de ${id}`);
+  for (const id of Object.keys(r.cant)) assert.ok(r.req.includes(id) || r.opc.includes(id), `${r.id}: cantidad de ${id} que no está en la receta`);
 }
 assert.equal(new Set(RECETAS.map(r => r.id)).size, RECETAS.length, 'ids repetidos');
 assert.equal(GRUPOS.flatMap(g => g.items).length, Object.keys(INGREDIENTES).length, 'ingrediente repetido');
@@ -28,3 +30,11 @@ r = sugerir(RECETAS, { ...base, tengo: new Set(), ganas: 3, comprar: true, presu
 assert.equal(r.listas.length + r.comprando.length, 0, 'sin nada y sin dinero no hay sugerencias');
 
 console.log(`ok — ${RECETAS.length} recetas, ${Object.keys(INGREDIENTES).length} ingredientes`);
+
+import { buscar } from './logic.js';
+const ids = q => buscar(RECETAS, q, INGREDIENTES).map(r => r.id);
+assert.ok(ids('POZOLE').includes('pozole'), 'ignora mayúsculas');
+assert.ok(ids('albondigas').includes('albondigas'), 'ignora acentos');
+assert.ok(ids('verdolaga').includes('puerco-verdolagas'), 'busca por ingrediente');
+assert.equal(ids('   ').length, 0, 'vacío no regresa nada');
+console.log('ok — búsqueda');
