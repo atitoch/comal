@@ -3,44 +3,44 @@
 export const GRUPOS = [
   { id: 'verdura', nombre: 'Verdura y fruta', items: [
     ['jitomate', 'Jitomate', 80, '1 kg'], ['cebolla', 'Cebolla', 23, '½ kg'], ['ajo', 'Ajo', 33, '2 cabezas'],
-    ['tomate', 'Tomate verde', 25, '½ kg'], ['papa', 'Papa', 60, '1 kg'], ['calabacita', 'Calabacita', 25, '½ kg'],
+    ['tomate', 'Tomate verde', 25, '½ kg'], ['papa', 'Papa', 14, '1 kg (russet)'], ['calabacita', 'Calabacita', 25, '½ kg'],
     ['elote', 'Elote', 47, '3 pzas'], ['nopales', 'Nopales', 32, '½ kg picados'], ['ejotes', 'Ejotes', 55, '½ kg'],
     ['zanahoria', 'Zanahoria', 10, '½ kg'], ['chayote', 'Chayote', 16, '1 pza'], ['cilantro', 'Cilantro', 12, 'manojo'],
-    ['epazote', 'Epazote', 15, 'manojo'], ['limon', 'Limón', 15, '½ kg'], ['aguacate', 'Aguacate', 28, '2 pzas'],
+    ['epazote', 'Epazote', 15, 'manojo'], ['limon', 'Limón', 15, '½ kg'], ['aguacate', 'Aguacate', 36, '2 pzas'],
     ['lechuga', 'Lechuga', 18, '1 pza'], ['repollo', 'Repollo', 25, '1 kg'], ['verdolagas', 'Verdolagas', 27, 'manojo'],
     ['rabano', 'Rábano', 13, 'manojo'], ['platano_macho', 'Plátano macho', 24, '2 pzas'],
   ]},
   { id: 'chile', nombre: 'Chiles', items: [
     ['serrano', 'Serrano', 15, '¼ kg'], ['jalapeno', 'Jalapeño', 11, '¼ kg'], ['poblano', 'Poblano o chilaca', 40, '½ kg'],
-    ['chipotle', 'Chipotle en lata', 18, 'lata 105 g'], ['guajillo', 'Guajillo', 44, '100 g'], ['ancho', 'Ancho', 45, '100 g'],
-    ['pasilla', 'Pasilla', 49, '100 g'], ['arbol', 'Chile de árbol', 26, '100 g'],
+    ['chipotle', 'Chipotle en lata', 18, 'lata 105 g'], ['guajillo', 'Guajillo', 37, '100 g'], ['ancho', 'Ancho', 33, '100 g'],
+    ['pasilla', 'Pasilla', 39, '100 g'], ['arbol', 'Chile de árbol', 26, '100 g'],
   ]},
   { id: 'proteina', nombre: 'Proteína', items: [
-    ['huevo', 'Huevo', 42, '12 pzas'], ['pollo', 'Pollo', 90, '1 kg'], ['carne_molida', 'Carne molida', 55, '½ kg'],
+    ['huevo', 'Huevo', 53, '18 pzas'], ['pollo', 'Pollo', 100, '1 kg (pechuga)'], ['carne_molida', 'Carne molida', 55, '½ kg'],
     ['bistec', 'Bistec de res', 120, '½ kg'], ['puerco', 'Carne de puerco', 120, '1 kg'],
-    ['res_caldo', 'Res para cocer', 180, '1 kg'], ['chorizo', 'Chorizo', 32, '200 g'],
-    ['chicharron', 'Chicharrón', 85, '250 g'], ['atun', 'Atún en lata', 38, '2 latas'],
-    ['salchicha', 'Salchicha', 47, '500 g'], ['jamon', 'Jamón', 56, '290 g'], ['machaca', 'Machaca', 105, '100 g'],
-    ['pescado', 'Filete de pescado', 45, '½ kg'],
+    ['res_caldo', 'Res para cocer', 180, '1 kg'], ['chorizo', 'Chorizo', 34, '200 g'],
+    ['chicharron', 'Chicharrón', 85, '250 g'], ['atun', 'Atún en lata', 28, '2 latas'],
+    ['salchicha', 'Salchicha', 27, '12 pzas'], ['jamon', 'Jamón', 56, '290 g'], ['machaca', 'Machaca', 145, 'paquete'],
+    ['pescado', 'Filete de pescado', 135, '½ kg (tilapia)'],
   ]},
   { id: 'despensa', nombre: 'Despensa', items: [
-    ['tortilla', 'Tortillas de maíz', 23, '1 kg'], ['tortilla_harina', 'Tortillas de harina', 28, '10 pzas'],
+    ['tortilla', 'Tortillas de maíz', 23, '1 kg'], ['tortilla_harina', 'Tortillas de harina', 35, '10 pzas'],
     ['frijoles_listos', 'Frijoles ya hechos', 15, 'bolsa 430 g'], ['frijol', 'Frijol crudo', 30, '1 kg'],
     ['arroz', 'Arroz', 22, '900 g'], ['fideo', 'Fideo', 9, '200 g'], ['pasta', 'Codito o espagueti', 9, '200 g'],
-    ['lenteja', 'Lentejas', 20, '500 g'], ['bolillo', 'Bolillo', 14, '4 pzas'], ['tostadas', 'Tostadas', 37, '400 g'],
+    ['lenteja', 'Lentejas', 28, '500 g'], ['bolillo', 'Bolillo', 14, '4 pzas'], ['tostadas', 'Tostadas', 40, '360 g'],
     ['pan_molido', 'Pan molido', 30, '240 g'], ['masa', 'Harina de maíz', 23, '1 kg'],
     ['maiz_pozolero', 'Maíz pozolero', 30, '822 g'], ['mole', 'Mole en pasta', 52, '235 g'],
   ]},
   { id: 'lacteo', nombre: 'Queso y crema', items: [
-    ['queso_fresco', 'Queso fresco', 65, '360 g'], ['queso_fundir', 'Queso Chihuahua', 105, '500 g'],
-    ['crema', 'Crema', 29, '200 g'],
+    ['queso_fresco', 'Queso fresco', 65, '360 g'], ['queso_fundir', 'Queso Chihuahua', 100, '500 g'],
+    ['crema', 'Crema', 40, '426 ml'],
   ]},
 ];
 
 // Lo que piden las recetas de internet; en la app van plegados en "Más ingredientes".
 export const GRUPOS_MAS = [
   { id: 'm-verdura', nombre: 'Verdura y fruta', items: [
-    ['hierbabuena', 'Hierbabuena', 15, 'manojo'], ['champinon', 'Champiñones', 37, '225 g'],
+    ['hierbabuena', 'Hierbabuena', 15, 'manojo'], ['champinon', 'Champiñones', 37, '380 g'],
     ['cebolla_morada', 'Cebolla morada', 25, '½ kg'], ['cambray', 'Cebollitas cambray', 15, 'manojo'], ['pepino', 'Pepino', 10, '½ kg'],
     ['betabel', 'Betabel', 27, 'manojo'], ['apio', 'Apio', 13, '½ kg'], ['pimiento', 'Pimiento morrón', 50, '½ kg'],
     ['naranja', 'Naranja', 23, '1 kg'], ['pina', 'Piña', 30, '1 kg'], ['manzana', 'Manzana', 50, '1 kg'],
@@ -54,7 +54,7 @@ export const GRUPOS_MAS = [
   { id: 'm-despensa', nombre: 'Despensa y chiles', items: [
     ['salsa_verde', 'Salsa verde de frasco', 15, '210 g'], ['salsa_roja', 'Salsa roja de frasco', 13, '210 g'], ['morita', 'Chile morita', 25, '100 g'], ['habas', 'Haba seca', 80, '500 g'], ['tamarindo', 'Tamarindo', 50, '400 g'], ['hoja_platano', 'Hoja de plátano', 50, 'pieza'], ['chocolate', 'Chocolate de mesa', 44, '200 g'], ['mayonesa', 'Mayonesa', 50, '390 g'], ['catsup', 'Cátsup', 20, '385 g'], ['harina_hotcakes', 'Harina para hot cakes', 34, 'paquete'],
     ['habanero', 'Chile habanero', 32, 'charola'], ['mulato', 'Chile mulato', 48, '100 g'], ['achiote', 'Achiote', 14, '110 g'],
-    ['pure_tomate', 'Puré de tomate', 9, '210 g'], ['chicharo', 'Chícharos', 11, 'lata 220 g'], ['huitlacoche', 'Huitlacoche', 85, 'lata 380 g'],
+    ['pure_tomate', 'Puré de tomate', 9, '210 g'], ['chicharo', 'Chícharos', 13, '200 g'], ['huitlacoche', 'Huitlacoche', 45, 'lata'],
     ['hoja_tamal', 'Hoja para tamal', 14, '100 g'], ['manteca', 'Manteca de cerdo', 35, '454 g'], ['piloncillo', 'Piloncillo', 37, '2 pzas'],
   ]},
   { id: 'm-lacteo', nombre: 'Leche y lácteos', items: [
@@ -407,5 +407,5 @@ const TIPO = {
 const tipoDe = Object.fromEntries(Object.entries(TIPO).flatMap(([cat, ids]) => ids.split(' ').map(id => [id, cat])));
 for (const r of RECETAS) r.cat = tipoDe[r.id] ?? 'comida';
 
-import { EXTERNAS } from './externas.js?v=12';
+import { EXTERNAS } from './externas.js?v=13';
 RECETAS.push(...EXTERNAS);
