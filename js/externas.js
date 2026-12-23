@@ -5131,5 +5131,1460 @@ export const EXTERNAS = [
   ],
   "origen": "Cocina Fácil",
   "fuente": "https://www.cocinafacil.com.mx/recetas/atole-de-amaranto"
+ },
+ {
+  "id": "carne-adobo",
+  "nombre": "Carne de puerco en adobo con calabacitas",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 70,
+  "req": [
+   "puerco",
+   "ancho",
+   "jitomate",
+   "cebolla",
+   "ajo",
+   "calabacita"
+  ],
+  "opc": [
+   "arroz",
+   "tortilla"
+  ],
+  "otros": [],
+  "ing": [
+   "750 g de pulpa de cerdo en trozos",
+   "¼ de cebolla y 1 ajo para cocer",
+   "1 hoja de laurel",
+   "8 chiles anchos desvenados y remojados",
+   "3 jitomates cocidos",
+   "¼ de cebolla y 1 ajo asados",
+   "2 cucharadas de vinagre",
+   "2 ramitas de tomillo, orégano, comino y laurel",
+   "½ cucharada de azúcar",
+   "8 calabacitas en rebanadas",
+   "3 tazas del caldo de la carne",
+   "Aceite y sal"
+  ],
+  "pasos": [
+   "Cuece la carne con cebolla, ajo, laurel y sal en olla exprés 30 minutos. Guarda el caldo.",
+   "Licúa anchos, jitomate, cebolla y ajo asados, vinagre, especias y azúcar con un poco de caldo.",
+   "Fríe el adobo, agrega caldo y la carne, y cocina a fuego bajo.",
+   "Añade las calabacitas y deja hasta que estén suaves."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/carne-en-adobo"
+ },
+ {
+  "id": "pierna-enchilada",
+  "nombre": "Pierna de cerdo enchilada",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 170,
+  "req": [
+   "puerco",
+   "ancho",
+   "guajillo",
+   "ajo"
+  ],
+  "opc": [
+   "bolillo",
+   "tortilla"
+  ],
+  "otros": [
+   "Chipotle seco"
+  ],
+  "ing": [
+   "1½ kg de pierna de cerdo",
+   "6 chiles anchos",
+   "6 chiles guajillo",
+   "2 chiles chipotles secos",
+   "1 raja de canela",
+   "8 pimientas negras",
+   "1 cucharadita de comino",
+   "2 cucharaditas de orégano",
+   "2 hojas de laurel",
+   "4 dientes de ajo",
+   "⅓ de taza de vinagre de manzana",
+   "Sal"
+  ],
+  "pasos": [
+   "Remoja los chiles 20 minutos en agua hirviendo.",
+   "Lícualos con especias, ajo, vinagre, sal y un poco del agua del remojo.",
+   "Unta la pierna, déjala marinar mínimo unas horas.",
+   "Hornea tapada a 180 °C unas 2½ horas, bañándola con su jugo. Va en tortas o tacos."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/pierna-enchilada"
+ },
+ {
+  "id": "chiles-queso",
+  "nombre": "Chiles rellenos de queso en caldillo",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 50,
+  "req": [
+   "poblano",
+   "jitomate",
+   "cebolla",
+   "ajo",
+   "queso_fundir",
+   "huevo"
+  ],
+  "opc": [
+   "arroz"
+  ],
+  "otros": [],
+  "ing": [
+   "4 chiles poblanos",
+   "8 jitomates",
+   "¼ de cebolla",
+   "1 diente de ajo",
+   "1 litro de caldo de pollo",
+   "300 g de queso manchego o chihuahua en cubos",
+   "4 huevos",
+   "½ taza de harina",
+   "Aceite"
+  ],
+  "pasos": [
+   "Asa los chiles, déjalos sudar en una bolsa, pélalos y quítales las semillas.",
+   "Hierve jitomate, cebolla y ajo en el caldo y licúa; mantenlo caliente.",
+   "Rellena de queso, enharina y capea con el huevo batido a punto de turrón.",
+   "Fríe hasta dorar y sirve en el caldillo."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/chiles-rellenos-de-queso"
+ },
+ {
+  "id": "chayotes-rellenos",
+  "nombre": "Chayotes rellenos gratinados",
+  "cat": "guarnicion",
+  "ganas": 2,
+  "min": 45,
+  "req": [
+   "chayote",
+   "cebolla",
+   "jitomate",
+   "serrano",
+   "pan_molido",
+   "queso_fundir"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "6 chayotes",
+   "½ cebolla picada",
+   "2 jitomates picados",
+   "2 chiles serranos picados",
+   "3 cucharadas de pan molido",
+   "200 g de queso manchego rallado",
+   "Aceite, sal y pimienta"
+  ],
+  "pasos": [
+   "Cuece los chayotes pelados 20 minutos; pártelos y ahuécalos, pica la pulpa.",
+   "Acitrona cebolla, agrega chile y jitomate, luego la pulpa y el pan molido; sazona.",
+   "Rellena, cubre con queso y gratina en el horno."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/chayotes-rellenos-de-queso"
+ },
+ {
+  "id": "enchiladas-queretanas",
+  "nombre": "Enchiladas queretanas de poblano",
+  "cat": "antojito",
+  "ganas": 2,
+  "min": 45,
+  "req": [
+   "tortilla",
+   "pollo",
+   "cebolla",
+   "poblano",
+   "leche",
+   "ajo",
+   "queso_fresco",
+   "cilantro",
+   "cebolla_morada"
+  ],
+  "opc": [],
+  "otros": [
+   "Hierbabuena"
+  ],
+  "ing": [
+   "1 kg de tortillas",
+   "2 pechugas de pollo",
+   "1 rama de hierbabuena",
+   "¼ de cebolla",
+   "3 chiles poblanos asados y desvenados",
+   "1 taza de leche",
+   "1 diente de ajo",
+   "200 g de queso fresco rallado",
+   "1 taza de cilantro picado",
+   "1 cebolla morada rebanada",
+   "Aceite y sal"
+  ],
+  "pasos": [
+   "Cuece el pollo con sal, cebolla y hierbabuena y desmenúzalo.",
+   "Calienta la leche con los poblanos sin que hierva y lícualos con ajo y sal.",
+   "Pasa las tortillas por aceite y por la salsa, rellénalas de pollo y enróllalas.",
+   "Báñalas con más salsa y termina con queso, cilantro y cebolla morada."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/enchiladas-queretanas"
+ },
+ {
+  "id": "chilpachole",
+  "nombre": "Chilpachole de jaiba",
+  "cat": "sopa",
+  "ganas": 2,
+  "min": 40,
+  "req": [
+   "guajillo",
+   "jitomate",
+   "ajo",
+   "cebolla",
+   "epazote",
+   "limon",
+   "tostadas"
+  ],
+  "opc": [],
+  "otros": [
+   "Jaiba",
+   "Chipotle seco"
+  ],
+  "ing": [
+   "2 chiles guajillo",
+   "1 chile chipotle seco",
+   "3 jitomates",
+   "1 diente de ajo",
+   "¼ de cebolla",
+   "2 cucharadas de aceite",
+   "500 g de jaiba cocida y desmenuzada",
+   "1 rama de epazote",
+   "2 limones",
+   "Tostadas",
+   "Sal y pimienta"
+  ],
+  "pasos": [
+   "Asa chiles y jitomates; licúa con ajo, cebolla, pimienta y un poco de agua.",
+   "Fríe la salsa 3 minutos y agrega un litro de agua, la jaiba y el epazote.",
+   "Hierve a fuego medio 15 minutos. Sirve con limón y tostadas."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/chilpachole-de-jaiba"
+ },
+ {
+  "id": "consome-pollo",
+  "nombre": "Consomé de pollo",
+  "cat": "sopa",
+  "ganas": 2,
+  "min": 75,
+  "req": [
+   "pollo",
+   "cebolla",
+   "ajo",
+   "zanahoria",
+   "calabacita",
+   "papa",
+   "cilantro",
+   "arroz",
+   "aguacate",
+   "serrano",
+   "limon"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "2½ litros de agua",
+   "500 g de pechuga de pollo",
+   "1 cebolla picada",
+   "1 diente de ajo",
+   "2 zanahorias en cubos",
+   "2 calabacitas en cubos",
+   "4 papas en mitades (opcional)",
+   "Cilantro",
+   "4 tazas de arroz cocido",
+   "1 aguacate",
+   "3 chiles serranos picados",
+   "Limones"
+  ],
+  "pasos": [
+   "Hierve el agua, agrega el pollo y cocina tapado 10 minutos a fuego bajo.",
+   "Añade cebolla, ajo, verduras y cilantro y cocina una hora.",
+   "Deshebra el pollo y sirve el caldo con arroz, aguacate, serrano y limón."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/consome-de-pollo"
+ },
+ {
+  "id": "crema-elote",
+  "nombre": "Crema de elote",
+  "cat": "sopa",
+  "ganas": 1,
+  "min": 30,
+  "req": [
+   "mantequilla",
+   "cebolla",
+   "apio",
+   "elote",
+   "leche_evaporada"
+  ],
+  "opc": [],
+  "otros": [
+   "Requesón"
+  ],
+  "ing": [
+   "2 cucharadas de mantequilla",
+   "2 cucharadas de cebolla picada",
+   "1 rama de apio",
+   "2 tazas de granos de elote",
+   "1 cucharada de consomé de pollo",
+   "1 lata de leche evaporada",
+   "2 tazas de agua",
+   "100 g de requesón"
+  ],
+  "pasos": [
+   "Acitrona cebolla y apio en mantequilla, agrega elote y agua y cuece 15 minutos.",
+   "Licúa con la mitad del requesón y la leche.",
+   "Regresa a la olla con el consomé y hierve a fuego bajo. Sirve con el resto del requesón."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/crema-de-elote"
+ },
+ {
+  "id": "pozole-pollo",
+  "nombre": "Pozole rojo de pollo",
+  "cat": "sopa",
+  "ganas": 3,
+  "min": 90,
+  "req": [
+   "pollo",
+   "maiz_pozolero",
+   "guajillo",
+   "jitomate",
+   "zanahoria",
+   "apio",
+   "cebolla",
+   "ajo",
+   "lechuga",
+   "rabano",
+   "limon",
+   "tostadas"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "2 pechugas enteras y ½ kg de huesos de pollo",
+   "2 zanahorias",
+   "1 vara de apio",
+   "1 cebolla",
+   "1 cabeza de ajo",
+   "2 hojas de laurel",
+   "2 kg de maíz pozolero",
+   "10 chiles guajillo",
+   "4 jitomates",
+   "Lechuga, rábano, limón, orégano y tostadas"
+  ],
+  "pasos": [
+   "Cuece pollo y huesos en agua fría, quita la espuma y agrega verdura, ajo y laurel; cuela el caldo y deshebra el pollo.",
+   "Hierve los guajillos y lícualos con los jitomates.",
+   "Fríe la salsa, agrega el caldo y el maíz y cocina hasta que abra.",
+   "Regresa el pollo y sirve con lechuga, rábano, limón, orégano y tostadas."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/pozole-de-pollo"
+ },
+ {
+  "id": "pozole-blanco-puerco",
+  "nombre": "Pozole blanco de puerco",
+  "cat": "sopa",
+  "ganas": 3,
+  "min": 90,
+  "req": [
+   "maiz_pozolero",
+   "puerco",
+   "ajo",
+   "cebolla",
+   "rabano",
+   "lechuga",
+   "tostadas",
+   "crema",
+   "aguacate"
+  ],
+  "opc": [
+   "limon"
+  ],
+  "otros": [],
+  "ing": [
+   "500 g de maíz pozolero precocido",
+   "500 g de pulpa de cerdo",
+   "250 g de espinazo",
+   "1 diente de ajo",
+   "3 hojas de laurel",
+   "1 rebanada de cebolla",
+   "6 rábanos",
+   "½ lechuga",
+   "½ cebolla picada",
+   "Orégano y chile piquín",
+   "Tostadas, crema y aguacate"
+  ],
+  "pasos": [
+   "Hierve el maíz en olla exprés 20 minutos.",
+   "Cuece la carne con ajo, cebolla y laurel.",
+   "Junta el maíz con el caldo y la carne en trozos.",
+   "Sirve con lechuga, cebolla, rábano, orégano, piquín, tostadas, crema y aguacate."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/pozole-de-puerco"
+ },
+ {
+  "id": "romeritos",
+  "nombre": "Romeritos en mole con tortitas",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 90,
+  "req": [
+   "nopales",
+   "camaron_seco",
+   "papa",
+   "ancho",
+   "ajo",
+   "mole"
+  ],
+  "opc": [],
+  "otros": [
+   "Romeritos"
+  ],
+  "ing": [
+   "500 g de romeritos limpios",
+   "200 g de nopales picados",
+   "150 g de camarones secos",
+   "200 g de papas cambray cocidas",
+   "3 chiles anchos remojados",
+   "3 dientes de ajo",
+   "1 taza de caldo de camarón",
+   "200 g de mole poblano en pasta",
+   "Aceite y sal"
+  ],
+  "pasos": [
+   "Cuece los romeritos y los nopales por separado y escúrrelos.",
+   "Licúa los anchos con ajo y caldo; disuelve ahí el mole y fríelo hasta que espese.",
+   "Agrega romeritos, nopales, papas y los camarones (o tortitas de camarón) y deja que tome sabor."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/romeritos-paso-a-paso"
+ },
+ {
+  "id": "tacos-chicharron-prensado",
+  "nombre": "Tacos de chicharrón prensado",
+  "cat": "antojito",
+  "ganas": 1,
+  "min": 30,
+  "req": [
+   "tortilla",
+   "chicharron",
+   "guajillo",
+   "jitomate",
+   "cebolla",
+   "aguacate"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "½ kg de tortillas",
+   "400 g de chicharrón prensado",
+   "4 chiles guajillo",
+   "4 jitomates",
+   "½ cebolla",
+   "1 taza de guacamole"
+  ],
+  "pasos": [
+   "Licúa cebolla, jitomate y guajillo.",
+   "Dora el chicharrón, quita la grasa de más y vierte la salsa; cuece 20 minutos a fuego bajo.",
+   "Sirve en tacos con guacamole."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/como-hacer-chicharron-prensado"
+ },
+ {
+  "id": "gorditas-cecina",
+  "nombre": "Gorditas de cecina",
+  "cat": "antojito",
+  "ganas": 2,
+  "min": 45,
+  "req": [
+   "masa",
+   "cebolla",
+   "ajo",
+   "crema"
+  ],
+  "opc": [],
+  "otros": [
+   "Cecina"
+  ],
+  "ing": [
+   "1 kg de masa",
+   "1 kg de cecina",
+   "½ cebolla picada",
+   "2 dientes de ajo",
+   "Aceite",
+   "Salsa y crema"
+  ],
+  "pasos": [
+   "Pica la cecina y marínala 30 minutos con ajo y cebolla.",
+   "Fríela hasta que dore.",
+   "Haz gorditas, fríelas, ábrelas y rellénalas. Sirve con salsa y crema."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/gorditas-de-cecina"
+ },
+ {
+  "id": "sopes-cecina",
+  "nombre": "Sopes de cecina",
+  "cat": "antojito",
+  "ganas": 1,
+  "min": 25,
+  "req": [
+   "masa",
+   "frijoles_listos",
+   "cebolla",
+   "crema",
+   "queso_fresco"
+  ],
+  "opc": [],
+  "otros": [
+   "Cecina",
+   "Salsa roja"
+  ],
+  "ing": [
+   "500 g de cecina",
+   "8 sopes de maíz",
+   "3 cucharadas de aceite",
+   "2 tazas de frijoles refritos",
+   "½ cebolla rebanada",
+   "½ taza de salsa roja",
+   "½ taza de crema",
+   "Queso al gusto"
+  ],
+  "pasos": [
+   "Asa la cecina en aceite y córtala.",
+   "Calienta los sopes en el comal.",
+   "Arma con frijoles, cecina, cebolla, crema, queso y salsa."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/sopes-de-cecina"
+ },
+ {
+  "id": "sopes-rancheros",
+  "nombre": "Sopes rancheros de picadillo",
+  "cat": "antojito",
+  "ganas": 2,
+  "min": 35,
+  "req": [
+   "masa",
+   "carne_molida",
+   "papa",
+   "chorizo",
+   "crema",
+   "queso_fresco"
+  ],
+  "opc": [],
+  "otros": [
+   "Salsa verde y salsa roja"
+  ],
+  "ing": [
+   "18 sopes chicos",
+   "350 g de carne molida",
+   "2 papas en cubos",
+   "2 chorizos",
+   "½ taza de crema",
+   "½ taza de salsa verde",
+   "½ taza de salsa roja",
+   "100 g de queso fresco",
+   "Aceite, sal y pimienta"
+  ],
+  "pasos": [
+   "Fríe la papa; cuando dore, agrega chorizo y carne y cocina hasta que esté lista.",
+   "Calienta los sopes, unta crema y pon el relleno.",
+   "Baña con salsa verde o roja y queso."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/sopes-rancheros"
+ },
+ {
+  "id": "picaditas",
+  "nombre": "Picaditas veracruzanas",
+  "cat": "antojito",
+  "ganas": 2,
+  "min": 30,
+  "req": [
+   "masa",
+   "manteca",
+   "queso_fresco",
+   "cebolla"
+  ],
+  "opc": [],
+  "otros": [
+   "Salsa verde y salsa roja"
+  ],
+  "ing": [
+   "½ kg de masa",
+   "100 g de manteca",
+   "200 g de queso doble crema o fresco",
+   "½ cebolla picada",
+   "Salsa roja y verde",
+   "Sal"
+  ],
+  "pasos": [
+   "Mezcla la masa con manteca y sal y haz tortillitas gruesas.",
+   "Cuécelas en comal y pellízcales la orilla para formar una cazuelita.",
+   "Fríelas en poca manteca y sirve con salsa, cebolla y queso."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/picaditas-veracruzanas"
+ },
+ {
+  "id": "pescadillas",
+  "nombre": "Pescadillas de cazón",
+  "cat": "antojito",
+  "ganas": 2,
+  "min": 45,
+  "req": [
+   "pescado",
+   "ajo",
+   "cebolla",
+   "jitomate",
+   "tortilla",
+   "arbol",
+   "limon"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "½ kg de cazón o pescado blanco",
+   "6 dientes de ajo",
+   "¼ de cebolla",
+   "2 jitomates en cubos",
+   "12 tortillas",
+   "100 g de chile de árbol",
+   "½ taza de aceite",
+   "Sal y limón"
+  ],
+  "pasos": [
+   "Cuece el pescado en agua con sal y desmenúzalo.",
+   "Acitrona ajo y cebolla, agrega jitomate 10 minutos y luego el pescado.",
+   "Rellena las tortillas, dóblalas y fríelas.",
+   "Sirve con salsa de árbol (chiles fritos y molidos con ajo y aceite) y limón."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/pescadillas-de-cazon"
+ },
+ {
+  "id": "tacos-pescado-baja",
+  "nombre": "Tacos de pescado capeado estilo Baja",
+  "cat": "antojito",
+  "ganas": 2,
+  "min": 45,
+  "req": [
+   "pescado",
+   "naranja",
+   "habanero",
+   "cilantro",
+   "cebolla",
+   "jitomate",
+   "repollo",
+   "huevo",
+   "tortilla"
+  ],
+  "opc": [
+   "limon"
+  ],
+  "otros": [
+   "Cerveza oscura",
+   "Mango verde"
+  ],
+  "ing": [
+   "4 filetes de pescado blanco en tiras",
+   "El jugo de 1 naranja",
+   "1 chile habanero picado",
+   "½ taza de cilantro",
+   "½ taza de cebolla picada",
+   "1 taza de jitomate",
+   "½ taza de mango verde",
+   "½ taza de col picada",
+   "Para el capeado:",
+   "1 taza de harina",
+   "1 huevo",
+   "½ taza de cerveza oscura",
+   "1 cucharada de polvo para hornear",
+   "Sal y aceite para freír"
+  ],
+  "pasos": [
+   "Mezcla harina, sal y polvo para hornear y agrega cerveza y huevo hasta tener una pasta.",
+   "Marina el pescado en naranja con sal y pimienta.",
+   "Pasa por el capeado y fríe hasta dorar.",
+   "Sirve en tortillas con col, y una salsa de jitomate, mango, cebolla, habanero y cilantro."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/pescado-frito",
+  "alcohol": true
+ },
+ {
+  "id": "pescado-capeado",
+  "nombre": "Pescado capeado",
+  "cat": "comida",
+  "ganas": 2,
+  "min": 35,
+  "req": [
+   "pescado",
+   "huevo"
+  ],
+  "opc": [
+   "limon",
+   "arroz"
+  ],
+  "otros": [],
+  "ing": [
+   "5 filetes de pescado en tiras",
+   "2 cucharadas de finas hierbas",
+   "3 huevos separados",
+   "2 cucharadas de harina",
+   "¼ de taza de aceite",
+   "Sal y pimienta"
+  ],
+  "pasos": [
+   "Bate las claras a punto de turrón y agrega yemas, harina, hierbas y sal.",
+   "Salpimienta el pescado y pásalo por el capeado.",
+   "Fríelo en aceite muy caliente hasta dorar."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/pescado-capeado"
+ },
+ {
+  "id": "tacos-marlin",
+  "nombre": "Tacos de marlin",
+  "cat": "antojito",
+  "ganas": 1,
+  "min": 25,
+  "req": [
+   "ajo",
+   "cebolla",
+   "jitomate",
+   "tortilla",
+   "aguacate"
+  ],
+  "opc": [],
+  "otros": [
+   "Marlin ahumado"
+  ],
+  "ing": [
+   "2 dientes de ajo",
+   "½ cebolla picada",
+   "2 cucharadas de aceite",
+   "1 taza de jitomate picado",
+   "400 g de marlin ahumado",
+   "1 cucharada de comino",
+   "1 cucharada de orégano",
+   "20 tortillas chicas",
+   "1 taza de pico de gallo",
+   "1 aguacate"
+  ],
+  "pasos": [
+   "Sofríe ajo y cebolla, agrega jitomate y marlin y sazona con comino y orégano.",
+   "Sirve en tacos con pico de gallo y aguacate."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/tacos-de-marlin"
+ },
+ {
+  "id": "tacos-tasajo",
+  "nombre": "Tacos de tasajo con nopales",
+  "cat": "antojito",
+  "ganas": 1,
+  "min": 25,
+  "req": [
+   "nopales",
+   "tortilla",
+   "cambray"
+  ],
+  "opc": [],
+  "otros": [
+   "Tasajo"
+  ],
+  "ing": [
+   "4 nopales",
+   "12 tortillas",
+   "500 g de tasajo",
+   "1 manojo de cebollitas cambray"
+  ],
+  "pasos": [
+   "Asa tasajo, cebollitas y nopales a fuego medio por ambos lados.",
+   "Sirve en tortillas con salsa."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/tacos-de-tasajo"
+ },
+ {
+  "id": "tacos-barbacoa",
+  "nombre": "Tacos de barbacoa al horno",
+  "cat": "antojito",
+  "ganas": 3,
+  "min": 180,
+  "req": [
+   "tortilla",
+   "pasilla",
+   "guajillo",
+   "ajo",
+   "cebolla",
+   "jitomate"
+  ],
+  "opc": [],
+  "otros": [
+   "Carne de borrego",
+   "Hojas de maguey"
+  ],
+  "ing": [
+   "½ kg de tortillas",
+   "1 kg de falda de borrego",
+   "2 trozos de hoja de maguey",
+   "1 chile pasilla",
+   "1 chile guajillo",
+   "1 diente de ajo",
+   "½ cebolla",
+   "4 jitomates"
+  ],
+  "pasos": [
+   "Salpimienta la carne y ponla entre las hojas de maguey en un refractario tapado.",
+   "Hornea a 150 °C 2 horas.",
+   "Asa los chiles, ajo, cebolla y jitomate y lícualos para la salsa.",
+   "Pica la carne y sirve en tacos con la salsa."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/tacos-de-barbacoa"
+ },
+ {
+  "id": "torta-pierna",
+  "nombre": "Torta de pierna adobada",
+  "cat": "antojito",
+  "ganas": 1,
+  "min": 25,
+  "req": [
+   "bolillo",
+   "frijoles_listos",
+   "aguacate",
+   "puerco",
+   "achiote",
+   "naranja"
+  ],
+  "opc": [],
+  "otros": [
+   "Mayonesa"
+  ],
+  "ing": [
+   "4 bolillos",
+   "4 cucharadas de frijoles refritos",
+   "½ aguacate",
+   "4 cucharadas de mayonesa",
+   "750 g de pierna de cerdo cocida y deshebrada",
+   "½ taza de achiote disuelto",
+   "¼ de taza de jugo de naranja",
+   "1 cucharada de orégano",
+   "Aceite, sal y pimienta"
+  ],
+  "pasos": [
+   "Fríe la carne con achiote, naranja, orégano, sal y pimienta hasta que se consuma el líquido.",
+   "Calienta los panes, unta frijol y mayonesa, rellena y pon aguacate."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/torta-de-pierna"
+ },
+ {
+  "id": "torta-carnitas",
+  "nombre": "Tortas de carnitas",
+  "cat": "antojito",
+  "ganas": 1,
+  "min": 15,
+  "req": [
+   "puerco",
+   "limon",
+   "cilantro",
+   "serrano",
+   "rabano",
+   "bolillo"
+  ],
+  "opc": [],
+  "otros": [
+   "Mayonesa"
+  ],
+  "ing": [
+   "2 tazas de carnitas",
+   "2 cucharadas de miel",
+   "3 cucharadas de jugo de limón",
+   "3 cucharadas de cilantro",
+   "2 chiles serranos",
+   "1 cucharadita de orégano",
+   "3 rábanos",
+   "8 bolillos chicos",
+   "½ taza de mayonesa"
+  ],
+  "pasos": [
+   "Mezcla miel, limón, cilantro, serrano y orégano y revuelve las carnitas.",
+   "Calienta los panes, unta mayonesa, rellena y termina con rábano."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/torta-de-carnitas"
+ },
+ {
+  "id": "gorditas-huevo",
+  "nombre": "Tortilla de huevo a la mexicana con panela",
+  "cat": "desayuno",
+  "ganas": 1,
+  "min": 20,
+  "req": [
+   "huevo",
+   "jitomate",
+   "cebolla",
+   "panela",
+   "serrano"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "8 huevos",
+   "2 jitomates picados",
+   "¼ de cebolla",
+   "200 g de queso panela en cubitos",
+   "1 chile verde picado",
+   "1 cucharada de aceite",
+   "Sal"
+  ],
+  "pasos": [
+   "Mezcla jitomate, cebolla, panela, chile, aceite y sal.",
+   "Bate los huevos y cuaja una porción en sartén como tortilla gruesa.",
+   "Rellena con la mezcla, dobla y repite."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/gorditas-de-huevo"
+ },
+ {
+  "id": "arroz-lentejas",
+  "nombre": "Arroz con lentejas y cebolla dorada",
+  "cat": "guarnicion",
+  "ganas": 2,
+  "min": 45,
+  "req": [
+   "arroz",
+   "lenteja",
+   "cebolla",
+   "mantequilla",
+   "ajo"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "1 taza de arroz",
+   "½ taza de lentejas",
+   "3 tazas de caldo de pollo",
+   "1 cebolla fileteada",
+   "3 cucharadas de aceite",
+   "3 cucharadas de mantequilla",
+   "2 dientes de ajo"
+  ],
+  "pasos": [
+   "Cuece las lentejas hasta que estén casi listas.",
+   "Fríe el arroz con ajo, agrega lentejas y caldo y cuece 20 minutos.",
+   "Dora la cebolla en mantequilla hasta que quede crujiente y ponla encima."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/arroz-con-lentejas"
+ },
+ {
+  "id": "rajas-cerveza",
+  "nombre": "Rajas en cerveza con queso",
+  "cat": "guarnicion",
+  "ganas": 2,
+  "min": 30,
+  "req": [
+   "tortilla",
+   "poblano",
+   "cebolla",
+   "queso_fundir"
+  ],
+  "opc": [],
+  "otros": [
+   "Cerveza"
+  ],
+  "ing": [
+   "18 tortillas",
+   "8 chiles poblanos",
+   "1 taza de cebolla picada",
+   "1 taza de cerveza",
+   "200 g de queso chihuahua",
+   "Aceite y sal"
+  ],
+  "pasos": [
+   "Asa, pela y corta los poblanos en rajas.",
+   "Acitrona la cebolla, agrega rajas y cerveza y cocina hasta que se consuma.",
+   "Pon el queso, tapa y deja que se funda. Sirve con tortillas."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/rajas-en-cerveza",
+  "alcohol": true
+ },
+ {
+  "id": "tamales-oaxaquenos",
+  "nombre": "Tamales oaxaqueños de mole",
+  "cat": "antojito",
+  "ganas": 3,
+  "min": 120,
+  "req": [
+   "masa",
+   "manteca",
+   "pollo",
+   "cebolla",
+   "ajo",
+   "mole",
+   "cilantro"
+  ],
+  "opc": [],
+  "otros": [
+   "Hojas de plátano"
+  ],
+  "ing": [
+   "1 kg de masa",
+   "½ taza de manteca",
+   "1 cucharadita de sal",
+   "½ kg de pollo cocido y desmenuzado",
+   "½ cebolla",
+   "2 dientes de ajo",
+   "1 taza de mole preparado",
+   "½ taza de cilantro",
+   "Hojas de plátano"
+  ],
+  "pasos": [
+   "Mezcla la masa con manteca y sal hasta que quede suave.",
+   "Sofríe cebolla y ajo, agrega el pollo, el mole y el cilantro.",
+   "Extiende masa en la hoja asada, pon relleno y envuelve.",
+   "Cuece al vapor hora y media."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/tamales-oaxaquenos"
+ },
+ {
+  "id": "tamales-rojos",
+  "nombre": "Tamales rojos de pollo",
+  "cat": "antojito",
+  "ganas": 3,
+  "min": 120,
+  "req": [
+   "manteca",
+   "pollo",
+   "guajillo",
+   "ajo",
+   "cebolla"
+  ],
+  "opc": [],
+  "otros": [
+   "Harina para tamal",
+   "Hojas de plátano"
+  ],
+  "ing": [
+   "2½ tazas de harina para tamal",
+   "¾ de taza de manteca",
+   "½ cucharada de polvo para hornear",
+   "1 cucharada de sal",
+   "2 tazas de caldo de pollo",
+   "1 pechuga cocida y deshebrada",
+   "4 hojas de plátano",
+   "Para la salsa: chiles guajillo, ajo y cebolla"
+  ],
+  "pasos": [
+   "Licúa los chiles desvenados con ajo y cebolla y fríe la salsa con el pollo hasta que espese.",
+   "Ablanda las hojas en agua caliente.",
+   "Bate la manteca, agrega harina, polvo, sal y caldo poco a poco.",
+   "Arma los tamales con masa y relleno y cuécelos al vapor hora y media."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/tamales-rojos-de-pollo"
+ },
+ {
+  "id": "tamales-rajas",
+  "nombre": "Tamales de rajas con elote y queso",
+  "cat": "antojito",
+  "ganas": 3,
+  "min": 90,
+  "req": [
+   "masa",
+   "manteca",
+   "elote",
+   "poblano",
+   "cebolla",
+   "mantequilla",
+   "crema",
+   "queso_fresco"
+  ],
+  "opc": [],
+  "otros": [
+   "Hojas de plátano"
+  ],
+  "ing": [
+   "1 kg de masa",
+   "250 g de manteca",
+   "1 taza de caldo de pollo",
+   "1 taza de elote",
+   "2 chiles poblanos asados en rajas",
+   "1 cebolla fileteada",
+   "3 cucharadas de mantequilla",
+   "Hojas de plátano",
+   "½ taza de crema",
+   "1 taza de queso desmoronado"
+  ],
+  "pasos": [
+   "Bate la manteca y agrega caldo y masa alternando.",
+   "Saltea cebolla en mantequilla con rajas y elote.",
+   "Arma con masa, relleno y queso y cuece al vapor una hora. Sirve con crema."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/tamales-de-rajas-con-elote-y-queso"
+ },
+ {
+  "id": "tamales-frijol",
+  "nombre": "Tamales de frijol con chipotle",
+  "cat": "antojito",
+  "ganas": 3,
+  "min": 120,
+  "req": [
+   "masa",
+   "manteca",
+   "frijoles_listos",
+   "chipotle",
+   "queso_crema",
+   "crema",
+   "cilantro",
+   "cebolla"
+  ],
+  "opc": [],
+  "otros": [
+   "Hojas de plátano"
+  ],
+  "ing": [
+   "1 kg de masa",
+   "250 g de manteca",
+   "1 taza de caldo de pollo",
+   "2 tazas de frijoles refritos",
+   "12 chiles chipotles",
+   "1 barra de queso crema en bastones",
+   "Hojas de plátano",
+   "1 taza de crema",
+   "½ taza de cilantro y ½ de cebolla picados"
+  ],
+  "pasos": [
+   "Bate la manteca y agrega caldo y masa alternando.",
+   "En cada hoja pon masa, frijoles, un chipotle y una tira de queso; envuelve.",
+   "Cuece al vapor hora y media y sirve con crema, cilantro y cebolla."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/tamales-de-frijol-receta-facil-y-practica"
+ },
+ {
+  "id": "tamales-bola",
+  "nombre": "Tamales de bola chiapanecos",
+  "cat": "antojito",
+  "ganas": 3,
+  "min": 150,
+  "req": [
+   "puerco",
+   "manteca",
+   "masa",
+   "papa",
+   "jitomate",
+   "tomate",
+   "tostadas",
+   "ancho",
+   "guajillo",
+   "achiote",
+   "ajo",
+   "cebolla",
+   "hoja_tamal"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "1 kg de costilla de puerco",
+   "1 kg de manteca",
+   "1 kg de masa",
+   "2 papas",
+   "½ jitomate",
+   "200 g de tomate verde",
+   "6 tostadas",
+   "Comino",
+   "2 chiles anchos",
+   "2 chiles guajillo",
+   "3 cucharadas de achiote",
+   "2 dientes de ajo",
+   "1 cebolla",
+   "Hojas de maíz remojadas",
+   "Sal"
+  ],
+  "pasos": [
+   "Cuece la carne una hora; guarda el caldo.",
+   "Mezcla la masa con papa cocida machacada y manteca; espesa con caldo.",
+   "Licúa chiles, tomates, achiote, tostadas, ajo, cebolla y comino y fríe con la carne.",
+   "Rellena bolas de masa, envuelve en hoja amarrando como bolita y cuece al vapor."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/tamales-de-bola"
+ },
+ {
+  "id": "chongos",
+  "nombre": "Chongos zamoranos",
+  "cat": "postre",
+  "ganas": 2,
+  "min": 90,
+  "req": [
+   "leche"
+  ],
+  "opc": [],
+  "otros": [
+   "Cuajo"
+  ],
+  "ing": [
+   "2 litros de leche",
+   "1 pastilla de cuajo",
+   "2 rajas de canela",
+   "1 taza de azúcar"
+  ],
+  "pasos": [
+   "Disuelve el cuajo en una taza de leche.",
+   "Calienta el resto con azúcar y canela hasta disolver.",
+   "Agrega el cuajo, apaga, tapa y deja que cuaje.",
+   "Corta en trozos y cocina a fuego muy bajo hasta que se forme la miel."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/chongos-zamoranos"
+ },
+ {
+  "id": "jamoncillo",
+  "nombre": "Jamoncillo de leche",
+  "cat": "postre",
+  "ganas": 2,
+  "min": 60,
+  "req": [
+   "leche"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "1 litro de leche",
+   "½ kg de azúcar",
+   "Colorante rojo (opcional)"
+  ],
+  "pasos": [
+   "Hierve la leche con el azúcar sin dejar de mover.",
+   "Cuando espese y se vea el fondo, vacía sobre papel encerado.",
+   "Ya tibio, dale forma con las manos húmedas."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/jamoncillo"
+ },
+ {
+  "id": "besos-nuez",
+  "nombre": "Besos de nuez",
+  "cat": "postre",
+  "ganas": 2,
+  "min": 40,
+  "req": [
+   "mantequilla",
+   "nuez"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "1 taza de mantequilla",
+   "1 cucharadita de vainilla",
+   "6 cucharadas de azúcar",
+   "2 tazas de harina",
+   "1 taza de nuez picada"
+  ],
+  "pasos": [
+   "Acrema la mantequilla con la vainilla, agrega azúcar, harina y nuez.",
+   "Haz bolitas y hornea a 180 °C 15 minutos.",
+   "Revuélcalas en azúcar glas."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/besos-de-nuez"
+ },
+ {
+  "id": "camote-enmielado",
+  "nombre": "Camote enmielado",
+  "cat": "postre",
+  "ganas": 2,
+  "min": 70,
+  "req": [
+   "mantequilla",
+   "piloncillo",
+   "naranja"
+  ],
+  "opc": [],
+  "otros": [
+   "Camote"
+  ],
+  "ing": [
+   "2 camotes pelados",
+   "4 cucharadas de mantequilla",
+   "1 piloncillo",
+   "1 raja de canela",
+   "½ taza de jugo de naranja",
+   "1 rodaja de naranja",
+   "2 anís estrella"
+  ],
+  "pasos": [
+   "Unta los camotes con mantequilla, envuélvelos en aluminio y hornea a 180 °C una hora.",
+   "Cocina piloncillo, canela, anís y naranja 10 minutos hasta tener miel.",
+   "Sirve los camotes bañados."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/camote-enmielado-achicalado"
+ },
+ {
+  "id": "ponche-huevo",
+  "nombre": "Ponche de huevo",
+  "cat": "bebida",
+  "ganas": 1,
+  "min": 20,
+  "req": [
+   "leche",
+   "huevo",
+   "crema"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "2 tazas de leche",
+   "4 yemas",
+   "½ taza de azúcar",
+   "1 cucharadita de canela",
+   "1 cucharadita de vainilla",
+   "1 cucharadita de nuez moscada",
+   "1 taza de crema",
+   "2 clavos"
+  ],
+  "pasos": [
+   "Bate las yemas con el azúcar hasta que esponjen.",
+   "Calienta la leche con canela y clavo sin que hierva.",
+   "Incorpora las yemas batiendo y regresa al fuego bajo con crema, vainilla y nuez moscada hasta que espese un poco."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/ponche-de-huevo"
+ },
+ {
+  "id": "atole-cajeta",
+  "nombre": "Atole de cajeta con nuez",
+  "cat": "bebida",
+  "ganas": 1,
+  "min": 20,
+  "req": [
+   "leche",
+   "nuez"
+  ],
+  "opc": [],
+  "otros": [
+   "Cajeta"
+  ],
+  "ing": [
+   "3 tazas de leche",
+   "4 cucharadas de maicena",
+   "½ taza de nuez",
+   "½ taza de agua",
+   "1 taza de cajeta"
+  ],
+  "pasos": [
+   "Licúa leche, cajeta y nuez y calienta.",
+   "Agrega la maicena disuelta en agua y mueve hasta que espese."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/atole-de-cajeta"
+ },
+ {
+  "id": "atole-pinole",
+  "nombre": "Atole de pinole",
+  "cat": "bebida",
+  "ganas": 1,
+  "min": 25,
+  "req": [
+   "leche"
+  ],
+  "opc": [],
+  "otros": [
+   "Pinole"
+  ],
+  "ing": [
+   "2 tazas de pinole",
+   "1½ litros de leche",
+   "1 raja de canela",
+   "1 taza de azúcar"
+  ],
+  "pasos": [
+   "Disuelve el pinole en medio litro de leche.",
+   "Hierve el resto con canela y agrega el pinole; cocina 10 minutos.",
+   "Endulza moviendo para que no se pegue."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/atole-de-pinole"
+ },
+ {
+  "id": "atole-cacahuate",
+  "nombre": "Atole de cacahuate",
+  "cat": "bebida",
+  "ganas": 1,
+  "min": 20,
+  "req": [
+   "leche",
+   "masa",
+   "piloncillo",
+   "cacahuate"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "1 litro de leche",
+   "75 g de masa",
+   "75 g de piloncillo",
+   "100 g de cacahuates molidos"
+  ],
+  "pasos": [
+   "Tuesta los cacahuates.",
+   "Disuelve la masa en la leche y calienta.",
+   "Al hervir, agrega piloncillo y cacahuate y hierve 2 minutos."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/atole-de-cacahuate"
+ },
+ {
+  "id": "atole-tamarindo",
+  "nombre": "Atole de tamarindo",
+  "cat": "bebida",
+  "ganas": 1,
+  "min": 20,
+  "req": [
+   "leche",
+   "piloncillo"
+  ],
+  "opc": [],
+  "otros": [
+   "Pulpa de tamarindo"
+  ],
+  "ing": [
+   "½ taza de pulpa o concentrado de tamarindo",
+   "1½ litros de leche",
+   "½ taza de fécula de maíz",
+   "½ cono de piloncillo",
+   "1 raja de canela"
+  ],
+  "pasos": [
+   "Hierve la leche con la canela.",
+   "Agrega la fécula disuelta en una taza de leche y mueve hasta que hierva.",
+   "Añade tamarindo y piloncillo y cocina hasta disolver."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/atole-de-tamarindo"
  }
 ];
