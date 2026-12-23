@@ -7,7 +7,8 @@ for (const r of RECETAS) {
   for (const id of [...r.req, ...r.opc]) assert.ok(INGREDIENTES[id], `${r.id}: ingrediente desconocido ${id}`);
   assert.ok([1, 2, 3].includes(r.ganas) && r.pasos.length > 0, r.id);
   assert.ok(CATEGORIAS.some(c => c.id === r.cat), `${r.id}: tipo desconocido ${r.cat}`);
-  if (r.fuente) { // de Excélsior: trae su propia lista de ingredientes
+  if (r.fuente) { // de internet: trae su propia lista de ingredientes y su origen
+    assert.ok(r.fuente.startsWith('https://') && r.origen, r.id);
     assert.ok(r.ing.length > 0 && Array.isArray(r.otros), r.id);
     continue;
   }
@@ -55,7 +56,7 @@ assert.ok(!r.listas.some(e => ['postre', 'bebida'].includes(e.receta.cat)), 'pos
 assert.ok(ids('hoja santa').includes('pollo-acuyo'), 'busca en la lista de la fuente');
 
 assert.ok(recetario(RECETAS, { alcohol: 'con' }).every(x => x.alcohol) && recetario(RECETAS, { alcohol: 'con' }).length > 0);
-assert.ok(recetario(RECETAS, { fuente: 'casa' }).every(x => !x.fuente));
+assert.ok(recetario(RECETAS, { fuente: 'casa' }).every(x => !x.fuente) && recetario(RECETAS, { fuente: 'web' }).every(x => x.fuente));
 assert.equal(recetario(RECETAS).length, RECETAS.length);
 
 const p = paginar([1, 2, 3, 4, 5], 9, 2);

@@ -40,7 +40,7 @@ export function recetario(recetas, { cat = 'todas', alcohol = 'todas', fuente = 
   return recetas
     .filter(r => (cat === 'todas' || r.cat === cat)
       && (alcohol === 'todas' || (alcohol === 'con') === !!r.alcohol)
-      && (fuente === 'todas' || (fuente === 'excelsior') === !!r.fuente))
+      && (fuente === 'todas' || (fuente === 'web') === !!r.fuente))
     .sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
 }
 

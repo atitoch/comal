@@ -1,5 +1,5 @@
-import { GRUPOS, INGREDIENTES, RECETAS, GANAS, LO_DE_SIEMPRE, CATEGORIAS } from './data.js?v=4';
-import { sugerir, evaluar, buscar, recetario, paginar } from './logic.js?v=4';
+import { GRUPOS, INGREDIENTES, RECETAS, GANAS, LO_DE_SIEMPRE, CATEGORIAS } from './data.js?v=5';
+import { sugerir, evaluar, buscar, recetario, paginar } from './logic.js?v=5';
 
 const KEY = 'comal:v1';
 const POR_PAGINA = 12;
@@ -11,7 +11,7 @@ const state = {
   tengo: new Set((guardado.tengo ?? LO_DE_SIEMPRE).filter(id => INGREDIENTES[id])),
   rcat: guardado.rcat ?? 'todas',
   ralcohol: guardado.ralcohol ?? 'todas',
-  rfuente: guardado.rfuente ?? 'todas',
+  rfuente: ['todas', 'casa', 'web'].includes(guardado.rfuente) ? guardado.rfuente : 'todas',
   vista: 'que',
   abierta: null,
   q: '',
@@ -54,7 +54,7 @@ $('r-cat').innerHTML = [{ id: 'todas', nombre: 'Todas' }, ...CATEGORIAS].map(c =
 const segmento = (name, opciones) => opciones.map(([v, t]) => `
   <label><input type="radio" name="${name}" value="${v}" ${state[name] === v ? 'checked' : ''}><span>${t}</span></label>`).join('');
 $('r-alcohol').innerHTML = segmento('ralcohol', [['todas', 'Todas'], ['sin', 'Sin alcohol'], ['con', 'Con alcohol']]);
-$('r-fuente').innerHTML = segmento('rfuente', [['todas', 'Todas'], ['casa', 'De la casa'], ['excelsior', 'Excélsior']]);
+$('r-fuente').innerHTML = segmento('rfuente', [['todas', 'Todas'], ['casa', 'De la casa'], ['web', 'De internet']]);
 
 function pintarFiltros() {
   document.querySelectorAll('#despensa .chip').forEach(c => c.setAttribute('aria-pressed', state.tengo.has(c.dataset.id)));
@@ -126,7 +126,7 @@ function fila(e, i, tipo) {
     izquierda = `<h3 class="mn-label">Necesitas · para 4</h3><ul class="ing">${ing}</ul>
       ${opc ? `<h3 class="mn-label">Si hay, súmale</h3><ul class="ing">${opc}</ul>` : ''}`;
   }
-  const fuente = r.fuente ? `<a class="source" href="https://www.excelsior.com.mx/recetas/${r.fuente}" target="_blank" rel="noopener">Receta completa en Excélsior<span aria-hidden="true"> ↗</span></a>` : '';
+  const fuente = r.fuente ? `<a class="source" href="${r.fuente}" target="_blank" rel="noopener">Receta completa en ${r.origen}<span aria-hidden="true"> ↗</span></a>` : '';
   return `
     <li class="recipe ${abierta ? 'open' : ''}" style="animation-delay:${Math.min(i, 8) * 30}ms">
       <button type="button" class="mn-row" data-id="${r.id}" aria-expanded="${abierta}" aria-controls="d-${r.id}">
@@ -256,7 +256,7 @@ $('listas').addEventListener('click', e => {
 // --- Vistas: #recetario o la principal ---
 const HERO = {
   que: ['Comida de diario', '¿Qué hago de <strong>comer</strong>?', 'Dime cuántas ganas tienes, cuánto quieres gastar y qué hay en la cocina.'],
-  recetario: ['Tu biblioteca', 'El <strong>recetario</strong>', `${RECETAS.length} recetas: las de diario y las de Excélsior que pasan el filtro. Para cuando quieras probar algo distinto.`],
+  recetario: ['Tu biblioteca', 'El <strong>recetario</strong>', `${RECETAS.length} recetas: las de diario y las de Excélsior y Cocina Fácil que pasan el filtro. Para cuando quieras probar algo distinto.`],
 };
 function pintarVista() {
   state.vista = location.hash === '#recetario' ? 'recetario' : 'que';

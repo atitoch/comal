@@ -1,0 +1,2875 @@
+// Recetas de recetarios en línea (Excélsior, Cocina Fácil) que pasan el filtro: mexicanas, sin quesos raros.
+// ing: lista de ingredientes de la fuente. pasos: resumen propio. otros: lo que no está en el catálogo de precios.
+export const EXTERNAS = [
+ {
+  "id": "tortitas-camaron",
+  "nombre": "Tortitas de camarón seco",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 40,
+  "req": [
+   "huevo",
+   "pan_molido"
+  ],
+  "opc": [
+   "nopales"
+  ],
+  "otros": [
+   "Camarón seco"
+  ],
+  "ing": [
+   "150 gramos de camarón seco entero",
+   "4 huevos a temperatura ambiente (separa claras de yemas)",
+   "3 cucharadas soperas de pan molido o galleta salada molida",
+   "1 cucharada sopera de harina de trigo: (opcional)",
+   "½ taza de nopales cocidos, escurridos y cortados en cubos muy pequeños (opcional)",
+   "Aceite vegetal neutro para freír",
+   "Sal"
+  ],
+  "pasos": [
+   "Quita cabeza y patas al camarón, tuéstalo 2 o 3 minutos a fuego muy bajo, déjalo enfriar y muélelo hasta hacerlo polvo. Cuélalo.",
+   "Bate las claras a punto de turrón y agrega las yemas una por una, solo hasta que se integren.",
+   "Incorpora el polvo de camarón y el pan molido con movimientos envolventes. Si usas nopales, bien secos y al final.",
+   "Fríe cucharadas de la mezcla en aceite a fuego medio, como un minuto por lado, y escurre en papel. Van en romeritos o en caldillo de jitomate."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/como-hacer-tortitas-camaron-para-romeritos-esponjosas-y-tradicionales"
+ },
+ {
+  "id": "pechuga-ciruela",
+  "nombre": "Pechuga en salsa de ciruela pasa y chipotle",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 50,
+  "req": [
+   "pollo",
+   "chipotle",
+   "cebolla",
+   "ajo"
+  ],
+  "opc": [],
+  "otros": [
+   "Ciruela pasa",
+   "Naranja"
+  ],
+  "ing": [
+   "Para el pollo:",
+   "3 pechugas de pollo grandes sin piel ni hueso, cortadas por la mitad a lo largo o abiertas en mariposa para obtener 6 filetes",
+   "2 cucharadas de aceite de oliva virgen extra",
+   "30 gramos de mantequilla sin sal",
+   "1 cucharadita de ajo en polvo",
+   "½ cucharadita de tomillo seco",
+   "Sal fina",
+   "Pimienta negra recién molida al gusto",
+   "Para la salsa de ciruela pasa picante:",
+   "250 gramos de ciruelas pasas sin hueso",
+   "2 a 3 chiles chipotles adobados de lata (más 1 cucharada de su adobo; usa 2 para un picor suave y aromático, o 3 a 4 si tus invitados disfrutan un picor marcado)",
+   "1 taza de caldo de pollo",
+   "¾ de taza de jugo de naranja recién exprimido o ½ taza de vino tinto seco",
+   "½ cebolla blanca mediana finamente picada",
+   "2 dientes de ajo grandes laminados",
+   "1 cucharada de vinagre de manzana",
+   "1 cucharada de miel de abeja o piloncillo rallado (opcional)",
+   "1 ramita de canela pequeña o 1 pizca de clavo molido",
+   "1 cucharadita de salsa inglesa o salsa de soya",
+   "Sal y pimienta al gusto",
+   "Para decorar al momento de servir:",
+   "3 o 4 ciruelas pasas extra cortadas en mitades",
+   "Nuez pecana o almendra fileteada ligeramente tostada",
+   "Hojas frescas de romero o tomillo"
+  ],
+  "pasos": [
+   "Remoja las ciruelas en el jugo de naranja unos 15 minutos.",
+   "Acitrona la cebolla con el ajo y la canela. Sin la canela, licúalo con las ciruelas y su jugo, los chipotles, el caldo, el vinagre y la miel.",
+   "Hierve la salsa a fuego bajo 10 a 12 minutos, moviendo, hasta que cubra el dorso de una cuchara.",
+   "Sazona los filetes y dóralos 4 o 5 minutos por lado en aceite con mantequilla. Báñalos con la salsa y deja 2 minutos más."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/prepara-pechuga-pollo-salsa-ciruela-pasa-picante-receta-facil-para-navidad-y-ano-nuevo"
+ },
+ {
+  "id": "carne-polaca",
+  "nombre": "Carne polaca con col",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 120,
+  "req": [
+   "puerco",
+   "jitomate",
+   "chipotle",
+   "repollo",
+   "cebolla"
+  ],
+  "opc": [],
+  "otros": [
+   "Puré de tomate",
+   "Cátsup"
+  ],
+  "ing": [
+   "700 gramos de pierna de cerdo",
+   "3 litros de agua",
+   "5 hojas de laurel",
+   "Pimienta entera al gusto",
+   "Sal de grano al gusto",
+   "2 jitomates maduros",
+   "½ taza de salsa cátsup",
+   "2 chiles chipotles en adobo",
+   "200 gramos de puré de tomate",
+   "½ col o repollo",
+   "1 cebolla",
+   "Aceite vegetal"
+  ],
+  "pasos": [
+   "Cuece la pierna en trozos con laurel, pimienta y sal hasta que esté suave (40 minutos en olla exprés). Deshébrala y guarda un poco de caldo.",
+   "Licúa los jitomates con la cátsup, el puré de tomate y los chipotles.",
+   "Sofríe la cebolla fileteada, agrega la col en tiras y tapa unos minutos para que se suavice.",
+   "Vierte la salsa, deja que hierva, agrega la carne (y caldo si se ve seco) y cocina 10 minutos a fuego bajo."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/receta-mexicana-carne-polaca-col"
+ },
+ {
+  "id": "atole-guayaba",
+  "nombre": "Atole de guayaba",
+  "cat": "bebida",
+  "ganas": 2,
+  "min": 35,
+  "req": [
+   "masa"
+  ],
+  "opc": [],
+  "otros": [
+   "Guayaba"
+  ],
+  "ing": [
+   "5 ½ tazas de agua",
+   "250 gramos de guayabas maduras",
+   "80 gramos de masa de maíz nixtamalizado",
+   "½ taza de azúcar (ajustar al gusto)",
+   "1 raja de canela",
+   "1 cucharadita de esencia de vainilla"
+  ],
+  "pasos": [
+   "Cuece las guayabas en cuartos con una taza de agua, 8 a 10 minutos. Licúalas con su agua y cuela.",
+   "Disuelve la masa en media taza de agua.",
+   "Calienta el resto del agua con la canela y agrega la masa poco a poco sin dejar de mover. Cocina 10 a 15 minutos, hasta que espese.",
+   "Añade el puré de guayaba, el azúcar y la vainilla; un par de minutos más a fuego bajo y sirve caliente."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/reconfortante-atole-guayaba-para-frio-preparalo-con-sin-masa-maiz"
+ },
+ {
+  "id": "ponche-granada",
+  "nombre": "Ponche de granada estilo Jalisco",
+  "cat": "bebida",
+  "ganas": 3,
+  "min": 45,
+  "req": [],
+  "opc": [],
+  "otros": [
+   "Granada",
+   "Mezcal, tequila o aguardiente",
+   "Nuez",
+   "Cacahuate"
+  ],
+  "ing": [
+   "6 u 8 granadas rojas frescas y maduras",
+   "1 taza de granos de granada (para decorar y aportar textura en copa)",
+   "400 a 500 ml de alcohol de caña puro de 96° diluido en jarabe, o aguardiente de caña artesanal, mezcal regional o tequila blanco de agave al 40% de volumen alcohólico",
+   "350 a 400 gramos de azúcar estándar o azúcar mascabado claro (ajustable)",
+   "250 ml de agua",
+   "80 gramos de nuez pecana criolla, tostada a temperatura media y picada finamente",
+   "80 gramos de cacahuate tostado sin sal, ligeramente troceado",
+   "1 raja de canela (opcional)"
+  ],
+  "pasos": [
+   "Desgrana las granadas dentro de agua. Aparta una taza de granos y exprime el resto en una manta para sacar el jugo; sin licuadora.",
+   "Haz un jarabe con el agua, el azúcar y la canela: 4 o 5 minutos de hervor suave. Deja enfriar.",
+   "Mezcla el jugo con el jarabe y agrega el destilado poco a poco, probando.",
+   "Añade la nuez, el cacahuate y los granos. Deja reposar tapado de 24 a 48 horas en un lugar fresco y sirve frío."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/ponche-granada-estilo-jalisco-joya-tradicional-para-disfrutar-ano",
+  "alcohol": true
+ },
+ {
+  "id": "bistec-encebollado",
+  "nombre": "Bistec encebollado con papas",
+  "cat": "comida",
+  "ganas": 2,
+  "min": 45,
+  "req": [
+   "bistec",
+   "cebolla",
+   "papa",
+   "ajo"
+  ],
+  "opc": [
+   "jalapeno"
+  ],
+  "otros": [],
+  "ing": [
+   "Para la marinada:",
+   "700 g de bistec de res",
+   "3 dientes de ajo finamente picados o prensados",
+   "2 cucharadas de jugo sazonador o salsa inglesa (Worcestershire)",
+   "1 cucharada de vinagre blanco o de manzana",
+   "1 cucharadita de comino molido",
+   "1 cucharadita de orégano seco desmenuzado",
+   "Sal fina y pimienta negra recién molida al gusto",
+   "Para la guarnición:",
+   "2 cebollas blancas o amarillas grandes, cortadas en juliana",
+   "3 papas medianas, peladas y cortadas en rodajas o en bastones",
+   "2 cucharadas de aceite vegetal",
+   "1 cucharada de mantequilla sin sal",
+   "120 ml de caldo de res o agua",
+   "1 chile verde jalapeño o serrano cortado en tiras (opcional)"
+  ],
+  "pasos": [
+   "Marina el bistec con ajo, salsa inglesa, vinagre, comino, orégano, sal y pimienta, de 15 a 20 minutos.",
+   "Dora las papas en rodajas 6 a 8 minutos y apártalas.",
+   "Sella la carne por tandas a fuego alto, uno o dos minutos por lado.",
+   "En la misma sartén cocina la cebolla en juliana con mantequilla 5 a 7 minutos, raspando el fondo.",
+   "Regresa papas y carne, agrega medio vaso de caldo, tapa y deja 8 a 10 minutos a fuego bajo."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/como-cocinar-bistec-encebollado-con-papas-lleno-sabor-para-dia"
+ },
+ {
+  "id": "sopa-lima",
+  "nombre": "Sopa de lima yucateca",
+  "cat": "sopa",
+  "ganas": 2,
+  "min": 30,
+  "req": [
+   "pollo",
+   "cebolla",
+   "jitomate",
+   "ajo",
+   "tortilla"
+  ],
+  "opc": [],
+  "otros": [
+   "Lima",
+   "Chile dulce o pimiento"
+  ],
+  "ing": [
+   "1 pechuga de pollo hervida y deshebrada",
+   "1 cebolla blanca fileteada",
+   "4 jitomates cortados en cubos medianos",
+   "4 dientes de ajo finamente picados",
+   "1 ½ chile dulce desvenado y sin semillas, picado",
+   "1 ½ litro de caldo de pollo",
+   "3 limas cortadas en rodajas",
+   "½ cucharadita de orégano",
+   "1 cucharadita de pimienta quebrada",
+   "2 cucharadas de aceite de oliva",
+   "Sal al gusto",
+   "Jugo de lima, al gusto",
+   "2 tazas de tiras de tortillas fritas"
+  ],
+  "pasos": [
+   "Sofríe la cebolla, el ajo y el chile dulce hasta que se suavicen. Agrega el pollo deshebrado y cocina 3 minutos.",
+   "Vierte el caldo con orégano, pimienta y sal. Cuando hierva, agrega las rodajas de lima y deja 10 minutos.",
+   "Sirve con tiras de tortilla frita y unas gotas de lima."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/autentica-sopa-lima-yucateca-lista-menos-30-minutos"
+ },
+ {
+  "id": "tostadas-cerdo",
+  "nombre": "Tostadas de carne de puerco",
+  "cat": "antojito",
+  "ganas": 1,
+  "min": 15,
+  "req": [
+   "tostadas",
+   "frijoles_listos",
+   "puerco",
+   "lechuga"
+  ],
+  "opc": [
+   "queso_fresco",
+   "crema",
+   "aguacate"
+  ],
+  "otros": [],
+  "ing": [
+   "400 g de carne de cerdo cocida restante (pierna, lomo, carnitas o cochinita pibil)",
+   "8 tostadas de maíz horneadas o frotadas en aceite",
+   "1 taza de frijoles refritos calientes (negros o bayos)",
+   "2 tazas de lechuga romana o romana cortada en finas tiras",
+   "Acompañamientos:",
+   "1/2 taza de queso fresco desmoronado (cotija, panela o queso seco)",
+   "1/2 taza de crema ácida de mesa",
+   "1 aguacate en rebanadas o cubos",
+   "Salsa verde o roja al gusto",
+   "Cebolla morada desflemada o encurtida"
+  ],
+  "pasos": [
+   "Deshebra la carne ya cocida y caliéntala 3 a 5 minutos con poquito aceite.",
+   "Unta frijoles en cada tostada y pon encima carne, lechuga, crema, queso y aguacate.",
+   "Sirve con salsa al momento para que no se aguade la tostada."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/arte-recalentado-tostadas-carne-cerdo-con-que-sobro-noche-mexicana"
+ },
+ {
+  "id": "mezcalita-tamarindo",
+  "nombre": "Mezcalita de tamarindo",
+  "cat": "bebida",
+  "ganas": 1,
+  "min": 5,
+  "req": [
+   "limon"
+  ],
+  "opc": [],
+  "otros": [
+   "Mezcal",
+   "Pulpa de tamarindo",
+   "Chamoy"
+  ],
+  "ing": [
+   "2 onzas de mezcal joven o blanco",
+   "1.5 onzas de concentrado o pulpa natural de tamarindo",
+   "1 onza de jugo de limón verde recién exprimido",
+   "0.75 onzas de jarabe natural o miel de agave",
+   "Hielo",
+   "Para el escarchado y adorno:",
+   "2 cucharadas de chile en polvo con sal",
+   "1 cucharada de salsa de tamarindo densa o chamoy",
+   "1 pizca de sal de gusano o sal de mar fina (opcional)",
+   "Rodajas de limón o varitas de tamarindo natural"
+  ],
+  "pasos": [
+   "Escarcha el vaso con chamoy y chile en polvo con sal, y llénalo de hielo.",
+   "Agita el mezcal, el tamarindo, el limón y el jarabe con hielo de 12 a 15 segundos.",
+   "Sirve colado. Si la quieres frapé, licúa todo con un vaso de hielo."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/brindar-como-debe-prepara-mejores-mezcalitas-tamarindo-para-noche-mexicana",
+  "alcohol": true
+ },
+ {
+  "id": "glorias",
+  "nombre": "Glorias de Linares",
+  "cat": "postre",
+  "ganas": 3,
+  "min": 120,
+  "req": [],
+  "opc": [],
+  "otros": [
+   "Leche",
+   "Nuez"
+  ],
+  "ing": [
+   "1 litro de leche de cabra pasteurizada (puedes usar de vaca)",
+   "350 gramos de azúcar",
+   "1/4 de cucharadita de bicarbonato de sodio",
+   "1 cucharadita de extracto de vainilla",
+   "150 gramos de nuez pecana, picada",
+   "Una pizca de sal"
+  ],
+  "pasos": [
+   "En una cacerola de fondo grueso pon la leche con el azúcar, el bicarbonato, la vainilla y la sal, a fuego medio-bajo, sin que hierva.",
+   "Baja el fuego y mueve sin parar hasta que espese, tome color de cajeta y se despegue del fondo. Lleva tiempo; a fuego alto se quema.",
+   "Deja enfriar, forma bolitas y pásalas por la nuez picada. Envuélvelas en celofán rojo."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/tradicionales-glorias-linares-dulce-leche-mas-rico-hecho-casa"
+ },
+ {
+  "id": "chileatole",
+  "nombre": "Chileatole verde",
+  "cat": "sopa",
+  "ganas": 3,
+  "min": 60,
+  "req": [
+   "elote",
+   "masa",
+   "serrano",
+   "poblano",
+   "epazote",
+   "cebolla",
+   "ajo"
+  ],
+  "opc": [
+   "queso_fresco",
+   "limon"
+  ],
+  "otros": [],
+  "ing": [
+   "6 piezas de elote blanco fresco con hojas (3 elotes rebanados en ruedas gruesas y 3 elotes desgranados)",
+   "2.5 litros de agua potable o caldo de pollo casero",
+   "200 gramos de masa de maíz nixtamalizada fresca",
+   "4 chiles serranos o jalapeños frescos",
+   "2 chiles poblanos grandes, asados, pelados y sin semillas",
+   "1 taza de hojas de epazote fresco, lavado y desinfectado",
+   "1 taza de hojas de espinaca fresca (opcional)",
+   "1/2 cebolla blanca en trozos",
+   "2 dientes de ajo pelados",
+   "2 cucharadas de manteca de cerdo o aceite vegetal",
+   "Sal de grano al gusto",
+   "Para acompañar:",
+   "1/2 taza de queso Cotija o queso fresco desmoronado",
+   "1/2 taza de mayonesa (opcional)",
+   "4 limones partidos en cuartos",
+   "Chile seco en polvo (chile piquín o cascabel) al gusto"
+  ],
+  "pasos": [
+   "Corta tres elotes en ruedas y desgrana otros tres. Cuécelos en el agua o caldo con sal hasta que estén suaves.",
+   "Licúa los serranos, los poblanos asados, el epazote, la cebolla y el ajo con poca agua. Fríelo 5 minutos y pásalo a la olla.",
+   "Disuelve la masa en taza y media de agua, cuélala y agrégala moviendo. Hierve suave 15 minutos, hasta que espese.",
+   "Sirve con queso, limón y chile en polvo."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/chileatole-verde-tradicional-receta-paso-paso-para-fiestas-patrias"
+ },
+ {
+  "id": "pozole-negro",
+  "nombre": "Pozole negro",
+  "cat": "sopa",
+  "ganas": 3,
+  "min": 180,
+  "req": [
+   "maiz_pozolero",
+   "puerco",
+   "ajo",
+   "cebolla",
+   "pasilla",
+   "tortilla"
+  ],
+  "opc": [
+   "rabano",
+   "lechuga",
+   "limon",
+   "aguacate",
+   "tostadas"
+  ],
+  "otros": [
+   "Chile mulato",
+   "Huitlacoche"
+  ],
+  "ing": [
+   "Para la base del pozole:",
+   "1 kg de maíz cacahuazintle precocido",
+   "1.5 kg de carne de cerdo (combinación de espinazo, pierna y pulpa)",
+   "1 cabeza entera de ajo, partida a la mitad",
+   "1 cebolla blanca grande entera",
+   "3 hojas de laurel fresco",
+   "Agua mineral o potable (alrededor de 5 a 6 litros)",
+   "Sal de grano gruesa al gusto",
+   "Para el adobo negro:",
+   "4 chiles pasilla secos, limpios y desvenados",
+   "3 chiles mulatos",
+   "2 chiles morita (opcional, para aportar toque picante y ahumado)",
+   "1 tortilla de maíz quemada directo al fuego hasta carbonizar",
+   "200 g de huitlacoche fresco o en lata",
+   "3 dientes de ajo",
+   "1/2 cebolla fileteada",
+   "1 cucharadita de orégano seco mexicano",
+   "1/2 cucharadita de comino entero",
+   "Manteca de cerdo tradicional (2 cucharadas para refreír el adobo)",
+   "Para acompañar y servir:",
+   "Rábanos cortados en rodajas finas",
+   "Lechuga orejona o col finamente rebanada",
+   "Cebolla picada en cubos pequeños",
+   "Orégano seco molido",
+   "Chile piquín en polvo",
+   "Limones partidos por la mitad",
+   "Aguacate en cubos",
+   "Tostadas de maíz y crema ácida"
+  ],
+  "pasos": [
+   "Cuece el maíz con ajo, cebolla y laurel hasta que reviente. Agrega la carne con sal y cocina una hora; sácala y córtala.",
+   "Asa los chiles, quema una tortilla hasta que quede negra y remoja los chiles 15 minutos.",
+   "Licúa chiles, tortilla, huitlacoche, ajo, cebolla, comino y orégano con caldo. Fríe en manteca 10 a 12 minutos.",
+   "Pasa la salsa a la olla con la carne y hierve 25 a 30 minutos. Sirve con rábano, lechuga, limón y tostadas."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/como-preparar-pozole-negro-autentico-receta-diferente-para-15-septiembre"
+ },
+ {
+  "id": "pancita",
+  "nombre": "Pancita",
+  "cat": "sopa",
+  "ganas": 3,
+  "min": 210,
+  "req": [
+   "guajillo",
+   "ancho",
+   "pasilla",
+   "jitomate",
+   "ajo",
+   "cebolla",
+   "epazote",
+   "limon"
+  ],
+  "opc": [
+   "arbol"
+  ],
+  "otros": [
+   "Pancita de res",
+   "Pata de res"
+  ],
+  "ing": [
+   "Para la carne y su limpieza:",
+   "1.5 kg de pancita de res surtida (panal, libro, toalla y cuajo) picada en bocados",
+   "1 pata de res limpia y cortada en cuatro partes",
+   "1/2 taza de sal gruesa de grano",
+   "Jugo de 5 limones frescos y sus cáscaras",
+   "1/2 taza de vinagre blanco",
+   "1 cabeza de ajo grande cortada por la mitad",
+   "1 cebolla blanca grande",
+   "3 hojas de laurel seco",
+   "4 a 5 litros de agua",
+   "Para el adobo de chiles secos:",
+   "6 chiles guajillo desvenados y sin semillas",
+   "2 chiles ancho desvenados y sin semillas",
+   "2 chiles pasilla desvenados y sin semillas",
+   "2 chiles de árbol secos (opcional, para mayor picor)",
+   "2 jitomates maduros asados",
+   "4 dientes de ajo pelados",
+   "1/2 cebolla blanca troceada",
+   "1/2 cucharadita de comino entero",
+   "1/2 cucharadita de pimienta negra entera",
+   "1/2 cucharadita de orégano seco",
+   "1 clavo de olor",
+   "1 cucharada de manteca de cerdo (o aceite vegetal)",
+   "Para el emplatado:",
+   "1 manojo generoso de epazote fresco lavado",
+   "Sal de grano al gusto",
+   "Cebolla blanca finamente picada",
+   "Orégano seco frotado",
+   "Chile de árbol seco tostado y quebrado",
+   "Limones partidos por la mitad",
+   "Tortillas de maíz calientes"
+  ],
+  "pasos": [
+   "Lava la pancita y la pata frotándolas con sal y limón, remójalas 20 minutos en agua con vinagre y enjuaga.",
+   "Cuécelas con ajo, cebolla y laurel unas 2½ horas (50 minutos en olla exprés).",
+   "Tuesta los chiles, remójalos 15 minutos y licúalos con los jitomates asados, ajo, cebolla, especias y caldo. Cuela y fríe 10 minutos.",
+   "Agrega el adobo y el epazote a la olla y deja 30 minutos a fuego bajo. Sirve con cebolla, orégano, chile de árbol y limón."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/como-hacer-pancita-tradicional-receta-domingos-cuando-antoje"
+ },
+ {
+  "id": "volcanes-arrachera",
+  "nombre": "Volcanes de arrachera con chorizo",
+  "cat": "antojito",
+  "ganas": 1,
+  "min": 25,
+  "req": [
+   "tortilla",
+   "chorizo",
+   "queso_fundir"
+  ],
+  "opc": [
+   "cilantro",
+   "limon"
+  ],
+  "otros": [
+   "Arrachera"
+  ],
+  "ing": [
+   "4 tortillas de maíz",
+   "400 gramos de arrachera marinada",
+   "150 gramos de chorizo",
+   "200 gramos de queso Oaxaca deshebrado",
+   "1 cucharada de aceite vegetal"
+  ],
+  "pasos": [
+   "Limpia la arrachera y ásala a fuego alto. Deja reposar 5 minutos y córtala en cubos.",
+   "Dora el chorizo desmoronado y mézclalo con la carne.",
+   "Tuesta las tortillas en el comal hasta que queden firmes, pon queso encima hasta que se funda y luego la carne.",
+   "Sirve con cilantro, cebolla, salsa y limón."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/deliciosos-volcanes-arrachera-con-chorizo-y-mucho-queso"
+ },
+ {
+  "id": "huaraches-nopal",
+  "nombre": "Huaraches de nopal",
+  "cat": "antojito",
+  "ganas": 2,
+  "min": 30,
+  "req": [
+   "nopales",
+   "frijoles_listos",
+   "lechuga",
+   "queso_fresco"
+  ],
+  "opc": [
+   "pollo",
+   "crema",
+   "aguacate",
+   "cilantro"
+  ],
+  "otros": [],
+  "ing": [
+   "Base del huarache:",
+   "4 nopales medianos y limpios (sin espinas ni bordes duros)",
+   "1 cucharadita de aceite de oliva virgen extra o aceite de aguacate",
+   "Sal y pimienta negra recién molida al gusto",
+   "1 ½ tazas de frijoles cocidos",
+   "1/4 de cebolla blanca picada finamente",
+   "1 diente de ajo pequeño",
+   "1/2 cucharadita de comino en polvo",
+   "Toppings:",
+   "1 taza de pechuga de pollo deshebrada, carne de res asada en tiras, o champiñones salteados para versión vegetariana",
+   "100 g de queso fresco, panela o cotija desmoronado",
+   "1/2 taza de crema ácida reducida en grasa o yogur griego natural sin azúcar",
+   "1 taza de lechuga romana o picadita en tiras delgadas",
+   "Para servir:",
+   "1 aguacate mediano rebanado",
+   "Salsa verde o roja martajada al gusto",
+   "Cilantro fresco picado y cebolla morada desflemada"
+  ],
+  "pasos": [
+   "Acitrona cebolla y ajo, agrega los frijoles con comino y machácalos 5 minutos.",
+   "Unta los nopales enteros con aceite y sal y ásalos en el comal 3 o 4 minutos por lado.",
+   "Unta frijol en cada nopal y pon pollo o carne, lechuga, queso, aguacate, crema y salsa."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/como-preparar-huaraches-nopal-nutritivos-y-llenos-sabor"
+ },
+ {
+  "id": "pechugas-huitlacoche",
+  "nombre": "Pechugas en salsa de huitlacoche",
+  "cat": "comida",
+  "ganas": 2,
+  "min": 45,
+  "req": [
+   "pollo",
+   "cebolla",
+   "ajo",
+   "epazote",
+   "crema"
+  ],
+  "opc": [
+   "serrano",
+   "poblano"
+  ],
+  "otros": [
+   "Huitlacoche"
+  ],
+  "ing": [
+   "Para las pechugas:",
+   "4 pechugas de pollo deshuesadas y sin piel",
+   "2 cucharadas de aceite de oliva o mantequilla sin sal",
+   "1 cucharadita de ajo en polvo",
+   "Sal de grano y pimienta negra recién molida al gusto",
+   "Para la salsa de huitlacoche:",
+   "300 g de huitlacoche fresco (o en conserva, bien escurrido)",
+   "1/2 cebolla blanca grande, finamente picada",
+   "2 dientes de ajo, picados finamente",
+   "1 rama de epazote fresco",
+   "1 cucharada de mantequilla sin sal",
+   "1 taza de crema ácida",
+   "1/2 taza de caldo de pollo concentrado",
+   "90 g de queso crema a temperatura ambiente (opcional)",
+   "1 chile serrano o poblano asado y desvenado (opcional, para un toque sutil de picor)",
+   "Sal y pimienta al gusto"
+  ],
+  "pasos": [
+   "Sazona las pechugas con sal, pimienta y ajo en polvo. Séllalas 5 o 6 minutos por lado y apártalas.",
+   "En la misma sartén acitrona cebolla y ajo en mantequilla; agrega el huitlacoche, el epazote y el chile, de 7 a 10 minutos.",
+   "Licúa dos terceras partes con el caldo y la crema y regrésalo a la sartén con el resto. Hierve suave 3 a 5 minutos.",
+   "Mete las pechugas, tapa y cocina 4 o 5 minutos más."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/pechugas-pollo-banadas-salsa-huitlacoche-manjar-azteca-mesa"
+ },
+ {
+  "id": "agua-sandia",
+  "nombre": "Agua de sandía con limón y menta",
+  "cat": "bebida",
+  "ganas": 1,
+  "min": 10,
+  "req": [
+   "limon"
+  ],
+  "opc": [],
+  "otros": [
+   "Sandía",
+   "Menta o hierbabuena"
+  ],
+  "ing": [
+   "1 kilo de sandía",
+   "Jugo de 3 a 4 limones",
+   "15 hojas de menta fresca",
+   "Azúcar, miel o el endulzante de tu preferencia (opcional)",
+   "1 taza de agua",
+   "Hielos al gusto"
+  ],
+  "pasos": [
+   "Licúa la sandía en cubos con una taza de agua.",
+   "Pásala a una jarra con el jugo de limón, la menta y hielo. Endulza si quieres y sirve fría."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/agua-sandia-con-limon-y-menta-receta-facil-y-refrescante"
+ },
+ {
+  "id": "burritos-desayuno",
+  "nombre": "Burritos de desayuno para congelar",
+  "cat": "desayuno",
+  "ganas": 2,
+  "min": 35,
+  "req": [
+   "tortilla_harina",
+   "huevo",
+   "papa",
+   "jamon",
+   "queso_fundir"
+  ],
+  "opc": [],
+  "otros": [
+   "Leche"
+  ],
+  "ing": [
+   "6 tortillas de harina de tamaño grande (especiales para burritos)",
+   "6 piezas de huevo fresco",
+   "2 tazas de papa natural rallada",
+   "1 taza de queso tipo manchego (o similar que funda bien), rallado",
+   "½ taza de jamón de pierna, picado en cubos pequeños",
+   "¼ de taza de leche entera",
+   "2 cucharadas de aceite vegetal o mantequilla",
+   "Sal fina y pimienta negra recién molida al gusto"
+  ],
+  "pasos": [
+   "Ralla la papa, exprímela en un trapo, sazónala y dórala compacta por los dos lados.",
+   "Bate los huevos con la leche, sal y pimienta, y revuélvelos a fuego medio-bajo.",
+   "Rellena cada tortilla con papa, huevo, queso y jamón; dobla los lados y enrolla apretado.",
+   "Séllalos un minuto por lado en sartén. Para congelar, déjalos enfriar del todo y envuélvelos."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/burritos-desayuno-perfectos-para-congelar-y-ahorrar-tiempo-receta-facil"
+ },
+ {
+  "id": "jitomates-rellenos",
+  "nombre": "Jitomates rellenos de arroz",
+  "cat": "guarnicion",
+  "ganas": 2,
+  "min": 30,
+  "req": [
+   "jitomate",
+   "arroz",
+   "cebolla",
+   "ajo"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "4 jitomates",
+   "Arroz blanco cocido",
+   "½ cebolla",
+   "2 dientes de ajo",
+   "Pimienta negra en polvo",
+   "Orégano al gusto"
+  ],
+  "pasos": [
+   "Corta la tapa de los jitomates y vacíalos con cuidado; guarda la pulpa.",
+   "Sofríe cebolla, ajo y la pulpa con orégano 3 minutos; agrega el arroz ya cocido y pimienta.",
+   "Rellena los jitomates y hornéalos a 180 °C unos 15 minutos."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/tomates-rellenos-arroz-receta-vegetariana-facil-para-navidad"
+ },
+ {
+  "id": "carlota-rompope",
+  "nombre": "Carlota de rompope y nuez",
+  "cat": "postre",
+  "ganas": 2,
+  "min": 40,
+  "req": [],
+  "opc": [],
+  "otros": [
+   "Galletas María",
+   "Rompope",
+   "Leche condensada",
+   "Leche evaporada",
+   "Queso crema",
+   "Crema para batir",
+   "Grenetina",
+   "Nuez"
+  ],
+  "ing": [
+   "Para la crema y el armado:",
+   "2 paquetes de galletas María tradicionales",
+   "1 taza de rompope tradicional",
+   "1 lata de leche condensada",
+   "1 lata de leche evaporada (debe estar bien fría antes de usarse)",
+   "1 paquete de queso crema a temperatura ambiente",
+   "1 taza de crema para batir, muy fría",
+   "1 sobre de grenetina natural sin sabor",
+   "¼ de taza de agua fría para hidratar la grenetina",
+   "1 cucharadita de extracto de vainilla",
+   "½ cucharadita de canela en polvo",
+   "1 pizca de nuez moscada recién rallada",
+   "1 ½ tazas de nuez pecana en mitades o trozos grandes",
+   "½ taza de leche entera tibia (opcional)",
+   "Para la decoración navideña:",
+   "½ taza adicional de mitades de nuez pecana ligeramente tostadas",
+   "1 cucharada de azúcar mascabado o azúcar estándar",
+   "1 raja de canela troceada o canela molida para espolvorear",
+   "Cerezas en almíbar bien escurridas o arándanos deshidratados"
+  ],
+  "pasos": [
+   "Tuesta la nuez en sartén seco 4 o 5 minutos y pícala.",
+   "Hidrata la grenetina en el agua fría y derrítela.",
+   "Bate el queso crema y agrega la leche condensada, la evaporada, el rompope, la vainilla y la canela. Con la batidora andando, vierte la grenetina en hilo.",
+   "Bate la crema a picos suaves y envuélvela en la mezcla con la nuez.",
+   "Arma capas de galleta y crema, termina con crema y refrigera mínimo 6 horas."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/carlota-navidena-rompope-nuez-delicioso-postre-sin-horno-para-conquistar-posadas",
+  "alcohol": true
+ },
+ {
+  "id": "ensalada-manzana",
+  "nombre": "Ensalada de manzana navideña",
+  "cat": "postre",
+  "ganas": 1,
+  "min": 20,
+  "req": [
+   "crema"
+  ],
+  "opc": [],
+  "otros": [
+   "Manzana",
+   "Leche condensada",
+   "Piña en almíbar",
+   "Nuez"
+  ],
+  "ing": [
+   "1 kilo de manzanas Golden (6 medianas aprox.)",
+   "400 gramos de crema ácida",
+   "1 lata de leche condensada",
+   "1 taza de piña en almíbar, escurrida y cortada en trozos",
+   "½ taza de nuez pecana picada",
+   "⅓ de taza de pasas (opcional)",
+   "2 cucharadas de almíbar de piña (opcional)",
+   "1 cucharada de jugo de limón"
+  ],
+  "pasos": [
+   "Pela las manzanas y déjalas en agua con limón para que no se pongan negras.",
+   "Mezcla la crema con la mitad de la leche condensada.",
+   "Pica las manzanas en cubitos y ve metiéndolas a la crema. Agrega piña, nuez y pasas.",
+   "Ajusta el dulzor con más leche condensada y refrigera."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/receta-ensalada-manzana-con-leche-condensada"
+ },
+ {
+  "id": "arroz-poblano",
+  "nombre": "Arroz verde poblano",
+  "cat": "guarnicion",
+  "ganas": 2,
+  "min": 35,
+  "req": [
+   "arroz",
+   "poblano",
+   "ajo",
+   "cebolla",
+   "cilantro"
+  ],
+  "opc": [
+   "elote"
+  ],
+  "otros": [],
+  "ing": [
+   "1 taza de arroz",
+   "2 chiles poblanos",
+   "2 dientes de ajo",
+   "¼ de cebolla",
+   "¼ de taza de cilantro",
+   "¼ de barra de mantequilla",
+   "1 elote desgranado o 1 lata chica de granos",
+   "Caldo de pollo, el necesario",
+   "Sal y pimienta"
+  ],
+  "pasos": [
+   "Lava el arroz hasta que el agua salga clara y escúrrelo.",
+   "Licúa los poblanos sin venas ni semillas con ajo, cebolla, cilantro, taza y media de agua, sal y pimienta.",
+   "Derrite la mantequilla y dora ligeramente el arroz. Agrega el elote, la salsa verde y el caldo.",
+   "Tapa y cocina a fuego bajo 10 a 15 minutos, hasta que absorba el líquido."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/receta-arroz-verde-poblano"
+ },
+ {
+  "id": "jamaica-enchilada",
+  "nombre": "Jamaica enchilada al horno",
+  "cat": "antojito",
+  "ganas": 1,
+  "min": 40,
+  "req": [
+   "limon"
+  ],
+  "opc": [],
+  "otros": [
+   "Flor de jamaica"
+  ],
+  "ing": [
+   "2 tazas de flor de jamaica ya cocida (la que sobra del agua) y bien escurrida",
+   "1 cucharada de aceite (opcional)",
+   "1 a 2 cucharadas de chile en polvo",
+   "1 pizca de sal",
+   "1 cucharadita de miel o jarabe de agave (opcional)",
+   "Jugo de limón al gusto"
+  ],
+  "pasos": [
+   "Escurre muy bien la jamaica y sécala con papel.",
+   "Mézclala con el aceite, el chile, la sal y la miel, y extiéndela en una sola capa en la charola.",
+   "Hornéala a temperatura baja, moviéndola de vez en cuando, hasta que se seque sin quemarse.",
+   "Ponle limón al servir. Es botana para la tarde o para aprovechar lo que quedó del agua."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/botana-jamaica-enchilada-horno"
+ },
+ {
+  "id": "ceviche-betabel",
+  "nombre": "Ceviche de betabel con naranja",
+  "cat": "antojito",
+  "ganas": 2,
+  "min": 50,
+  "req": [
+   "limon",
+   "jitomate",
+   "cilantro",
+   "tostadas"
+  ],
+  "opc": [
+   "serrano"
+  ],
+  "otros": [
+   "Betabel",
+   "Naranja",
+   "Jícama",
+   "Pepino"
+  ],
+  "ing": [
+   "2 betabeles medianos",
+   "2 naranjas",
+   "2 limones",
+   "1 jícama pequeña",
+   "1 pepino",
+   "1 jitomate grande",
+   "½ cebolla morada",
+   "¼ de taza de cilantro",
+   "1 chile serrano (opcional)",
+   "Sal y pimienta",
+   "8 tostadas de maíz"
+  ],
+  "pasos": [
+   "Cuece los betabeles hasta que un cuchillo entre fácil (o rostízalos en aluminio). Enfríalos, pélalos y córtalos en cubitos.",
+   "Corta en cubos del mismo tamaño la jícama, el pepino y el jitomate. Saca gajos sin piel de una naranja y pica la cebolla y el cilantro.",
+   "Mezcla todo con el jugo de la otra naranja y de los limones, sal, pimienta y serrano si lo quieres picoso.",
+   "Sirve sobre tostadas."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/ceviche-betabel-con-naranja-para-tostadas-receta-fresca-y-facil"
+ },
+ {
+  "id": "arroz-navideno",
+  "nombre": "Arroz navideño con frutos secos",
+  "cat": "guarnicion",
+  "ganas": 2,
+  "min": 40,
+  "req": [
+   "arroz",
+   "cebolla",
+   "ajo"
+  ],
+  "opc": [],
+  "otros": [
+   "Nuez, almendra y nuez de la India",
+   "Pasas y fruta deshidratada"
+  ],
+  "ing": [
+   "2 tazas de arroz de grano largo",
+   "3 tazas de caldo de pollo",
+   "½ taza de nuez pecana troceada",
+   "⅓ de taza de almendras fileteadas",
+   "⅓ de taza de nuez de la India sin sal",
+   "⅓ de taza de pasas",
+   "⅓ de taza de arándanos deshidratados",
+   "¼ de taza de chabacanos deshidratados picados",
+   "½ cebolla blanca picada",
+   "2 dientes de ajo picados",
+   "2 cucharadas de mantequilla",
+   "½ cucharadita de canela en polvo",
+   "1 pizca de clavo molido",
+   "Sal y pimienta"
+  ],
+  "pasos": [
+   "Enjuaga el arroz hasta que el agua salga clara.",
+   "Tuesta las nueces y las almendras en sartén seco y apártalas.",
+   "Acitrona cebolla y ajo en la mantequilla, agrega el arroz y sofríelo un par de minutos con la canela y el clavo.",
+   "Vierte el caldo caliente, tapa y cocina a fuego bajo hasta que se absorba. Mezcla la fruta seca y las nueces al final."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/receta-arroz-navideno-con-frutos-secos"
+ },
+ {
+  "id": "carlota-cafe",
+  "nombre": "Carlota de café",
+  "cat": "postre",
+  "ganas": 1,
+  "min": 20,
+  "req": [],
+  "opc": [],
+  "otros": [
+   "Galletas María",
+   "Queso crema",
+   "Leche condensada",
+   "Crema para batir",
+   "Café soluble"
+  ],
+  "ing": [
+   "1 paquete de galletas María",
+   "190 g de queso crema a temperatura ambiente",
+   "1 lata de leche condensada",
+   "2 cucharaditas de vainilla",
+   "½ cucharadita de canela molida",
+   "2 a 3 cucharadas de café soluble",
+   "½ taza de agua caliente",
+   "2 tazas de crema para batir bien fría",
+   "Cacao en polvo para decorar"
+  ],
+  "pasos": [
+   "Disuelve el café en el agua caliente y deja que se enfríe.",
+   "Bate el queso crema con la leche condensada, la vainilla y la canela; agrega el café poco a poco.",
+   "Bate la crema hasta que esté firme y envuélvela en la mezcla.",
+   "Alterna capas de crema y galletas, termina con crema y refrigera mínimo 4 horas. Espolvorea cacao."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/carlota-cafe-con-galletas-receta-facil-sin-horno"
+ },
+ {
+  "id": "aguacate-huevo",
+  "nombre": "Aguacate relleno de huevo al horno",
+  "cat": "desayuno",
+  "ganas": 1,
+  "min": 20,
+  "req": [
+   "aguacate",
+   "huevo"
+  ],
+  "opc": [
+   "queso_fresco",
+   "cilantro"
+  ],
+  "otros": [],
+  "ing": [
+   "2 aguacates hass maduros pero firmes",
+   "4 huevos medianos o chicos",
+   "Sal y pimienta",
+   "Opcional: queso cotija o fresco, cilantro o cebollín"
+  ],
+  "pasos": [
+   "Precalienta el horno a 200 °C.",
+   "Parte los aguacates, quita el hueso y agranda un poco el hueco con una cuchara.",
+   "Asiéntalos en un refractario, rompe un huevo en cada mitad y sazona.",
+   "Hornea de 15 a 20 minutos, hasta que la clara cuaje. Termina con queso y cilantro."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/receta-aguacate-relleno-huevo-horno-desayuno-listo-20-minutos"
+ },
+ {
+  "id": "horchata-coco",
+  "nombre": "Agua de horchata de coco",
+  "cat": "bebida",
+  "ganas": 1,
+  "min": 30,
+  "req": [
+   "arroz"
+  ],
+  "opc": [],
+  "otros": [
+   "Crema y leche de coco",
+   "Leche evaporada",
+   "Coco rallado"
+  ],
+  "ing": [
+   "1 taza de arroz",
+   "2 rajas de canela",
+   "1½ tazas de crema de coco",
+   "Leche de coco sin azúcar",
+   "Leche evaporada",
+   "Coco rallado",
+   "Azúcar y vainilla al gusto",
+   "1 taza de agua",
+   "1 taza de hielo"
+  ],
+  "pasos": [
+   "Remoja el arroz con la canela en agua caliente toda la noche.",
+   "Licúa el arroz remojado con el coco rallado, un poco de leche evaporada y agua, y cuela.",
+   "Mezcla con la crema y la leche de coco, la evaporada, el azúcar y la vainilla.",
+   "Ajusta con agua y sirve con hielo bien fría."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/como-hacer-agua-horchata-coco-receta-facil-y-cremosa"
+ },
+ {
+  "id": "gelatina-mosaico",
+  "nombre": "Gelatina mosaico",
+  "cat": "postre",
+  "ganas": 2,
+  "min": 40,
+  "req": [],
+  "opc": [],
+  "otros": [
+   "Gelatinas de sabor",
+   "Grenetina",
+   "Leche evaporada",
+   "Leche condensada",
+   "Queso crema"
+  ],
+  "ing": [
+   "4 sobres de gelatina de sabores y colores distintos",
+   "3 tazas de agua caliente por sobre",
+   "3 sobres de grenetina de 7 g",
+   "1 taza de agua fría",
+   "1 lata de leche evaporada (360 ml)",
+   "1 lata de leche condensada (387 g)",
+   "1 barra de queso crema (180 g)"
+  ],
+  "pasos": [
+   "Prepara cada gelatina por separado, cuájala en refri unas 4 horas y córtala en cubos.",
+   "Hidrata la grenetina en el agua fría 10 minutos y derrítela.",
+   "Licúa las dos leches con el queso crema y agrega la grenetina.",
+   "Mezcla con los cubos en un molde y refrigera otras 4 horas."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/como-hacer-gelatina-mosaico-perfecta"
+ },
+ {
+  "id": "huevos-tirados",
+  "nombre": "Huevos tirados veracruzanos",
+  "cat": "desayuno",
+  "ganas": 1,
+  "min": 20,
+  "req": [
+   "huevo",
+   "frijoles_listos",
+   "cebolla"
+  ],
+  "opc": [
+   "serrano",
+   "platano_macho",
+   "queso_fresco",
+   "tortilla"
+  ],
+  "otros": [],
+  "ing": [
+   "4 huevos grandes",
+   "1 taza de frijoles negros refritos",
+   "2 cucharadas de manteca o aceite",
+   "¼ de cebolla blanca picada",
+   "1 chile jalapeño o serrano picado (opcional)",
+   "1 plátano macho en rodajas",
+   "50 g de queso fresco",
+   "Tortillas o totopos",
+   "Sal"
+  ],
+  "pasos": [
+   "Sofríe la cebolla y el chile en manteca, agrega los frijoles y caliéntalos 3 o 4 minutos.",
+   "Vierte los huevos batidos con sal a fuego bajo y mezcla con suavidad.",
+   "Retira antes de que se sequen; se terminan con el calor de la sartén.",
+   "Fríe el plátano y sirve con queso encima y tortillas."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/como-hacer-huevos-tirados-estilo-veracruzano-alma-desayuno-jarocho"
+ },
+ {
+  "id": "panuchos",
+  "nombre": "Panuchos yucatecos",
+  "cat": "antojito",
+  "ganas": 3,
+  "min": 75,
+  "req": [
+   "masa",
+   "frijoles_listos",
+   "pollo",
+   "lechuga",
+   "jitomate",
+   "aguacate"
+  ],
+  "opc": [],
+  "otros": [
+   "Cebolla morada",
+   "Naranja agria",
+   "Pepino"
+  ],
+  "ing": [
+   "500 g de masa de maíz",
+   "½ taza de frijoles negros refritos",
+   "400 g de pollo o pavo deshebrado y guisado",
+   "½ lechuga romana rebanada",
+   "2 jitomates en rodajas",
+   "1 pepino en rodajas",
+   "1 aguacate",
+   "2 cebollas moradas en pluma",
+   "½ taza de jugo de naranja agria (o naranja con limón)",
+   "1 chile habanero (opcional)",
+   "Orégano, sal y pimienta",
+   "Manteca o aceite para freír"
+  ],
+  "pasos": [
+   "Cura la cebolla morada con la naranja agria, el habanero, orégano y sal, mínimo 30 minutos.",
+   "Amasa la masa con agua tibia y sal y haz tortillas que se inflen en el comal.",
+   "Abre cada tortilla por un lado, mete una cucharada de frijol y fríela hasta dorar.",
+   "Arma con lechuga, pollo, jitomate, pepino, aguacate y cebolla curtida."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/como-hacer-panuchos-tradicionales-casa-receta-100-yucateca"
+ },
+ {
+  "id": "pollo-acuyo",
+  "nombre": "Pollo en acuyo (hoja santa)",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 90,
+  "req": [
+   "pollo",
+   "tomate",
+   "serrano",
+   "cebolla",
+   "ajo",
+   "cilantro",
+   "masa"
+  ],
+  "opc": [],
+  "otros": [
+   "Hoja santa"
+  ],
+  "ing": [
+   "1.2 kg de pollo en piezas",
+   "500 g de tomate verde",
+   "3 a 4 chiles serranos o jalapeños",
+   "1 cebolla blanca",
+   "5 dientes de ajo",
+   "2 ramitas de cilantro",
+   "4 a 5 hojas de acuyo (hoja santa)",
+   "80 g de masa de maíz (o 3 cucharadas de harina de maíz)",
+   "1 cucharada de manteca o aceite",
+   "Sal y pimienta"
+  ],
+  "pasos": [
+   "Cuece el pollo con agua, media cebolla, ajo, cilantro y sal, quitando la espuma. Guarda unos 4 vasos de caldo.",
+   "Hierve unos minutos los tomates y los chiles y licúalos con cebolla, ajo, 3 hojas de acuyo y caldo.",
+   "Fríe la salsa en manteca 8 a 10 minutos.",
+   "Disuelve la masa en caldo, cuélala y agrégala con el resto del acuyo en tiras. Cocina hasta que espese como mole ligero, mete el pollo y deja 10 minutos."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/como-hacer-pollo-acuyo-veracruzano-secreto-verde-golfo"
+ },
+ {
+  "id": "entomatado-res",
+  "nombre": "Entomatado de res",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 120,
+  "req": [
+   "res_caldo",
+   "tomate",
+   "ajo",
+   "cebolla",
+   "chipotle"
+  ],
+  "opc": [
+   "arroz",
+   "tortilla"
+  ],
+  "otros": [],
+  "ing": [
+   "1 kg de chambarete en trozos",
+   "1 kg de tomate verde picado",
+   "5 dientes de ajo",
+   "1 cebolla blanca",
+   "4 chiles chipotles adobados picados",
+   "Aceite, sal y pimienta"
+  ],
+  "pasos": [
+   "Cuece la carne con un cuarto de cebolla y un ajo, tapada, como hora y media, hasta que esté suave. Sala al final.",
+   "Acitrona la cebolla fileteada con el ajo en dos cucharadas de aceite.",
+   "Agrega el tomate picado y cocina 10 minutos moviendo, hasta que suelte su jugo.",
+   "Añade chipotles, carne y una taza de caldo; 20 minutos a fuego medio hasta que espese. Si queda ácido, una pizca de azúcar."
+  ],
+  "origen": "Excélsior",
+  "fuente": "https://www.excelsior.com.mx/recetas/prepara-tradicional-entomatado-res-con-sazon-abuelas"
+ },
+ {
+  "id": "birria",
+  "nombre": "Birria",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 120,
+  "req": [
+   "jitomate",
+   "ancho",
+   "guajillo",
+   "ajo",
+   "cebolla",
+   "cilantro",
+   "limon"
+  ],
+  "opc": [
+   "arbol"
+  ],
+  "otros": [
+   "Carne de chivo o retazo de res",
+   "Chiles morita y cascabel"
+  ],
+  "ing": [
+   "1 kg de jitomates asados",
+   "2 chiles anchos",
+   "3 chiles morita",
+   "3 chiles cascabel",
+   "2 chiles guajillo",
+   "4 dientes de ajo asados",
+   "10 pimientas negras",
+   "Orégano y sal",
+   "1 taza de pulque (opcional)",
+   "2 kg de retazo de chivo o de res",
+   "Sal de grano",
+   "1 cebolla picada",
+   "Cilantro picado",
+   "Chiles de árbol y limones para servir"
+  ],
+  "pasos": [
+   "Asa los jitomates, los chiles y los ajos sin quemarlos. Quita semillas a los chiles y hiérvelos.",
+   "Muele los chiles con ajo, pimienta, orégano, sal y pulque (o el agua de los chiles).",
+   "Unta la carne con sal de grano, báñala con el adobo y déjala en el refri un día.",
+   "Cuécela en olla exprés una hora, hasta que se separe del hueso. Licúa los jitomates pelados con el caldo, hierve 15 minutos y regresa la carne.",
+   "Sirve con cebolla, cilantro, chile de árbol y limón."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/birria"
+ },
+ {
+  "id": "carne-en-su-jugo",
+  "nombre": "Carne en su jugo",
+  "cat": "sopa",
+  "ganas": 2,
+  "min": 45,
+  "req": [
+   "bistec",
+   "tomate",
+   "serrano",
+   "ajo",
+   "cebolla",
+   "cilantro",
+   "frijol",
+   "rabano"
+  ],
+  "opc": [
+   "tortilla"
+  ],
+  "otros": [
+   "Tocino",
+   "Cebollitas cambray"
+  ],
+  "ing": [
+   "1 kg de bistec de res en trozos chicos",
+   "6 tomates verdes",
+   "2 chiles serranos",
+   "2 dientes de ajo",
+   "¼ de cebolla",
+   "½ kg de tocino picado",
+   "Cilantro picado",
+   "1 cubo de consomé de pollo",
+   "4 tazas de frijoles de la olla",
+   "Rábanos, cebolla, cilantro y cebollitas cambray asadas para servir",
+   "Totopos o tortillas fritas"
+  ],
+  "pasos": [
+   "Fríe el tocino hasta que quede crujiente y apártalo; guarda la grasa.",
+   "En esa grasa fríe la carne a fuego bajo, moviendo, hasta que suelte su jugo. Salpimienta.",
+   "Cuece tomates y chiles en 3 tazas de agua y licúalos con ajo, cilantro y cebolla en esa misma agua. Cuela sobre la carne y deja que hierva.",
+   "Sirve con frijoles sin caldo, el tocino, rábano, cebolla, cilantro y cebollitas asadas."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/carne-en-su-jugo"
+ },
+ {
+  "id": "carnitas",
+  "nombre": "Carnitas caseras",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 180,
+  "req": [
+   "puerco",
+   "cebolla",
+   "ajo",
+   "tortilla"
+  ],
+  "opc": [
+   "cilantro"
+  ],
+  "otros": [
+   "Manteca de cerdo",
+   "Naranja"
+  ],
+  "ing": [
+   "2 kg de carne de cerdo (maciza, costilla o mezcla)",
+   "1 kg de manteca de cerdo",
+   "1 cebolla grande picada",
+   "4 dientes de ajo picados",
+   "El jugo de 2 naranjas",
+   "1 cucharada de sal",
+   "1 cucharadita de pimienta",
+   "½ cucharadita de orégano",
+   "½ cucharadita de comino"
+  ],
+  "pasos": [
+   "Corta la carne en trozos grandes. Derrite la manteca y acitrona cebolla y ajo.",
+   "Agrega la carne, el jugo de naranja, sal, pimienta, orégano y comino, y agua hasta cubrir.",
+   "Hierve y luego cocina a fuego lento 2 a 3 horas, hasta que se deshaga fácil.",
+   "Desmenúzala y fríela en la manteca caliente hasta que dore. Sirve en tacos con salsa, cebolla y cilantro."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/como-hacer-carnitas-de-cerdo-caseras"
+ },
+ {
+  "id": "chicharron-rojo",
+  "nombre": "Chicharrón en salsa roja",
+  "cat": "comida",
+  "ganas": 2,
+  "min": 35,
+  "req": [
+   "chicharron",
+   "ancho",
+   "jitomate",
+   "cebolla",
+   "ajo",
+   "chipotle",
+   "cilantro",
+   "tortilla"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "18 tortillas",
+   "½ kg de chicharrón en trozos",
+   "2 chiles anchos",
+   "6 jitomates",
+   "1 cebolla chica",
+   "2 dientes de ajo",
+   "2 chiles chipotles adobados",
+   "1 taza de perejil picado",
+   "1 taza de cilantro picado",
+   "Aceite y sal"
+  ],
+  "pasos": [
+   "Remoja los anchos 10 minutos en agua caliente y quítales semillas y venas.",
+   "Cuécelos con jitomate, cebolla y ajo, y licúalos con los chipotles, el perejil y el cilantro.",
+   "Fríe la salsa, sazona y deja que hierva; si espesa mucho, medio vaso de agua.",
+   "Agrega el chicharrón, tapa y cocina a fuego bajo hasta que se suavice. Sirve con tortillas."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/chicharron-en-salsa-roja"
+ },
+ {
+  "id": "cochinita",
+  "nombre": "Cochinita pibil en olla exprés",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 90,
+  "req": [
+   "puerco",
+   "guajillo",
+   "ajo",
+   "limon",
+   "tortilla"
+  ],
+  "opc": [],
+  "otros": [
+   "Achiote",
+   "Jugo de piña",
+   "Cebolla morada",
+   "Chile habanero"
+  ],
+  "ing": [
+   "1 kg de maciza de cerdo",
+   "1 cucharada de achiote",
+   "2 tazas de jugo de piña",
+   "1 cucharada de comino",
+   "1 cucharada de orégano",
+   "2 hojas de laurel",
+   "6 chiles guajillo remojados",
+   "2 dientes de ajo",
+   "1 cebolla morada fileteada",
+   "2 chiles habaneros",
+   "½ taza de vinagre",
+   "2 limones"
+  ],
+  "pasos": [
+   "Cura la cebolla morada con habanero, limón y vinagre en el refri.",
+   "Licúa achiote, jugo de piña, comino, guajillo y ajo. Báñala carne y marina mínimo una hora.",
+   "Cuece en olla exprés con el laurel, una hora a fuego medio-alto.",
+   "Deshebra y sirve en tacos con la cebolla curtida."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/cochinita-pibil-olla-express"
+ },
+ {
+  "id": "mole-verde",
+  "nombre": "Mole verde de pepita",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 60,
+  "req": [
+   "pollo",
+   "tomate",
+   "serrano",
+   "cebolla",
+   "ajo",
+   "cilantro",
+   "lechuga",
+   "epazote"
+  ],
+  "opc": [
+   "arroz"
+  ],
+  "otros": [
+   "Pepita de calabaza",
+   "Cacahuate"
+  ],
+  "ing": [
+   "1 kg de pollo en piezas",
+   "1 hoja de laurel",
+   "250 g de pepitas de calabaza tostadas",
+   "50 g de cacahuates tostados",
+   "4 tomates verdes",
+   "2 chiles serranos",
+   "¼ de cebolla",
+   "2 dientes de ajo",
+   "1 manojo de cilantro",
+   "1 lechuga romana chica",
+   "2 hojas de hierba santa o epazote",
+   "2 cucharadas de manteca o aceite",
+   "Sal y pimienta"
+  ],
+  "pasos": [
+   "Cuece el pollo con laurel, sal y pimienta unos 30 minutos. Guarda el caldo.",
+   "Licúa las pepitas y el cacahuate con dos tazas de caldo.",
+   "Licúa aparte tomate, chiles, cebolla, ajo, cilantro, lechuga y hierba santa con más caldo.",
+   "Fríe la pasta de pepita a fuego bajo moviendo sin parar, agrega la salsa verde y hierve 15 minutos. Sirve sobre el pollo."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/como-hacer-mole-verde-desde-cero-una-receta-facil-y-rapida"
+ },
+ {
+  "id": "costillas-verde",
+  "nombre": "Costillas de puerco en salsa verde con verdolagas",
+  "cat": "comida",
+  "ganas": 2,
+  "min": 70,
+  "req": [
+   "puerco",
+   "verdolagas",
+   "tomate",
+   "cebolla",
+   "ajo",
+   "serrano",
+   "nopales"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "1 kg de costillas de cerdo",
+   "2 tazas de verdolagas limpias",
+   "400 g de tomate verde",
+   "½ cebolla",
+   "1 diente de ajo",
+   "2 chiles serranos",
+   "4 nopales en cubos, cocidos",
+   "3 cucharadas de aceite",
+   "Sal"
+  ],
+  "pasos": [
+   "Cuece las costillas en litro y medio de agua con cebolla y sal; escúrrelas.",
+   "Fríelas hasta que doren por todos lados.",
+   "Licúa tomate, cebolla, ajo y chiles con una taza de agua, sazona y viértelo sobre la carne.",
+   "Cuando hierva, agrega verdolagas y nopales y cocina hasta que las verdolagas estén suaves."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/costillas-en-salsa-verde"
+ },
+ {
+  "id": "discada",
+  "nombre": "Discada norteña",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 60,
+  "req": [
+   "bistec",
+   "puerco",
+   "pollo",
+   "chorizo",
+   "cebolla",
+   "jitomate",
+   "jalapeno",
+   "cilantro",
+   "tortilla"
+  ],
+  "opc": [],
+  "otros": [
+   "Tocino"
+  ],
+  "ing": [
+   "1 kg de carne de res en cubos",
+   "1 kg de carne de cerdo en cubos",
+   "1 kg de pollo en cubos",
+   "1 kg de tocino picado",
+   "1 kg de chorizo",
+   "1 cebolla picada",
+   "4 jitomates picados",
+   "4 chiles jalapeños picados",
+   "1 manojo de cilantro picado",
+   "Sal y pimienta"
+  ],
+  "pasos": [
+   "En el disco o en una cazuela grande, fríe el tocino hasta que suelte su grasa y luego el chorizo.",
+   "Agrega la res y el cerdo y cocina hasta que doren; después el pollo hasta que esté cocido.",
+   "Añade cebolla, jitomate y jalapeño y cocina hasta que se suavicen. Salpimienta.",
+   "Termina con el cilantro y sirve con tortillas, frijoles y salsa. Rinde para mucha gente."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/discada"
+ },
+ {
+  "id": "tortitas-pollo-verde",
+  "nombre": "Tortitas de pollo en salsa verde",
+  "cat": "comida",
+  "ganas": 2,
+  "min": 45,
+  "req": [
+   "pollo",
+   "huevo",
+   "cebolla",
+   "cilantro",
+   "tomate",
+   "serrano",
+   "ajo"
+  ],
+  "opc": [
+   "crema",
+   "aguacate"
+  ],
+  "otros": [],
+  "ing": [
+   "1 pechuga de pollo cocida y deshebrada",
+   "2 huevos",
+   "1 cebolla blanca",
+   "½ taza de cilantro picado",
+   "1 kg de tomate verde",
+   "2 chiles serranos",
+   "1 diente de ajo",
+   "Aceite, sal y pimienta"
+  ],
+  "pasos": [
+   "Hierve los tomates; asa los chiles y el ajo, y licúalo todo con media cebolla y cilantro. Fríe la salsa y sazona.",
+   "Mezcla el pollo con los huevos, la otra media cebolla picada, cilantro, sal y pimienta, y forma tortitas.",
+   "Fríelas en aceite hasta que doren por ambos lados y escúrrelas.",
+   "Báñalas con la salsa caliente. Van con tortillas, crema y aguacate."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/como-hacer-tortitas-de-pollo-en-salsa-verde"
+ },
+ {
+  "id": "lengua-encacahuatada",
+  "nombre": "Lengua encacahuatada",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 60,
+  "req": [
+   "cebolla",
+   "ajo",
+   "jitomate",
+   "arbol"
+  ],
+  "opc": [],
+  "otros": [
+   "Lengua de res",
+   "Cacahuate"
+  ],
+  "ing": [
+   "1 kg de lengua de res",
+   "½ cebolla",
+   "2 dientes de ajo",
+   "2 hojas de laurel",
+   "200 g de cacahuates sin sal",
+   "2 jitomates sin semillas",
+   "2 chiles de árbol",
+   "2 tazas de caldo de pollo o agua",
+   "Aceite y sal"
+  ],
+  "pasos": [
+   "Cuece la lengua en olla exprés con cebolla, ajo, laurel, sal y agua, 30 minutos después de que suene. Pélala y rebánala.",
+   "Acitrona la cebolla picada, agrega cacahuate y chiles, y cuando doren el jitomate.",
+   "Licúa con el caldo y cocina a fuego bajo hasta que hierva.",
+   "Mete la lengua a calentar en la salsa y sirve."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/lengua-encacahuatada"
+ },
+ {
+  "id": "mixiote-picadillo",
+  "nombre": "Mixiotes de picadillo",
+  "cat": "comida",
+  "ganas": 2,
+  "min": 50,
+  "req": [
+   "carne_molida",
+   "papa",
+   "cebolla",
+   "guajillo",
+   "jitomate"
+  ],
+  "opc": [],
+  "otros": [
+   "Chícharos",
+   "Hojas para mixiote"
+  ],
+  "ing": [
+   "½ kg de carne molida",
+   "2 papas peladas y picadas",
+   "1 taza de chícharos precocidos",
+   "1 cebolla fileteada",
+   "4 chiles guajillo finamente picados",
+   "4 jitomates",
+   "6 hojas para mixiote",
+   "Aceite, sal y pimienta"
+  ],
+  "pasos": [
+   "Fríe cebolla y papa hasta que la cebolla se vea transparente; agrega la carne y sazona.",
+   "Cuando cambie de color, añade 2 jitomates picados y el guajillo; 15 minutos moviendo.",
+   "Licúa los otros jitomates con medio vaso de agua y sal, cuélalos encima y agrega los chícharos.",
+   "Reparte en las hojas, amárralas y cuécelas al vapor unos 15 minutos."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/mixiote"
+ },
+ {
+  "id": "chiles-picadillo",
+  "nombre": "Chiles rellenos de picadillo",
+  "cat": "comida",
+  "ganas": 3,
+  "min": 70,
+  "req": [
+   "poblano",
+   "carne_molida",
+   "cebolla",
+   "ajo",
+   "jitomate",
+   "arroz",
+   "huevo"
+  ],
+  "opc": [],
+  "otros": [
+   "Pasas, almendras y aceitunas"
+  ],
+  "ing": [
+   "6 chiles poblanos",
+   "500 g de carne molida",
+   "1½ cebollas",
+   "3 dientes de ajo",
+   "4 jitomates",
+   "½ taza de arroz blanco cocido",
+   "¼ de taza de pasas",
+   "¼ de taza de almendras picadas",
+   "¼ de taza de aceitunas verdes picadas",
+   "1 huevo",
+   "½ taza de caldo de pollo",
+   "1 cucharadita de orégano",
+   "Aceite, sal y pimienta"
+  ],
+  "pasos": [
+   "Asa los chiles en la flama, déjalos sudar en una bolsa, pélalos y quítales semillas con un corte.",
+   "Sofríe cebolla y ajo, dora la carne y agrega jitomate picado, arroz, pasas, almendras y aceitunas.",
+   "Rellena los chiles. Licúa jitomate, cebolla, ajo, caldo y orégano y calienta la salsa.",
+   "Pasa los chiles por huevo batido, fríelos hasta dorar y sírvelos con la salsa."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/como-hacer-chiles-rellenos-de-carne-molida"
+ },
+ {
+  "id": "alambre",
+  "nombre": "Alambre de res con tocino",
+  "cat": "antojito",
+  "ganas": 1,
+  "min": 25,
+  "req": [
+   "bistec",
+   "cebolla",
+   "tortilla_harina"
+  ],
+  "opc": [
+   "queso_fundir"
+  ],
+  "otros": [
+   "Tocino",
+   "Pimiento rojo y verde"
+  ],
+  "ing": [
+   "500 g de costilla o bistec de res picado",
+   "200 g de tocino",
+   "1 cebolla",
+   "1 pimiento rojo",
+   "1 pimiento verde",
+   "3 cucharadas de salsa de soya",
+   "Aceite, sal y pimienta",
+   "Tortillas de harina y salsa"
+  ],
+  "pasos": [
+   "Pica la cebolla y los pimientos.",
+   "Sofríe la cebolla, agrega el tocino y luego la carne, moviendo.",
+   "Añade los pimientos y sazona con salsa de soya, sal y pimienta.",
+   "Escurre el jugo de más y sirve en tacos de harina con salsa."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/alambre-de-res-con-tocino"
+ },
+ {
+  "id": "pozole-blanco",
+  "nombre": "Pozole blanco de pollo",
+  "cat": "sopa",
+  "ganas": 2,
+  "min": 40,
+  "req": [
+   "maiz_pozolero",
+   "pollo",
+   "cilantro",
+   "queso_fresco",
+   "limon"
+  ],
+  "opc": [
+   "lechuga",
+   "rabano"
+  ],
+  "otros": [
+   "Cebolla morada"
+  ],
+  "ing": [
+   "8 tazas de caldo de pollo",
+   "1 bolsa de maíz pozolero",
+   "500 g de pechuga cocida y deshebrada",
+   "¼ de taza de crema",
+   "2 cucharadas de harina de maíz",
+   "¼ de cucharadita de comino",
+   "¼ de taza de cilantro",
+   "¼ de taza de queso fresco",
+   "¼ de taza de cebolla morada picada",
+   "4 limones",
+   "Lechuga y rábano para servir"
+  ],
+  "pasos": [
+   "Hierve el caldo con el maíz unos 15 minutos, hasta que abra.",
+   "Mezcla la crema con la harina de maíz, el comino y un poco de caldo; agrégalo y cocina 10 minutos.",
+   "Sazona, agrega el pollo y deja 5 minutos más.",
+   "Sirve con cilantro, queso, cebolla, limón, lechuga y rábano."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/como-hacer-pozole-blanco-de-pollo"
+ },
+ {
+  "id": "menudo-verde",
+  "nombre": "Menudo verde",
+  "cat": "sopa",
+  "ganas": 2,
+  "min": 50,
+  "req": [
+   "serrano",
+   "tomate",
+   "epazote",
+   "cilantro",
+   "ajo",
+   "cebolla",
+   "limon"
+  ],
+  "opc": [],
+  "otros": [
+   "Pancita de res cocida"
+  ],
+  "ing": [
+   "1 kg de pancita cocida en trocitos",
+   "15 tomates verdes",
+   "4 chiles serranos",
+   "1 chile cuaresmeño",
+   "1 rama de epazote",
+   "¼ de taza de cilantro",
+   "2 dientes de ajo",
+   "1 cebolla",
+   "1½ litros de caldo",
+   "8 limones",
+   "Orégano molido",
+   "Aceite y sal"
+  ],
+  "pasos": [
+   "Cuece chiles y tomates en agua hasta que cambien de color.",
+   "Lícualos con media cebolla, ajo, epazote y cilantro, y fríe la salsa hasta que hierva.",
+   "Agrega el caldo y la pancita y cocina 30 minutos a fuego medio.",
+   "Sirve con cebolla picada, limón y orégano."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/menudo-receta"
+ },
+ {
+  "id": "caldo-camaron",
+  "nombre": "Caldo de camarón",
+  "cat": "sopa",
+  "ganas": 2,
+  "min": 45,
+  "req": [
+   "guajillo",
+   "cebolla",
+   "jitomate",
+   "ajo",
+   "zanahoria",
+   "papa"
+  ],
+  "opc": [
+   "cilantro"
+  ],
+  "otros": [
+   "Camarón seco",
+   "Camarón fresco",
+   "Apio"
+  ],
+  "ing": [
+   "2 chiles guajillo",
+   "½ cebolla",
+   "2 jitomates",
+   "1 diente de ajo",
+   "2 cucharadas de aceite",
+   "6 camarones secos",
+   "24 camarones medianos",
+   "1 zanahoria en cubos",
+   "1 papa en cubos",
+   "1 tallo de apio en cubos",
+   "Sal y pimienta"
+  ],
+  "pasos": [
+   "Asa y desvena los guajillos; hiérvelos con cebolla, jitomate y ajo y lícualos.",
+   "Cuela la salsa al aceite caliente, agrega los camarones secos y 5 tazas de agua; 10 minutos a fuego bajo.",
+   "Añade la verdura y, cuando esté cocida, los camarones frescos.",
+   "Deja 15 minutos más a fuego bajo y salpimienta."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/caldo-de-camaron-espesito"
+ },
+ {
+  "id": "sopa-flor-calabaza",
+  "nombre": "Sopa de flor de calabaza",
+  "cat": "sopa",
+  "ganas": 2,
+  "min": 35,
+  "req": [
+   "cebolla",
+   "elote",
+   "poblano",
+   "calabacita",
+   "queso_fresco"
+  ],
+  "opc": [],
+  "otros": [
+   "Flor de calabaza"
+  ],
+  "ing": [
+   "1 cebolla grande picada",
+   "4 cucharadas de mantequilla",
+   "5 elotes en ruedas",
+   "3 poblanos asados en rajas",
+   "2 calabacitas en cubos",
+   "1 manojo de flor de calabaza sin tallos",
+   "6 tazas de caldo de pollo",
+   "6 cucharadas de queso fresco",
+   "Sal"
+  ],
+  "pasos": [
+   "Acitrona la cebolla en mantequilla y agrega el caldo.",
+   "Hierve con los elotes, las rajas y la calabacita 20 minutos a fuego lento. Sazona.",
+   "Agrega las flores y deja 3 minutos más. Sirve con queso."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/como-preparar-sopa-de-flor-de-calabaza"
+ },
+ {
+  "id": "tortas-ahogadas",
+  "nombre": "Tortas ahogadas",
+  "cat": "antojito",
+  "ganas": 2,
+  "min": 30,
+  "req": [
+   "jitomate",
+   "cebolla",
+   "ajo",
+   "frijoles_listos",
+   "puerco",
+   "bolillo"
+  ],
+  "opc": [
+   "arbol"
+  ],
+  "otros": [],
+  "ing": [
+   "1 kg de jitomate",
+   "½ cebolla",
+   "2 dientes de ajo",
+   "½ cucharadita de comino",
+   "1 cucharadita de orégano",
+   "1 taza de frijoles refritos",
+   "300 g de carnitas",
+   "4 bolillos (o birotes)",
+   "Aceite y sal"
+  ],
+  "pasos": [
+   "Hierve los jitomates, pélalos y muélelos con cebolla, ajo y comino.",
+   "Fríe la salsa en poco aceite y sazona con orégano.",
+   "Unta los bolillos con frijoles, rellénalos de carnitas y báñalos con la salsa. Si la quieres picosa, agrega salsa de chile de árbol."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/como-hacer-tortas-ahogadas"
+ },
+ {
+  "id": "enchiladas-potosinas",
+  "nombre": "Enchiladas potosinas",
+  "cat": "antojito",
+  "ganas": 2,
+  "min": 40,
+  "req": [
+   "tortilla",
+   "ancho",
+   "queso_fresco",
+   "ajo"
+  ],
+  "opc": [],
+  "otros": [
+   "Cebollitas cambray"
+  ],
+  "ing": [
+   "1 kg de tortillas",
+   "6 chiles anchos",
+   "½ kg de queso fresco en tiras",
+   "3 dientes de ajo",
+   "1 rajita de canela",
+   "1 manojo de cebollitas cambray picadas",
+   "Aceite y sal"
+  ],
+  "pasos": [
+   "Tuesta y desvena los anchos y remójalos en 2 tazas de agua caliente.",
+   "Lícualos con ajo, canela y el agua del remojo; fríe la salsa, sala y deja que hierva. Debe quedar caldosa.",
+   "Pasa las tortillas por aceite sin dorarlas y luego por la salsa.",
+   "Rellénalas de queso y cebollita, dóblalas y báñalas con más salsa."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/enchiladas-potosinas"
+ },
+ {
+  "id": "gorditas-chorizo",
+  "nombre": "Gorditas de chorizo",
+  "cat": "antojito",
+  "ganas": 2,
+  "min": 40,
+  "req": [
+   "masa",
+   "chorizo",
+   "tomate",
+   "serrano",
+   "cebolla"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "½ kg de masa para tortillas",
+   "250 g de chorizo",
+   "6 tomates verdes",
+   "2 chiles verdes",
+   "¼ de cebolla",
+   "Aceite y sal"
+  ],
+  "pasos": [
+   "Licúa tomates, chiles y cebolla con vaso y medio de agua y sal.",
+   "Fríe el chorizo, quítale la grasa de más y agrega lo licuado. Cocina hasta que espese.",
+   "Haz gorditas con la masa, fríelas hasta dorar, ábrelas y rellénalas de chorizo."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/gorditas-de-chorizo"
+ },
+ {
+  "id": "chalupas",
+  "nombre": "Chalupas poblanas",
+  "cat": "antojito",
+  "ganas": 2,
+  "min": 30,
+  "req": [
+   "masa",
+   "puerco",
+   "cebolla"
+  ],
+  "opc": [],
+  "otros": [
+   "Salsa verde y salsa roja"
+  ],
+  "ing": [
+   "½ kg de masa para tortillas",
+   "¼ kg de maciza de puerco cocida y deshebrada",
+   "1 taza de salsa verde",
+   "1 taza de salsa roja",
+   "3 cucharadas de cebolla picada"
+  ],
+  "pasos": [
+   "Haz tortillitas delgadas y ovaladas y cuécelas en comal con poco aceite; a media cocción pellízcales la orilla.",
+   "Calienta la carne.",
+   "Baña unas chalupas con salsa verde y otras con roja, pon carne y cebolla encima."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/chalupas-poblanas"
+ },
+ {
+  "id": "tlacoyos-ahogados",
+  "nombre": "Tlacoyos ahogados de chicharrón",
+  "cat": "antojito",
+  "ganas": 3,
+  "min": 60,
+  "req": [
+   "masa",
+   "chicharron",
+   "cebolla",
+   "ajo",
+   "guajillo",
+   "jitomate",
+   "lechuga",
+   "queso_fresco",
+   "crema"
+  ],
+  "opc": [],
+  "otros": [
+   "Salsa verde"
+  ],
+  "ing": [
+   "500 g de masa (azul si consigues)",
+   "250 g de chicharrón prensado",
+   "¼ de cebolla picada",
+   "2 dientes de ajo",
+   "4 chiles guajillo hidratados",
+   "4 jitomates asados",
+   "¼ de taza de caldo de pollo",
+   "1 litro de salsa verde",
+   "Lechuga, queso fresco y crema",
+   "Aceite, sal y pimienta"
+  ],
+  "pasos": [
+   "Haz 16 bolitas de masa, rellénalas con un poco de chicharrón y dales forma ovalada.",
+   "Sofríe cebolla y ajo con el resto del chicharrón; licúa guajillo, jitomate y caldo y agrégalo.",
+   "Cuece los tlacoyos en comal hasta que estén firmes.",
+   "Báñalos con salsa verde caliente y pon encima el chicharrón en salsa roja, lechuga, queso y crema."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/como-hacer-tlacoyos-ahogados-el-antojito-mexicano-que-amaras-a-la-hora-de-la-comida"
+ },
+ {
+  "id": "aguachile",
+  "nombre": "Aguachile sinaloense",
+  "cat": "antojito",
+  "ganas": 1,
+  "min": 40,
+  "req": [
+   "limon",
+   "cilantro"
+  ],
+  "opc": [
+   "tostadas"
+  ],
+  "otros": [
+   "Camarón",
+   "Chiltepín",
+   "Pepino",
+   "Cebolla morada"
+  ],
+  "ing": [
+   "1 kg de camarones medianos pelados y desvenados",
+   "12 limones",
+   "6 chiles chiltepín",
+   "½ cebolla morada",
+   "½ pepino",
+   "¼ de taza de cilantro",
+   "Sal"
+  ],
+  "pasos": [
+   "Lava los camarones y ábrelos o pártelos.",
+   "Licúa el jugo de limón con chiltepín, cebolla morada y pepino.",
+   "Vierte sobre los camarones con cilantro y sal.",
+   "Deja en el refri mínimo 30 minutos y sirve con tostadas."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/aguachile-sinaloense"
+ },
+ {
+  "id": "ceviche-pescado",
+  "nombre": "Ceviche de pescado",
+  "cat": "antojito",
+  "ganas": 1,
+  "min": 30,
+  "req": [
+   "pescado",
+   "limon",
+   "cilantro",
+   "ajo"
+  ],
+  "opc": [
+   "tostadas"
+  ],
+  "otros": [
+   "Cebolla morada",
+   "Chile manzano"
+  ],
+  "ing": [
+   "600 g de pescado blanco en cubos chicos",
+   "1 taza de jugo de limón",
+   "¼ de taza de aceite de oliva",
+   "½ cebolla morada en juliana",
+   "¼ de taza de cilantro",
+   "1 chile manzano sin semilla",
+   "1 diente de ajo",
+   "Camote cocido y chips de plátano para servir"
+  ],
+  "pasos": [
+   "Licúa el chile y el ajo con el jugo de limón.",
+   "Marina el pescado en esa mezcla 15 minutos en el refri.",
+   "Agrega aceite, cebolla y cilantro, salpimienta y sirve con tostadas, camote o chips de plátano."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/ceviche-de-pescado"
+ },
+ {
+  "id": "coctel-camaron",
+  "nombre": "Coctel de camarón",
+  "cat": "antojito",
+  "ganas": 1,
+  "min": 20,
+  "req": [
+   "jitomate",
+   "cilantro",
+   "cebolla",
+   "limon"
+  ],
+  "opc": [
+   "aguacate"
+  ],
+  "otros": [
+   "Camarón pacotilla",
+   "Pepino",
+   "Jugo de tomate con almeja"
+  ],
+  "ing": [
+   "½ kg de camarón pacotilla",
+   "2 jitomates",
+   "2 pepinos",
+   "2 cucharadas de cilantro",
+   "½ cebolla picada",
+   "2 cucharadas de jugo de limón",
+   "1 cucharada de salsa picante",
+   "3 tazas de jugo de tomate con almeja, frío",
+   "Sal y pimienta"
+  ],
+  "pasos": [
+   "Pela y despepita los pepinos y córtalos en cubos.",
+   "Mezcla con jitomate picado, cebolla, camarones y cilantro; salpimienta.",
+   "Combina el jugo de tomate con el limón y la salsa picante, vacíalo encima y sirve con galletas saladas."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/coctel-de-camaron-picante"
+ },
+ {
+  "id": "esquites",
+  "nombre": "Esquites",
+  "cat": "antojito",
+  "ganas": 2,
+  "min": 45,
+  "req": [
+   "elote",
+   "ajo",
+   "cebolla",
+   "epazote",
+   "guajillo",
+   "limon"
+  ],
+  "opc": [
+   "queso_fresco"
+  ],
+  "otros": [],
+  "ing": [
+   "4 tazas de granos de elote crudos",
+   "2 cucharadas de aceite",
+   "3 dientes de ajo",
+   "1 cebolla picada",
+   "3 cucharadas de epazote picado",
+   "2 chiles guajillo en tiras finas",
+   "2 cucharadas de jugo de limón"
+  ],
+  "pasos": [
+   "Cuece los granos en agua o caldo unos 30 minutos, que queden cocidos pero firmes.",
+   "Sofríe cebolla y ajo hasta que empiecen a dorar.",
+   "Agrega el elote y el guajillo y cocina hasta que dore.",
+   "Termina con limón y epazote, salpimienta y sirve caliente."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/esquites-tradicionales"
+ },
+ {
+  "id": "tamales-verdes",
+  "nombre": "Tamales verdes de pollo",
+  "cat": "antojito",
+  "ganas": 3,
+  "min": 150,
+  "req": [
+   "pollo",
+   "tomate",
+   "serrano",
+   "ajo",
+   "cebolla",
+   "cilantro",
+   "masa"
+  ],
+  "opc": [],
+  "otros": [
+   "Manteca de cerdo",
+   "Hojas de maíz"
+  ],
+  "ing": [
+   "500 g de pechuga cocida y deshebrada",
+   "500 g de tomate verde",
+   "4 chiles serranos",
+   "2 dientes de ajo",
+   "½ cebolla",
+   "1 manojo de cilantro",
+   "250 g de manteca de cerdo",
+   "1 cucharada de polvo para hornear",
+   "½ cucharada de sal",
+   "750 ml de caldo de pollo",
+   "500 g de harina de maíz",
+   "30 hojas de maíz para tamal"
+  ],
+  "pasos": [
+   "Remoja las hojas 20 minutos en agua caliente.",
+   "Hierve tomates, chiles, ajo y cebolla; licúa con cilantro y fríe la salsa.",
+   "Bate la manteca hasta que esponje y agrega polvo para hornear, sal, caldo y harina hasta tener una masa suave (una bolita debe flotar en agua).",
+   "Unta masa en cada hoja, pon pollo y salsa, dobla y acomoda en la vaporera.",
+   "Cuece al vapor hora y media, hasta que se despeguen de la hoja."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/como-hacer-tamales-verdes-para-el-dia-de-la-candelaria"
+ },
+ {
+  "id": "huevos-divorciados",
+  "nombre": "Huevos divorciados",
+  "cat": "desayuno",
+  "ganas": 1,
+  "min": 15,
+  "req": [
+   "huevo",
+   "frijoles_listos",
+   "tortilla"
+  ],
+  "opc": [
+   "cilantro"
+  ],
+  "otros": [
+   "Salsa verde y salsa roja",
+   "Queso panela"
+  ],
+  "ing": [
+   "4 huevos",
+   "1 taza de frijoles refritos",
+   "1 taza de salsa verde",
+   "1 taza de salsa roja",
+   "100 g de queso panela",
+   "4 tortillas",
+   "Cilantro",
+   "Aceite y sal"
+  ],
+  "pasos": [
+   "Pasa las tortillas por aceite sin que se tuesten.",
+   "Fríe los huevos estrellados.",
+   "Pon dos huevos sobre tortillas, sepáralos con frijoles y baña uno con salsa verde y otro con roja.",
+   "Termina con queso panela y cilantro."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/huevos-divorciados-para-desayunar"
+ },
+ {
+  "id": "huevos-motulenos",
+  "nombre": "Huevos motuleños",
+  "cat": "desayuno",
+  "ganas": 2,
+  "min": 30,
+  "req": [
+   "huevo",
+   "tortilla",
+   "frijoles_listos",
+   "jitomate",
+   "queso_fresco",
+   "platano_macho",
+   "jamon"
+  ],
+  "opc": [],
+  "otros": [
+   "Chícharos",
+   "Cebolla morada",
+   "Chile habanero"
+  ],
+  "ing": [
+   "6 huevos",
+   "6 tortillas",
+   "100 g de cebolla morada picada",
+   "1 chile habanero",
+   "300 g de frijoles refritos",
+   "4 jitomates",
+   "100 g de chícharos cocidos",
+   "150 g de queso fresco",
+   "3 plátanos machos fritos",
+   "6 rebanadas de jamón picado",
+   "Aceite y sal"
+  ],
+  "pasos": [
+   "Sofríe la cebolla con el habanero entero, sin que reviente.",
+   "Agrega el jitomate en cubitos y cocina 7 minutos hasta que haga salsa. Sala.",
+   "Fríe las tortillas hasta que queden un poco crujientes y luego los huevos.",
+   "Arma: tortilla, frijoles, huevo, salsa, jamón, chícharos y queso, con plátano frito al lado."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/huevos-motulenos"
+ },
+ {
+  "id": "migas",
+  "nombre": "Migas con huevo",
+  "cat": "desayuno",
+  "ganas": 1,
+  "min": 15,
+  "req": [
+   "huevo",
+   "serrano",
+   "cebolla",
+   "tortilla"
+  ],
+  "opc": [
+   "queso_fresco"
+  ],
+  "otros": [],
+  "ing": [
+   "8 huevos batidos",
+   "1 chile serrano rebanado",
+   "1 taza de queso doble crema desmoronado",
+   "2 tazas de cuadritos de tortilla fritos",
+   "2 cucharadas de aceite",
+   "4 cucharadas de cebolla picada"
+  ],
+  "pasos": [
+   "Sofríe la cebolla y, cuando empiece a dorar, agrega los huevos a fuego bajo.",
+   "Cuando estén casi cocidos, salpimienta y añade la tortilla frita.",
+   "Sirve con serrano y queso encima."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/migas-con-huevo"
+ },
+ {
+  "id": "frijoles-refritos",
+  "nombre": "Frijoles refritos con chipotle",
+  "cat": "guarnicion",
+  "ganas": 2,
+  "min": 110,
+  "req": [
+   "frijol",
+   "cebolla",
+   "ajo",
+   "jitomate"
+  ],
+  "opc": [],
+  "otros": [],
+  "ing": [
+   "1½ tazas de frijol",
+   "1 taza de caldo de pollo",
+   "1 cebolla picada",
+   "2 dientes de ajo picados",
+   "1 taza de jitomate picado",
+   "1 cucharada de aceite",
+   "1 pizca de comino",
+   "½ cucharada de chipotle en polvo"
+  ],
+  "pasos": [
+   "Cuece los frijoles en olla exprés hora y media y escúrrelos.",
+   "Sofríe cebolla y ajo; agrega comino y chipotle, luego jitomate y caldo, y reduce a la mitad.",
+   "Agrega los frijoles, machácalos y cocina a fuego bajo; agua si los quieres más aguados."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/frijoles-refritos"
+ },
+ {
+  "id": "capirotada",
+  "nombre": "Capirotada",
+  "cat": "postre",
+  "ganas": 2,
+  "min": 60,
+  "req": [
+   "queso_fresco"
+  ],
+  "opc": [],
+  "otros": [
+   "Piloncillo",
+   "Baguette o bolillo duro",
+   "Pasas, nuez y cacahuate",
+   "Naranja"
+  ],
+  "ing": [
+   "2 litros de agua",
+   "1 piloncillo",
+   "½ raja de canela",
+   "1 clavo",
+   "Cáscara de 1 naranja",
+   "1 baguette delgada (o bolillo duro) en rebanadas",
+   "¼ de taza de pasas",
+   "¼ de taza de nuez",
+   "¼ de taza de cacahuates",
+   "¼ de taza de queso fresco",
+   "Aceite"
+  ],
+  "pasos": [
+   "Hierve el agua con piloncillo, canela, clavo y cáscara de naranja 20 minutos.",
+   "Fríe las rebanadas de pan hasta que doren.",
+   "En un refractario engrasado, alterna pan, pasas, nuez, cacahuate, queso y miel hasta terminar.",
+   "Hornea a 180 °C unos 20 minutos."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/capirotada-mexicana-platillo-de-cuaresma"
+ },
+ {
+  "id": "jericalla",
+  "nombre": "Jericalla",
+  "cat": "postre",
+  "ganas": 2,
+  "min": 60,
+  "req": [
+   "huevo"
+  ],
+  "opc": [],
+  "otros": [
+   "Leche"
+  ],
+  "ing": [
+   "½ litro de leche",
+   "2 huevos",
+   "1 rama de canela",
+   "125 g de azúcar",
+   "1 cucharadita de vainilla"
+  ],
+  "pasos": [
+   "Precalienta el horno a 180 °C. Hierve la leche con canela y azúcar 3 minutos.",
+   "Bate los huevos y agrégales un poco de leche caliente para templarlos; regresa todo a la olla.",
+   "Quita la canela, añade la vainilla y sirve en moldecitos.",
+   "Hornea unos 45 minutos, hasta que se dore la superficie."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/jericalla"
+ },
+ {
+  "id": "cocadas",
+  "nombre": "Cocadas",
+  "cat": "postre",
+  "ganas": 2,
+  "min": 50,
+  "req": [
+   "huevo"
+  ],
+  "opc": [],
+  "otros": [
+   "Coco rallado"
+  ],
+  "ing": [
+   "1 litro de agua",
+   "1 kg de azúcar",
+   "2 cucharadas de vainilla",
+   "500 g de coco rallado",
+   "3 yemas coladas"
+  ],
+  "pasos": [
+   "Calienta agua, azúcar, vainilla y coco a fuego medio, moviendo, hasta que espese.",
+   "Agrega las yemas y mueve sin parar hasta que se vea el fondo de la olla.",
+   "Reparte en moldes de panquecito y hornea a 180 °C hasta que doren."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/cocadas"
+ },
+ {
+  "id": "bunuelos",
+  "nombre": "Buñuelos con azúcar y canela",
+  "cat": "postre",
+  "ganas": 3,
+  "min": 60,
+  "req": [
+   "huevo"
+  ],
+  "opc": [],
+  "otros": [
+   "Leche",
+   "Mantequilla"
+  ],
+  "ing": [
+   "2 tazas de harina de trigo",
+   "3 cucharaditas de polvo para hornear",
+   "2 cucharadas de azúcar",
+   "1 cucharadita de sal",
+   "½ taza de mantequilla fundida",
+   "4 huevos batidos",
+   "1¼ tazas de leche",
+   "2 tazas de aceite para freír",
+   "¾ de taza de azúcar con 2 cucharadas de canela"
+  ],
+  "pasos": [
+   "Mezcla harina, polvo para hornear, azúcar y sal; agrega mantequilla, huevos y leche y bate hasta tener masa suave.",
+   "Haz bolitas, barnízalas de aceite y déjalas reposar tapadas 20 minutos.",
+   "Extiéndelas muy delgadas y fríelas en aceite caliente hasta dorar.",
+   "Espolvorea con azúcar y canela."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/bunuelos"
+ },
+ {
+  "id": "arroz-con-leche",
+  "nombre": "Arroz con leche",
+  "cat": "postre",
+  "ganas": 1,
+  "min": 25,
+  "req": [
+   "arroz"
+  ],
+  "opc": [],
+  "otros": [
+   "Leche"
+  ],
+  "ing": [
+   "1½ tazas de arroz",
+   "½ taza de azúcar",
+   "2 rajas de canela",
+   "⅓ de taza de pasitas",
+   "¾ de litro de leche"
+  ],
+  "pasos": [
+   "Cuece el arroz con taza y media de agua (8 minutos en microondas a potencia media, o en olla hasta que absorba).",
+   "Agrega azúcar, canela, pasas y leche.",
+   "Cocina hasta que el arroz esté suave, quita la canela y sirve tibio o frío."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/arroz-con-leche-tradicional"
+ },
+ {
+  "id": "flan-napolitano",
+  "nombre": "Flan napolitano",
+  "cat": "postre",
+  "ganas": 2,
+  "min": 150,
+  "req": [
+   "huevo"
+  ],
+  "opc": [],
+  "otros": [
+   "Leche condensada",
+   "Leche"
+  ],
+  "ing": [
+   "2 tazas de leche condensada",
+   "2 tazas de leche",
+   "8 huevos",
+   "½ taza de azúcar",
+   "1 cucharadita de vainilla",
+   "Crema batida y moras para decorar (opcional)"
+  ],
+  "pasos": [
+   "Licúa las dos leches con los huevos y la vainilla.",
+   "Quema el azúcar en el molde hasta que quede dorado oscuro y vierte la mezcla.",
+   "Tapa con aluminio y hornea a baño María a 130 °C unas 2 horas. Refrigera antes de desmoldar."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/flan-napolitano-receta"
+ },
+ {
+  "id": "calabaza-tacha",
+  "nombre": "Calabaza en tacha",
+  "cat": "postre",
+  "ganas": 3,
+  "min": 160,
+  "req": [],
+  "opc": [],
+  "otros": [
+   "Calabaza de castilla",
+   "Piloncillo"
+  ],
+  "ing": [
+   "1 calabaza de castilla (unos 5 kg) en trozos",
+   "2 kg de piloncillo",
+   "1 raja de canela",
+   "1½ tazas de agua"
+  ],
+  "pasos": [
+   "Disuelve el piloncillo en el agua con la canela a fuego medio y cuela la miel.",
+   "Acomoda la calabaza en una olla grande: la primera capa con la cáscara hacia abajo y las demás hacia arriba.",
+   "Báñala con la miel, tapa y cuece a fuego medio unas 2½ horas, hasta que quede suave y oscura."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/dulce-de-calabaza-con-piloncillo"
+ },
+ {
+  "id": "pan-elote",
+  "nombre": "Pan de elote",
+  "cat": "postre",
+  "ganas": 2,
+  "min": 40,
+  "req": [
+   "elote",
+   "huevo"
+  ],
+  "opc": [],
+  "otros": [
+   "Leche condensada",
+   "Mantequilla",
+   "Queso crema"
+  ],
+  "ing": [
+   "4 elotes desgranados (o 2 latas de elote amarillo escurridas)",
+   "1 lata de leche condensada",
+   "2 huevos",
+   "½ barra de queso crema",
+   "¼ de barra de mantequilla derretida",
+   "1 cucharada de polvo para hornear",
+   "1 cucharada de vainilla"
+  ],
+  "pasos": [
+   "Licúa la leche condensada con los granos de elote.",
+   "Agrega vainilla, huevos, queso crema, la mantequilla y el polvo para hornear, y bate.",
+   "Vierte en un molde engrasado y enharinado y hornea a 180 °C unos 25 minutos."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/como-hacer-pan-de-elote"
+ },
+ {
+  "id": "horchata",
+  "nombre": "Agua de horchata",
+  "cat": "bebida",
+  "ganas": 1,
+  "min": 15,
+  "req": [
+   "arroz"
+  ],
+  "opc": [],
+  "otros": [
+   "Leche"
+  ],
+  "ing": [
+   "2 tazas de arroz",
+   "4 tazas de agua",
+   "½ cucharada de canela en polvo",
+   "2 tazas de leche",
+   "1 taza de azúcar"
+  ],
+  "pasos": [
+   "Enjuaga el arroz y déjalo remojando en dos tazas de agua toda la noche.",
+   "Licúalo con el resto de los ingredientes.",
+   "Cuela con manta, agrega hielo y sirve."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/agua-de-horchata-de-arroz"
+ },
+ {
+  "id": "tepache",
+  "nombre": "Tepache",
+  "cat": "bebida",
+  "ganas": 2,
+  "min": 30,
+  "req": [],
+  "opc": [],
+  "otros": [
+   "Piña",
+   "Piloncillo",
+   "Cebada"
+  ],
+  "ing": [
+   "1 piña grande",
+   "1 raja de canela",
+   "8 clavos de olor",
+   "½ kg de cebada",
+   "1¼ kg de piloncillo picado"
+  ],
+  "pasos": [
+   "Pela la piña (guarda la cáscara lavada), licúa la pulpa con un litro de agua y pásala a una jarra.",
+   "Agrega 2 litros más de agua, la cáscara, la canela y los clavos. Tapa con tela y deja 2 días a temperatura ambiente.",
+   "Hierve la cebada con el piloncillo en agua hasta que se disuelva, enfría y agrégala. Deja fermentar un día más.",
+   "Cuela y sirve frío. Si lo dejas más días se vuelve más fuerte y más ácido."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/como-hacer-tepache"
+ },
+ {
+  "id": "ponche-navideno",
+  "nombre": "Ponche navideño",
+  "cat": "bebida",
+  "ganas": 2,
+  "min": 45,
+  "req": [],
+  "opc": [],
+  "otros": [
+   "Flor de jamaica",
+   "Piloncillo",
+   "Caña, guayaba, manzana, piña y ciruela pasa"
+  ],
+  "ing": [
+   "1½ tazas de flor de jamaica",
+   "1¼ tazas de piloncillo picado",
+   "1 raja de canela",
+   "8 trozos de caña pelada",
+   "3 manzanas picadas",
+   "4 guayabas en mitades",
+   "3 rebanadas de piña picada",
+   "12 ciruelas pasas sin hueso"
+  ],
+  "pasos": [
+   "Calienta 4 litros de agua con la jamaica, el piloncillo y la canela hasta que se disuelva; cuela.",
+   "Cuando vuelva a hervir, agrega la fruta y cocina hasta que la manzana esté suave sin deshacerse.",
+   "Sirve caliente. Si es para adultos, el \"piquete\" de brandy o ron va en cada taza."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/como-hacer-ponche-mexicano"
+ },
+ {
+  "id": "margarita",
+  "nombre": "Margarita",
+  "cat": "bebida",
+  "ganas": 1,
+  "min": 5,
+  "req": [
+   "limon"
+  ],
+  "opc": [],
+  "otros": [
+   "Tequila",
+   "Licor de naranja"
+  ],
+  "ing": [
+   "1 caballito de tequila",
+   "1 caballito de jugo de limón",
+   "1 caballito de jarabe natural",
+   "½ caballito de licor de naranja",
+   "1 taza de hielo"
+  ],
+  "pasos": [
+   "Licúa todo con el hielo hasta que quede frapé.",
+   "Sirve en vaso escarchado con sal."
+  ],
+  "origen": "Cocina Fácil",
+  "fuente": "https://www.cocinafacil.com.mx/recetas/margarita-original",
+  "alcohol": true
+ }
+];

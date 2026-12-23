@@ -372,5 +372,5 @@ const TIPO = {
 const tipoDe = Object.fromEntries(Object.entries(TIPO).flatMap(([cat, ids]) => ids.split(' ').map(id => [id, cat])));
 for (const r of RECETAS) r.cat = tipoDe[r.id] ?? 'comida';
 
-import { EXCELSIOR } from './excelsior.js';
-RECETAS.push(...EXCELSIOR);
+import { EXTERNAS } from './externas.js';
+RECETAS.push(...EXTERNAS);
