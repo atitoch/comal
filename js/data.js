@@ -2,38 +2,38 @@
 // [id, nombre, precio MXN, presentación]
 export const GRUPOS = [
   { id: 'verdura', nombre: 'Verdura y fruta', items: [
-    ['jitomate', 'Jitomate', 80, '1 kg'], ['cebolla', 'Cebolla', 23, '½ kg'], ['ajo', 'Ajo', 33, '2 cabezas'],
+    ['jitomate', 'Jitomate', 69, '1 kg (Walmart)'], ['cebolla', 'Cebolla', 23, '½ kg'], ['ajo', 'Ajo', 33, '2 cabezas'],
     ['tomate', 'Tomate verde', 25, '½ kg'], ['papa', 'Papa', 14, '1 kg (russet)'], ['calabacita', 'Calabacita', 25, '½ kg'],
-    ['elote', 'Elote', 47, '3 pzas'], ['nopales', 'Nopales', 32, '½ kg picados'], ['ejotes', 'Ejotes', 55, '½ kg'],
+    ['elote', 'Elote', 45, '3 pzas (Walmart)'], ['nopales', 'Nopales', 30, '½ kg (Walmart)'], ['ejotes', 'Ejotes', 35, '½ kg (Walmart)'],
     ['zanahoria', 'Zanahoria', 10, '½ kg'], ['chayote', 'Chayote', 16, '1 pza'], ['cilantro', 'Cilantro', 12, 'manojo'],
-    ['epazote', 'Epazote', 15, 'manojo'], ['limon', 'Limón', 15, '½ kg'], ['aguacate', 'Aguacate', 36, '2 pzas'],
+    ['epazote', 'Epazote', 15, 'manojo'], ['limon', 'Limón', 15, '½ kg'], ['aguacate', 'Aguacate', 24, '2 pzas (Walmart)'],
     ['lechuga', 'Lechuga', 18, '1 pza'], ['repollo', 'Repollo', 25, '1 kg'], ['verdolagas', 'Verdolagas', 27, 'manojo'],
     ['rabano', 'Rábano', 13, 'manojo'], ['platano_macho', 'Plátano macho', 24, '2 pzas'],
   ]},
   { id: 'chile', nombre: 'Chiles', items: [
     ['serrano', 'Serrano', 15, '¼ kg'], ['jalapeno', 'Jalapeño', 11, '¼ kg'], ['poblano', 'Poblano o chilaca', 40, '½ kg'],
-    ['chipotle', 'Chipotle en lata', 18, 'lata 105 g'], ['guajillo', 'Guajillo', 37, '100 g'], ['ancho', 'Ancho', 33, '100 g'],
+    ['chipotle', 'Chipotle en lata', 9, '100 g (Walmart)'], ['guajillo', 'Guajillo', 37, '100 g'], ['ancho', 'Ancho', 33, '100 g'],
     ['pasilla', 'Pasilla', 39, '100 g'], ['arbol', 'Chile de árbol', 26, '100 g'],
   ]},
   { id: 'proteina', nombre: 'Proteína', items: [
-    ['huevo', 'Huevo', 53, '18 pzas'], ['pollo', 'Pollo', 100, '1 kg (pechuga)'], ['carne_molida', 'Carne molida', 55, '½ kg'],
-    ['bistec', 'Bistec de res', 120, '½ kg'], ['puerco', 'Carne de puerco', 120, '1 kg'],
-    ['res_caldo', 'Res para cocer', 180, '1 kg'], ['chorizo', 'Chorizo', 34, '200 g'],
+    ['huevo', 'Huevo', 50, '18 pzas (Walmart)'], ['pollo', 'Pollo', 100, '1 kg (pechuga)'], ['carne_molida', 'Carne molida', 55, '½ kg'],
+    ['bistec', 'Bistec de res', 78, '½ kg (Walmart)'], ['puerco', 'Carne de puerco', 116, '1 kg (Walmart)'],
+    ['res_caldo', 'Res para cocer', 180, '1 kg'], ['chorizo', 'Chorizo', 22, '200 g (Walmart)'],
     ['chicharron', 'Chicharrón', 85, '250 g'], ['atun', 'Atún en lata', 28, '2 latas'],
     ['salchicha', 'Salchicha', 27, '12 pzas'], ['jamon', 'Jamón', 56, '290 g'], ['machaca', 'Machaca', 145, 'paquete'],
     ['pescado', 'Filete de pescado', 135, '½ kg (tilapia)'],
   ]},
   { id: 'despensa', nombre: 'Despensa', items: [
-    ['tortilla', 'Tortillas de maíz', 23, '1 kg'], ['tortilla_harina', 'Tortillas de harina', 35, '10 pzas'],
-    ['frijoles_listos', 'Frijoles ya hechos', 15, 'bolsa 430 g'], ['frijol', 'Frijol crudo', 30, '1 kg'],
-    ['arroz', 'Arroz', 22, '900 g'], ['fideo', 'Fideo', 9, '200 g'], ['pasta', 'Codito o espagueti', 9, '200 g'],
+    ['tortilla', 'Tortillas de maíz', 15, '1 kg (Walmart)'], ['tortilla_harina', 'Tortillas de harina', 35, '10 pzas'],
+    ['frijoles_listos', 'Frijoles ya hechos', 15, 'bolsa 430 g'], ['frijol', 'Frijol crudo', 27, '900 g (Walmart)'],
+    ['arroz', 'Arroz', 20, '900 g (Walmart)'], ['fideo', 'Fideo', 7, '200 g (Walmart)'], ['pasta', 'Codito o espagueti', 9, '200 g'],
     ['lenteja', 'Lentejas', 28, '500 g'], ['bolillo', 'Bolillo', 14, '4 pzas'], ['tostadas', 'Tostadas', 40, '360 g'],
     ['pan_molido', 'Pan molido', 30, '240 g'], ['masa', 'Harina de maíz', 23, '1 kg'],
     ['maiz_pozolero', 'Maíz pozolero', 30, '822 g'], ['mole', 'Mole en pasta', 52, '235 g'],
   ]},
   { id: 'lacteo', nombre: 'Queso y crema', items: [
-    ['queso_fresco', 'Queso fresco', 65, '360 g'], ['queso_fundir', 'Queso Chihuahua', 100, '500 g'],
-    ['crema', 'Crema', 40, '426 ml'],
+    ['queso_fresco', 'Queso fresco', 65, '360 g'], ['queso_fundir', 'Queso Chihuahua', 94, '500 g (Walmart)'],
+    ['crema', 'Crema', 39, '426 ml'],
   ]},
 ];
 
@@ -43,7 +43,7 @@ export const GRUPOS_MAS = [
     ['hierbabuena', 'Hierbabuena', 15, 'manojo'], ['champinon', 'Champiñones', 37, '380 g'],
     ['cebolla_morada', 'Cebolla morada', 25, '½ kg'], ['cambray', 'Cebollitas cambray', 15, 'manojo'], ['pepino', 'Pepino', 10, '½ kg'],
     ['betabel', 'Betabel', 27, 'manojo'], ['apio', 'Apio', 13, '½ kg'], ['pimiento', 'Pimiento morrón', 50, '½ kg'],
-    ['naranja', 'Naranja', 23, '1 kg'], ['pina', 'Piña', 30, '1 kg'], ['manzana', 'Manzana', 50, '1 kg'],
+    ['naranja', 'Naranja', 23, '1 kg'], ['pina', 'Piña', 30, '1 kg'], ['manzana', 'Manzana', 34, '1 kg (Walmart)'],
     ['guayaba', 'Guayaba', 25, '½ kg'], ['granada', 'Granada', 100, '1 kg'], ['sandia', 'Sandía', 25, '1 kg'],
   ]},
   { id: 'm-proteina', nombre: 'Carnes y mariscos', items: [
@@ -60,7 +60,7 @@ export const GRUPOS_MAS = [
   { id: 'm-lacteo', nombre: 'Leche y lácteos', items: [
     ['requeson', 'Requesón', 48, '500 g'], ['cajeta', 'Cajeta', 57, '350 g'],
     ['leche', 'Leche', 48, '1.8 L'], ['mantequilla', 'Mantequilla', 30, '90 g'], ['queso_crema', 'Queso crema', 30, '190 g'],
-    ['panela', 'Queso panela', 48, '200 g'], ['leche_condensada', 'Leche condensada', 30, 'lata 375 g'],
+    ['panela', 'Queso panela', 45, '200 g (Walmart)'], ['leche_condensada', 'Leche condensada', 30, 'lata 375 g'],
     ['leche_evaporada', 'Leche evaporada', 23, 'lata 360 g'], ['crema_batir', 'Crema para batir', 70, '500 ml'],
   ]},
   { id: 'm-dulce', nombre: 'Dulce, semillas y bebidas', items: [
@@ -407,5 +407,5 @@ const TIPO = {
 const tipoDe = Object.fromEntries(Object.entries(TIPO).flatMap(([cat, ids]) => ids.split(' ').map(id => [id, cat])));
 for (const r of RECETAS) r.cat = tipoDe[r.id] ?? 'comida';
 
-import { EXTERNAS } from './externas.js?v=13';
+import { EXTERNAS } from './externas.js?v=14';
 RECETAS.push(...EXTERNAS);
