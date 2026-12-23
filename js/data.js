@@ -402,5 +402,5 @@ const TIPO = {
 const tipoDe = Object.fromEntries(Object.entries(TIPO).flatMap(([cat, ids]) => ids.split(' ').map(id => [id, cat])));
 for (const r of RECETAS) r.cat = tipoDe[r.id] ?? 'comida';
 
-import { EXTERNAS } from './externas.js?v=10';
+import { EXTERNAS } from './externas.js?v=11';
 RECETAS.push(...EXTERNAS);
