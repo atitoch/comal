@@ -1,5 +1,5 @@
-import { GRUPOS, GRUPOS_MAS, INGREDIENTES, RECETAS, GANAS, LO_DE_SIEMPRE, CATEGORIAS } from './data.js?v=6';
-import { sugerir, evaluar, buscar, recetario, paginar } from './logic.js?v=6';
+import { GRUPOS, GRUPOS_MAS, INGREDIENTES, RECETAS, GANAS, LO_DE_SIEMPRE, CATEGORIAS } from './data.js?v=7';
+import { sugerir, evaluar, buscar, recetario, paginar } from './logic.js?v=7';
 
 const KEY = 'comal:v1';
 const POR_PAGINA = 12;
@@ -190,6 +190,7 @@ function pintarResultados() {
   }
   $('listas').innerHTML = html;
   animarSiCambio('que:' + visibles());
+  contarVer(listas.length + comprando.length + casi.length);
 }
 
 function pintarRecetario() {
@@ -201,6 +202,7 @@ function pintarRecetario() {
   $('listas').innerHTML = lista('recetario', titulo, 'De la A a la Z', res, 'recetario')
     || '<div class="empty"><strong>No hay recetas con esos filtros.</strong>Cambia el tipo o el filtro de alcohol.</div>';
   animarSiCambio('rec:' + visibles());
+  contarVer(res.length);
 }
 
 function pintarBusqueda() {
@@ -211,6 +213,7 @@ function pintarBusqueda() {
   $('listas').innerHTML = lista('busqueda', 'Resultados', `${plural(res.length, 'receta', 'recetas')} · sin filtros`, res, 'busqueda')
     || '<div class="empty"><strong>No encontré esa receta.</strong>Prueba con otro nombre o con un ingrediente, como “nopales” o “chipotle”.</div>';
   animarSiCambio('q:' + visibles());
+  contarVer(res.length);
 }
 
 // --- Búsqueda ---
@@ -277,6 +280,23 @@ function pintarVista() {
   pintarResultados();
 }
 addEventListener('hashchange', pintarVista);
+
+// --- Botón fijo "Ver recetas" (celular): aparece mientras los resultados están abajo, fuera de la pantalla ---
+const ver = $('ver-recetas');
+let resultadosAbajo = false;
+function contarVer(n) {
+  $('ver-n').textContent = n;
+  ver.setAttribute('aria-label', `Ver ${plural(n, 'receta', 'recetas')}`);
+}
+new IntersectionObserver(([e]) => {
+  resultadosAbajo = !e.isIntersecting && e.boundingClientRect.top > 0;
+  ver.classList.toggle('is-on', resultadosAbajo);
+  ver.inert = !resultadosAbajo;
+}).observe($('listas'));
+ver.addEventListener('click', () => {
+  const reducir = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelector('.results').scrollIntoView({ behavior: reducir ? 'auto' : 'smooth', block: 'start' });
+});
 
 function actualizar() { pintarFiltros(); pintarResultados(); guardar(); }
 pintarFiltros();

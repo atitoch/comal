@@ -379,3 +379,35 @@ input[type="range"]:disabled { cursor: not-allowed; }
 .more summary:focus-visible { outline: 1px solid var(--mn-accent); outline-offset: 3px; }
 .more > .group:first-of-type { margin-top: 8px; }
 @media (prefers-reduced-motion: reduce) { .more summary::after { transition: none; } }
+
+/* --- Botón fijo "Ver recetas" (solo celular y tableta) --- */
+.jump { display: none; }
+@media (max-width: 900px) {
+  .jump {
+    position: fixed; z-index: 10;
+    left: var(--mn-page-pad-x); right: var(--mn-page-pad-x);
+    bottom: calc(16px + env(safe-area-inset-bottom));
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 52px; padding: 0 20px;
+    border: 0; border-radius: var(--mn-radius-sharp);
+    background: var(--mn-accent); color: var(--mn-on-accent);
+    font-size: 15px; font-weight: 600; cursor: pointer;
+    box-shadow: 0 6px 8px -4px rgb(0 0 0 / 0.6);
+    opacity: 0; transform: translateY(calc(100% + 24px));
+    transition: transform 350ms var(--mn-ease), opacity 250ms var(--mn-ease), background-color var(--mn-dur-hover) var(--mn-ease);
+  }
+  .jump.is-on { opacity: 1; transform: none; }
+  .jump:active { transform: scale(var(--mn-press-scale)); }
+  .jump:focus-visible { outline: 1px solid var(--mn-text); outline-offset: 3px; }
+  .jump-n {
+    min-width: 26px; height: 22px; padding: 0 7px;
+    display: inline-flex; align-items: center; justify-content: center;
+    border-radius: var(--mn-radius-sharp);
+    background: rgb(10 10 10 / 0.14); font-variant-numeric: tabular-nums;
+  }
+  /* Deja espacio para que el botón no tape lo último de la página */
+  .page { padding-bottom: 120px; }
+}
+@media (max-width: 900px) and (prefers-reduced-motion: reduce) {
+  .jump { transition: opacity 200ms linear; transform: none; }
+}
