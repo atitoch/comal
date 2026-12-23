@@ -98,12 +98,11 @@ export const EXTERNAS = [
    "chipotle",
    "repollo",
    "cebolla",
-   "pure_tomate"
+   "pure_tomate",
+   "catsup"
   ],
   "opc": [],
-  "otros": [
-   "Cátsup"
-  ],
+  "otros": [],
   "ing": [
    "700 gramos de pierna de cerdo",
    "3 litros de agua",
@@ -320,11 +319,11 @@ export const EXTERNAS = [
   "min": 5,
   "req": [
    "limon",
-   "mezcal"
+   "mezcal",
+   "tamarindo"
   ],
   "opc": [],
   "otros": [
-   "Pulpa de tamarindo",
    "Chamoy"
   ],
   "ing": [
@@ -684,12 +683,11 @@ export const EXTERNAS = [
   "min": 10,
   "req": [
    "limon",
-   "sandia"
+   "sandia",
+   "hierbabuena"
   ],
   "opc": [],
-  "otros": [
-   "Menta o hierbabuena"
-  ],
+  "otros": [],
   "ing": [
    "1 kilo de sandía",
    "Jugo de 3 a 4 limones",
@@ -1309,14 +1307,14 @@ export const EXTERNAS = [
    "ajo",
    "cebolla",
    "cilantro",
-   "limon"
+   "limon",
+   "morita"
   ],
   "opc": [
    "arbol"
   ],
   "otros": [
-   "Carne de chivo o retazo de res",
-   "Chiles morita y cascabel"
+   "Carne de chivo o retazo de res"
   ],
   "ing": [
    "1 kg de jitomates asados",
@@ -1757,12 +1755,12 @@ export const EXTERNAS = [
    "ajo",
    "jitomate",
    "arroz",
-   "huevo"
+   "huevo",
+   "almendra",
+   "pasas"
   ],
   "opc": [],
-  "otros": [
-   "Pasas, almendras y aceitunas"
-  ],
+  "otros": [],
   "ing": [
    "6 chiles poblanos",
    "500 g de carne molida",
@@ -2095,12 +2093,12 @@ export const EXTERNAS = [
   "req": [
    "masa",
    "puerco",
-   "cebolla"
+   "cebolla",
+   "salsa_verde",
+   "salsa_roja"
   ],
   "opc": [],
-  "otros": [
-   "Salsa verde y salsa roja"
-  ],
+  "otros": [],
   "ing": [
    "½ kg de masa para tortillas",
    "¼ kg de maciza de puerco cocida y deshebrada",
@@ -2131,12 +2129,11 @@ export const EXTERNAS = [
    "jitomate",
    "lechuga",
    "queso_fresco",
-   "crema"
+   "crema",
+   "salsa_verde"
   ],
   "opc": [],
-  "otros": [
-   "Salsa verde"
-  ],
+  "otros": [],
   "ing": [
    "500 g de masa (azul si consigues)",
    "250 g de chicharrón prensado",
@@ -2360,14 +2357,14 @@ export const EXTERNAS = [
    "huevo",
    "frijoles_listos",
    "tortilla",
+   "salsa_verde",
+   "salsa_roja",
    "panela"
   ],
   "opc": [
    "cilantro"
   ],
-  "otros": [
-   "Salsa verde y salsa roja"
-  ],
+  "otros": [],
   "ing": [
    "4 huevos",
    "1 taza de frijoles refritos",
@@ -2502,12 +2499,14 @@ export const EXTERNAS = [
   "req": [
    "queso_fresco",
    "piloncillo",
+   "pasas",
+   "nuez",
+   "cacahuate",
    "naranja"
   ],
   "opc": [],
   "otros": [
-   "Baguette o bolillo duro",
-   "Pasas, nuez y cacahuate"
+   "Baguette o bolillo duro"
   ],
   "ing": [
    "2 litros de agua",
@@ -2866,14 +2865,13 @@ export const EXTERNAS = [
    "tomate",
    "bolillo",
    "tortilla",
-   "naranja"
+   "naranja",
+   "chocolate"
   ],
   "opc": [
    "arroz"
   ],
-  "otros": [
-   "Chocolate de mesa"
-  ],
+  "otros": [],
   "ing": [
    "1 kg de carne de cerdo en trozos",
    "1 cebolla rebanada",
@@ -2914,15 +2912,15 @@ export const EXTERNAS = [
    "cacahuate",
    "ajo",
    "cebolla",
-   "tortilla"
+   "tortilla",
+   "almendra",
+   "pasas",
+   "chocolate"
   ],
   "opc": [
    "arroz"
   ],
-  "otros": [
-   "Ajonjolí, almendra y pasas",
-   "Chocolate de mesa"
-  ],
+  "otros": [],
   "ing": [
    "8 piezas de pollo",
    "8 chiles anchos desvenados",
@@ -3009,12 +3007,12 @@ export const EXTERNAS = [
    "masa",
    "arbol",
    "cebolla",
-   "ajo"
+   "ajo",
+   "habas"
   ],
   "opc": [],
   "otros": [
    "Mole amarillo en pasta",
-   "Habas",
    "Hoja santa"
   ],
   "ing": [
@@ -3460,11 +3458,11 @@ export const EXTERNAS = [
    "poblano",
    "epazote",
    "masa",
-   "manteca"
+   "manteca",
+   "champinon"
   ],
   "opc": [],
   "otros": [
-   "Hongos",
    "Flor de calabaza"
   ],
   "ing": [
@@ -3498,14 +3496,13 @@ export const EXTERNAS = [
    "cebolla",
    "jitomate",
    "cilantro",
-   "crema"
+   "crema",
+   "habas"
   ],
   "opc": [
    "nopales"
   ],
-  "otros": [
-   "Habas"
-  ],
+  "otros": [],
   "ing": [
    "2 cucharadas de aceite",
    "½ cebolla picada",
@@ -3572,14 +3569,13 @@ export const EXTERNAS = [
    "bistec",
    "cebolla",
    "cilantro",
-   "frijoles_listos"
+   "frijoles_listos",
+   "salsa_verde"
   ],
   "opc": [
    "queso_fresco"
   ],
-  "otros": [
-   "Salsa verde o roja"
-  ],
+  "otros": [],
   "ing": [
    "1 kg de masa",
    "400 g de bistec en tiras",
@@ -3821,12 +3817,11 @@ export const EXTERNAS = [
   "min": 20,
   "req": [
    "masa",
-   "piloncillo"
+   "piloncillo",
+   "chocolate"
   ],
   "opc": [],
-  "otros": [
-   "Chocolate de mesa"
-  ],
+  "otros": [],
   "ing": [
    "1½ litros de agua",
    "1 varita de canela",
@@ -3851,13 +3846,12 @@ export const EXTERNAS = [
   "min": 40,
   "req": [
    "piloncillo",
-   "limon"
+   "limon",
+   "amaranto",
+   "miel"
   ],
   "opc": [],
-  "otros": [
-   "Amaranto",
-   "Miel"
-  ],
+  "otros": [],
   "ing": [
    "2½ tazas de amaranto",
    "225 g de piloncillo",
@@ -3964,11 +3958,11 @@ export const EXTERNAS = [
    "leche",
    "huevo",
    "leche_condensada",
-   "crema_batir"
+   "crema_batir",
+   "harina_hotcakes"
   ],
   "opc": [],
   "otros": [
-   "Harina para hot cakes",
    "Yogur natural"
   ],
   "ing": [
@@ -4045,15 +4039,16 @@ export const EXTERNAS = [
    "nuez",
    "ajo",
    "cacahuate",
-   "bolillo"
+   "bolillo",
+   "almendra",
+   "pasas",
+   "chocolate"
   ],
   "opc": [
    "arroz"
   ],
   "otros": [
-   "Chile chilhuacle negro",
-   "Ajonjolí, almendra y pasas",
-   "Chocolate de mesa"
+   "Chile chilhuacle negro"
   ],
   "ing": [
    "4 chiles pasilla",
@@ -4827,13 +4822,12 @@ export const EXTERNAS = [
    "nopales",
    "lechuga",
    "queso_fresco",
-   "rabano"
+   "rabano",
+   "habas",
+   "salsa_verde"
   ],
   "opc": [],
-  "otros": [
-   "Habas secas",
-   "Salsa verde o roja"
-  ],
+  "otros": [],
   "ing": [
    "1 kg de masa",
    "1 taza de agua",
@@ -4867,12 +4861,13 @@ export const EXTERNAS = [
    "jitomate",
    "serrano",
    "limon",
-   "aguacate"
+   "aguacate",
+   "catsup",
+   "mayonesa"
   ],
   "opc": [],
   "otros": [
-   "Pulpa de jaiba",
-   "Cátsup y mayonesa"
+   "Pulpa de jaiba"
   ],
   "ing": [
    "15 tostadas",
@@ -4904,14 +4899,13 @@ export const EXTERNAS = [
    "limon",
    "aguacate",
    "cilantro",
-   "cebolla_morada"
+   "cebolla_morada",
+   "catsup"
   ],
   "opc": [
    "tostadas"
   ],
-  "otros": [
-   "Cátsup y refresco de naranja"
-  ],
+  "otros": [],
   "ing": [
    "600 g de pescado (dorado) en cubos",
    "1 taza de jugo de limón",
@@ -4945,12 +4939,13 @@ export const EXTERNAS = [
    "huevo",
    "nuez",
    "leche",
-   "granada"
+   "granada",
+   "almendra",
+   "pasas"
   ],
   "opc": [],
   "otros": [
    "Durazno y pera",
-   "Almendras, piñones y pasas",
    "Queso de cabra o fresco",
    "Oporto o jerez"
   ],
@@ -5112,12 +5107,11 @@ export const EXTERNAS = [
   "ganas": 1,
   "min": 30,
   "req": [
-   "leche"
+   "leche",
+   "amaranto"
   ],
   "opc": [],
-  "otros": [
-   "Amaranto"
-  ],
+  "otros": [],
   "ing": [
    "2½ tazas de amaranto",
    "2 litros de leche",
@@ -5184,15 +5178,14 @@ export const EXTERNAS = [
    "puerco",
    "ancho",
    "guajillo",
-   "ajo"
+   "ajo",
+   "morita"
   ],
   "opc": [
    "bolillo",
    "tortilla"
   ],
-  "otros": [
-   "Chipotle seco"
-  ],
+  "otros": [],
   "ing": [
    "1½ kg de pierna de cerdo",
    "6 chiles anchos",
@@ -5302,12 +5295,11 @@ export const EXTERNAS = [
    "ajo",
    "queso_fresco",
    "cilantro",
-   "cebolla_morada"
+   "cebolla_morada",
+   "hierbabuena"
   ],
   "opc": [],
-  "otros": [
-   "Hierbabuena"
-  ],
+  "otros": [],
   "ing": [
    "1 kg de tortillas",
    "2 pechugas de pollo",
@@ -5343,12 +5335,12 @@ export const EXTERNAS = [
    "cebolla",
    "epazote",
    "limon",
-   "tostadas"
+   "tostadas",
+   "morita"
   ],
   "opc": [],
   "otros": [
-   "Jaiba",
-   "Chipotle seco"
+   "Jaiba"
   ],
   "ing": [
    "2 chiles guajillo",
@@ -5425,12 +5417,11 @@ export const EXTERNAS = [
    "cebolla",
    "apio",
    "elote",
-   "leche_evaporada"
+   "leche_evaporada",
+   "requeson"
   ],
   "opc": [],
-  "otros": [
-   "Requesón"
-  ],
+  "otros": [],
   "ing": [
    "2 cucharadas de mantequilla",
    "2 cucharadas de cebolla picada",
@@ -5614,12 +5605,11 @@ export const EXTERNAS = [
    "masa",
    "cebolla",
    "ajo",
-   "crema"
+   "crema",
+   "cecina"
   ],
   "opc": [],
-  "otros": [
-   "Cecina"
-  ],
+  "otros": [],
   "ing": [
    "1 kg de masa",
    "1 kg de cecina",
@@ -5647,13 +5637,12 @@ export const EXTERNAS = [
    "frijoles_listos",
    "cebolla",
    "crema",
-   "queso_fresco"
+   "queso_fresco",
+   "cecina",
+   "salsa_roja"
   ],
   "opc": [],
-  "otros": [
-   "Cecina",
-   "Salsa roja"
-  ],
+  "otros": [],
   "ing": [
    "500 g de cecina",
    "8 sopes de maíz",
@@ -5684,12 +5673,12 @@ export const EXTERNAS = [
    "papa",
    "chorizo",
    "crema",
-   "queso_fresco"
+   "queso_fresco",
+   "salsa_verde",
+   "salsa_roja"
   ],
   "opc": [],
-  "otros": [
-   "Salsa verde y salsa roja"
-  ],
+  "otros": [],
   "ing": [
    "18 sopes chicos",
    "350 g de carne molida",
@@ -5719,12 +5708,12 @@ export const EXTERNAS = [
    "masa",
    "manteca",
    "queso_fresco",
-   "cebolla"
+   "cebolla",
+   "salsa_verde",
+   "salsa_roja"
   ],
   "opc": [],
-  "otros": [
-   "Salsa verde y salsa roja"
-  ],
+  "otros": [],
   "ing": [
    "½ kg de masa",
    "100 g de manteca",
@@ -5792,13 +5781,13 @@ export const EXTERNAS = [
    "jitomate",
    "repollo",
    "huevo",
-   "tortilla"
+   "tortilla",
+   "cerveza"
   ],
   "opc": [
    "limon"
   ],
   "otros": [
-   "Cerveza oscura",
    "Mango verde"
   ],
   "ing": [
@@ -5903,12 +5892,11 @@ export const EXTERNAS = [
   "req": [
    "nopales",
    "tortilla",
-   "cambray"
+   "cambray",
+   "cecina"
   ],
   "opc": [],
-  "otros": [
-   "Tasajo"
-  ],
+  "otros": [],
   "ing": [
    "4 nopales",
    "12 tortillas",
@@ -5972,12 +5960,11 @@ export const EXTERNAS = [
    "aguacate",
    "puerco",
    "achiote",
-   "naranja"
+   "naranja",
+   "mayonesa"
   ],
   "opc": [],
-  "otros": [
-   "Mayonesa"
-  ],
+  "otros": [],
   "ing": [
    "4 bolillos",
    "4 cucharadas de frijoles refritos",
@@ -6008,12 +5995,11 @@ export const EXTERNAS = [
    "cilantro",
    "serrano",
    "rabano",
-   "bolillo"
+   "bolillo",
+   "mayonesa"
   ],
   "opc": [],
-  "otros": [
-   "Mayonesa"
-  ],
+  "otros": [],
   "ing": [
    "2 tazas de carnitas",
    "2 cucharadas de miel",
@@ -6106,12 +6092,11 @@ export const EXTERNAS = [
    "tortilla",
    "poblano",
    "cebolla",
-   "queso_fundir"
+   "queso_fundir",
+   "cerveza"
   ],
   "opc": [],
-  "otros": [
-   "Cerveza"
-  ],
+  "otros": [],
   "ing": [
    "18 tortillas",
    "8 chiles poblanos",
@@ -6142,12 +6127,11 @@ export const EXTERNAS = [
    "cebolla",
    "ajo",
    "mole",
-   "cilantro"
+   "cilantro",
+   "hoja_platano"
   ],
   "opc": [],
-  "otros": [
-   "Hojas de plátano"
-  ],
+  "otros": [],
   "ing": [
    "1 kg de masa",
    "½ taza de manteca",
@@ -6179,12 +6163,12 @@ export const EXTERNAS = [
    "pollo",
    "guajillo",
    "ajo",
-   "cebolla"
+   "cebolla",
+   "hoja_platano"
   ],
   "opc": [],
   "otros": [
-   "Harina para tamal",
-   "Hojas de plátano"
+   "Harina para tamal"
   ],
   "ing": [
    "2½ tazas de harina para tamal",
@@ -6219,12 +6203,11 @@ export const EXTERNAS = [
    "cebolla",
    "mantequilla",
    "crema",
-   "queso_fresco"
+   "queso_fresco",
+   "hoja_platano"
   ],
   "opc": [],
-  "otros": [
-   "Hojas de plátano"
-  ],
+  "otros": [],
   "ing": [
    "1 kg de masa",
    "250 g de manteca",
@@ -6259,12 +6242,11 @@ export const EXTERNAS = [
    "queso_crema",
    "crema",
    "cilantro",
-   "cebolla"
+   "cebolla",
+   "hoja_platano"
   ],
   "opc": [],
-  "otros": [
-   "Hojas de plátano"
-  ],
+  "otros": [],
   "ing": [
    "1 kg de masa",
    "250 g de manteca",
@@ -6483,12 +6465,11 @@ export const EXTERNAS = [
   "min": 20,
   "req": [
    "leche",
-   "nuez"
+   "nuez",
+   "cajeta"
   ],
   "opc": [],
-  "otros": [
-   "Cajeta"
-  ],
+  "otros": [],
   "ing": [
    "3 tazas de leche",
    "4 cucharadas de maicena",
@@ -6566,12 +6547,11 @@ export const EXTERNAS = [
   "min": 20,
   "req": [
    "leche",
-   "piloncillo"
+   "piloncillo",
+   "tamarindo"
   ],
   "opc": [],
-  "otros": [
-   "Pulpa de tamarindo"
-  ],
+  "otros": [],
   "ing": [
    "½ taza de pulpa o concentrado de tamarindo",
    "1½ litros de leche",
@@ -6781,12 +6761,11 @@ export const EXTERNAS = [
    "frijoles_listos",
    "queso_fundir",
    "tortilla_harina",
-   "lechuga"
+   "lechuga",
+   "salsa_roja"
   ],
   "opc": [],
-  "otros": [
-   "Salsa roja"
-  ],
+  "otros": [],
   "ing": [
    "½ pechuga cocida y deshebrada",
    "½ taza de frijoles",
@@ -6891,13 +6870,12 @@ export const EXTERNAS = [
    "queso_fundir",
    "aguacate",
    "jitomate",
-   "repollo"
+   "repollo",
+   "cecina",
+   "salsa_verde"
   ],
   "opc": [],
-  "otros": [
-   "Tasajo",
-   "Salsa verde"
-  ],
+  "otros": [],
   "ing": [
    "Masa para 4 tortillas grandes",
    "Manteca de cerdo (asiento)",
@@ -7078,12 +7056,11 @@ export const EXTERNAS = [
    "arroz",
    "jitomate",
    "achiote",
-   "cebolla"
+   "cebolla",
+   "cecina"
   ],
   "opc": [],
-  "otros": [
-   "Tasajo o cecina"
-  ],
+  "otros": [],
   "ing": [
    "1 kg de tasajo o cecina (o costilla de cerdo)",
    "125 g de pepita de calabaza",
@@ -7302,12 +7279,11 @@ export const EXTERNAS = [
   "req": [
    "cebolla",
    "ajo",
-   "epazote"
+   "epazote",
+   "champinon"
   ],
   "opc": [],
-  "otros": [
-   "Champiñones"
-  ],
+  "otros": [],
   "ing": [
    "300 g de champiñones rebanados",
    "2 cucharadas de aceite",
@@ -7405,12 +7381,12 @@ export const EXTERNAS = [
    "cebolla",
    "ajo",
    "limon",
-   "queso_fresco"
+   "queso_fresco",
+   "mayonesa"
   ],
   "opc": [],
   "otros": [
-   "Huesos de tuétano",
-   "Mayonesa"
+   "Huesos de tuétano"
   ],
   "ing": [
    "500 g de maíz desgranado",
@@ -7553,12 +7529,11 @@ export const EXTERNAS = [
    "cebolla",
    "cilantro",
    "queso_fresco",
-   "crema"
+   "crema",
+   "hoja_platano"
   ],
   "opc": [],
-  "otros": [
-   "Hojas de milpa o de plátano"
-  ],
+  "otros": [],
   "ing": [
    "1 kg de masa para tamal",
    "½ taza de manteca",
@@ -7592,12 +7567,12 @@ export const EXTERNAS = [
    "jitomate",
    "ajo",
    "cebolla",
-   "serrano"
+   "serrano",
+   "hoja_platano"
   ],
   "opc": [],
   "otros": [
-   "Chipilín",
-   "Hojas de plátano"
+   "Chipilín"
   ],
   "ing": [
    "1 kg de masa para tamal",
@@ -7629,12 +7604,11 @@ export const EXTERNAS = [
   "req": [
    "leche_evaporada",
    "queso_crema",
-   "huevo"
+   "huevo",
+   "cajeta"
   ],
   "opc": [],
-  "otros": [
-   "Cajeta"
-  ],
+  "otros": [],
   "ing": [
    "2 tazas de azúcar",
    "1 lata de leche evaporada",
@@ -7692,12 +7666,11 @@ export const EXTERNAS = [
    "leche_condensada",
    "huevo",
    "coco",
-   "cacahuate"
+   "cacahuate",
+   "pasas"
   ],
   "opc": [],
-  "otros": [
-   "Pasas"
-  ],
+  "otros": [],
   "ing": [
    "3 bolillos rebanados y fritos",
    "2 tazas de leche",
@@ -7725,12 +7698,11 @@ export const EXTERNAS = [
   "req": [
    "huevo",
    "mantequilla",
-   "leche"
+   "leche",
+   "harina_hotcakes"
   ],
   "opc": [],
-  "otros": [
-   "Harina para hot cakes"
-  ],
+  "otros": [],
   "ing": [
    "½ taza de azúcar",
    "1 huevo",
@@ -7810,15 +7782,14 @@ export const EXTERNAS = [
    "bistec",
    "chipotle",
    "cebolla",
-   "jitomate"
+   "jitomate",
+   "cerveza"
   ],
   "opc": [
    "arroz",
    "frijoles_listos"
   ],
-  "otros": [
-   "Cerveza oscura"
-  ],
+  "otros": [],
   "ing": [
    "3 chiles chipotles adobados",
    "1 kg de bisteces de tampiqueña",
@@ -8313,13 +8284,13 @@ export const EXTERNAS = [
   "ganas": 2,
   "min": 40,
   "req": [
-   "huevo"
+   "huevo",
+   "requeson",
+   "miel"
   ],
   "opc": [],
   "otros": [
-   "Pasta de hojaldre",
-   "Requesón",
-   "Miel"
+   "Pasta de hojaldre"
   ],
   "ing": [
    "½ kg de pasta de hojaldre",
@@ -8342,12 +8313,11 @@ export const EXTERNAS = [
   "ganas": 1,
   "min": 10,
   "req": [
-   "limon"
+   "limon",
+   "hierbabuena"
   ],
   "opc": [],
-  "otros": [
-   "Menta o hierbabuena"
-  ],
+  "otros": [],
   "ing": [
    "8 tazas de agua",
    "1 taza de azúcar",

@@ -40,26 +40,31 @@ export const GRUPOS = [
 // Lo que piden las recetas de internet; en la app van plegados en "Más ingredientes".
 export const GRUPOS_MAS = [
   { id: 'm-verdura', nombre: 'Verdura y fruta', items: [
+    ['hierbabuena', 'Hierbabuena', 15, 'manojo'], ['champinon', 'Champiñones', 37, '225 g'],
     ['cebolla_morada', 'Cebolla morada', 25, '½ kg'], ['cambray', 'Cebollitas cambray', 15, 'manojo'], ['pepino', 'Pepino', 10, '½ kg'],
     ['betabel', 'Betabel', 27, 'manojo'], ['apio', 'Apio', 13, '½ kg'], ['pimiento', 'Pimiento morrón', 50, '½ kg'],
     ['naranja', 'Naranja', 23, '1 kg'], ['pina', 'Piña', 30, '1 kg'], ['manzana', 'Manzana', 50, '1 kg'],
     ['guayaba', 'Guayaba', 25, '½ kg'], ['granada', 'Granada', 100, '1 kg'], ['sandia', 'Sandía', 25, '1 kg'],
   ]},
   { id: 'm-proteina', nombre: 'Carnes y mariscos', items: [
+    ['cecina', 'Cecina o tasajo', 170, '600 g'],
     ['tocino', 'Tocino', 50, '170 g'], ['arrachera', 'Arrachera', 170, '475 g'], ['lengua', 'Lengua de res', 420, '1 kg'],
     ['camaron', 'Camarón', 195, '1 kg'], ['camaron_seco', 'Camarón seco', 60, '100 g'],
   ]},
   { id: 'm-despensa', nombre: 'Despensa y chiles', items: [
+    ['salsa_verde', 'Salsa verde de frasco', 15, '210 g'], ['salsa_roja', 'Salsa roja de frasco', 13, '210 g'], ['morita', 'Chile morita', 25, '100 g'], ['habas', 'Haba seca', 80, '500 g'], ['tamarindo', 'Tamarindo', 50, '400 g'], ['hoja_platano', 'Hoja de plátano', 50, 'pieza'], ['chocolate', 'Chocolate de mesa', 44, '200 g'], ['mayonesa', 'Mayonesa', 50, '390 g'], ['catsup', 'Cátsup', 20, '385 g'], ['harina_hotcakes', 'Harina para hot cakes', 34, 'paquete'],
     ['habanero', 'Chile habanero', 32, 'charola'], ['mulato', 'Chile mulato', 48, '100 g'], ['achiote', 'Achiote', 14, '110 g'],
     ['pure_tomate', 'Puré de tomate', 9, '210 g'], ['chicharo', 'Chícharos', 11, 'lata 220 g'], ['huitlacoche', 'Huitlacoche', 85, 'lata 380 g'],
     ['hoja_tamal', 'Hoja para tamal', 14, '100 g'], ['manteca', 'Manteca de cerdo', 35, '454 g'], ['piloncillo', 'Piloncillo', 37, '2 pzas'],
   ]},
   { id: 'm-lacteo', nombre: 'Leche y lácteos', items: [
+    ['requeson', 'Requesón', 48, '500 g'], ['cajeta', 'Cajeta', 57, '350 g'],
     ['leche', 'Leche', 48, '1.8 L'], ['mantequilla', 'Mantequilla', 30, '90 g'], ['queso_crema', 'Queso crema', 30, '190 g'],
     ['panela', 'Queso panela', 48, '200 g'], ['leche_condensada', 'Leche condensada', 30, 'lata 375 g'],
     ['leche_evaporada', 'Leche evaporada', 23, 'lata 360 g'], ['crema_batir', 'Crema para batir', 70, '500 ml'],
   ]},
   { id: 'm-dulce', nombre: 'Dulce, semillas y bebidas', items: [
+    ['almendra', 'Almendra', 56, '100 g'], ['pasas', 'Pasas', 39, '250 g'], ['amaranto', 'Amaranto', 35, 'bolsa'], ['miel', 'Miel de abeja', 53, '355 g'], ['cerveza', 'Cerveza', 27, 'lata 473 ml'],
     ['nuez', 'Nuez', 72, '250 g'], ['cacahuate', 'Cacahuate', 36, '270 g'], ['pepita', 'Pepita de calabaza', 84, '250 g'],
     ['coco', 'Coco rallado', 54, '190 g'], ['jamaica', 'Flor de jamaica', 60, '200 g'], ['galletas_maria', 'Galletas María', 52, '510 g'],
     ['grenetina', 'Grenetina', 24, '28 g'], ['rompope', 'Rompope', 155, '1 L'], ['tequila', 'Tequila', 308, '950 ml'],
@@ -402,5 +407,5 @@ const TIPO = {
 const tipoDe = Object.fromEntries(Object.entries(TIPO).flatMap(([cat, ids]) => ids.split(' ').map(id => [id, cat])));
 for (const r of RECETAS) r.cat = tipoDe[r.id] ?? 'comida';
 
-import { EXTERNAS } from './externas.js?v=11';
+import { EXTERNAS } from './externas.js?v=12';
 RECETAS.push(...EXTERNAS);
