@@ -1,5 +1,5 @@
-import { GRUPOS, INGREDIENTES, RECETAS, GANAS, LO_DE_SIEMPRE } from './data.js';
-import { sugerir, evaluar, buscar } from './logic.js';
+import { GRUPOS, INGREDIENTES, RECETAS, GANAS, LO_DE_SIEMPRE } from './data.js?v=3';
+import { sugerir, evaluar, buscar } from './logic.js?v=3';
 
 const KEY = 'comal:v1';
 const guardado = (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } })();
@@ -138,8 +138,22 @@ function pintarBusqueda() {
   ultimaClave = clave;
 }
 
-$('buscar').addEventListener('input', e => { state.q = e.target.value; pintarResultados(); });
-$('buscar').addEventListener('keydown', e => { if (e.key === 'Escape') { e.target.value = ''; state.q = ''; pintarResultados(); } });
+const buscador = $('buscar');
+function buscarTexto(q) {
+  state.q = q;
+  if (buscador.value !== q) buscador.value = q;
+  $('buscar-limpiar').hidden = !q;
+  pintarResultados();
+}
+buscador.addEventListener('input', e => buscarTexto(e.target.value));
+buscador.addEventListener('keydown', e => { if (e.key === 'Escape') buscarTexto(''); });
+$('buscar-limpiar').addEventListener('click', () => { buscarTexto(''); buscador.focus(); });
+// "/" enfoca la búsqueda, salvo que ya estés escribiendo en un campo
+document.addEventListener('keydown', e => {
+  if (e.key === '/' && !e.metaKey && !e.ctrlKey && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) {
+    e.preventDefault(); buscador.focus();
+  }
+});
 
 $('listas').addEventListener('click', e => {
   const btn = e.target.closest('.mn-row[data-id]');

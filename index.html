@@ -6,9 +6,9 @@
   <title>Comal — ¿Qué hago de comer?</title>
   <meta name="theme-color" content="#0a0a0a">
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="css/minimal-noir.css">
-  <link rel="stylesheet" href="css/app.css">
-  <script type="module" src="js/app.js"></script>
+  <link rel="stylesheet" href="css/minimal-noir.css?v=3">
+  <link rel="stylesheet" href="css/app.css?v=3">
+  <script type="module" src="js/app.js?v=3"></script>
 </head>
 <body>
   <header class="top">
@@ -24,9 +24,14 @@
     </section>
 
     <div class="layout">
-        <div class="search mn-rise" style="animation-delay:40ms">
+        <div class="search mn-rise" role="search" style="animation-delay:40ms">
+          <svg class="search-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.25"/><path d="M11 11l3.75 3.75"/></svg>
           <label for="buscar" class="sr-only">Buscar receta o ingrediente</label>
-          <input type="search" id="buscar" placeholder="Buscar receta o ingrediente" autocomplete="off" enterkeyhint="search">
+          <input type="search" id="buscar" placeholder="Busca una receta o un ingrediente" autocomplete="off" spellcheck="false" enterkeyhint="search">
+          <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          <button type="button" class="search-clear" id="buscar-limpiar" aria-label="Borrar búsqueda" hidden>
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+          </button>
         </div>
       <form class="filters mn-rise" style="animation-delay:80ms" id="filtros" onsubmit="return false">
         <fieldset class="block">
