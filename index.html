@@ -6,21 +6,25 @@
   <title>Comal — ¿Qué hago de comer?</title>
   <meta name="theme-color" content="#0a0a0a">
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="css/minimal-noir.css?v=3">
-  <link rel="stylesheet" href="css/app.css?v=3">
-  <script type="module" src="js/app.js?v=3"></script>
+  <link rel="stylesheet" href="css/minimal-noir.css?v=4">
+  <link rel="stylesheet" href="css/app.css?v=4">
+  <script type="module" src="js/app.js?v=4"></script>
 </head>
 <body>
   <header class="top">
     <span class="mn-wordmark">Comal</span>
+    <nav class="tabs" aria-label="Secciones">
+      <a href="#" data-vista="que">Qué hago</a>
+      <a href="#recetario" data-vista="recetario">Recetario</a>
+    </nav>
     <span class="top-meta" id="fecha"></span>
   </header>
 
   <main class="page">
     <section class="hero mn-rise">
-      <p class="mn-eyebrow">Comida de diario</p>
-      <h1 class="mn-display">¿Qué hago de <strong>comer</strong>?</h1>
-      <p class="lede">Dime cuántas ganas tienes, cuánto quieres gastar y qué hay en la cocina.</p>
+      <p class="mn-eyebrow" id="hero-eyebrow">Comida de diario</p>
+      <h1 class="mn-display" id="hero-titulo">¿Qué hago de <strong>comer</strong>?</h1>
+      <p class="lede" id="hero-lede">Dime cuántas ganas tienes, cuánto quieres gastar y qué hay en la cocina.</p>
     </section>
 
     <div class="layout">
@@ -61,7 +65,23 @@
             <button type="button" class="link" id="limpiar">Limpiar</button>
           </div>
           <div id="despensa"></div>
-          <p class="note">Damos por hecho sal, aceite, pimienta y consomé. Precios de Alsuper al 22 de diciembre de 2026, por presentación de compra.</p>
+          <p class="note">Damos por hecho sal, aceite, pimienta, consomé, azúcar, harina y especias secas. Precios de Alsuper al 22 de diciembre de 2026, por presentación de compra.</p>
+        </fieldset>
+      </form>
+
+      <form class="filters mn-rise" style="animation-delay:80ms" id="r-filtros" onsubmit="return false" hidden>
+        <fieldset class="block">
+          <legend class="block-head"><span class="mn-label">Tipo</span><span class="count" id="r-conteo"></span></legend>
+          <div class="chips" id="r-cat"></div>
+        </fieldset>
+        <fieldset class="block">
+          <legend class="block-head"><span class="mn-label">Alcohol</span></legend>
+          <div class="segmented segmented--3" id="r-alcohol"></div>
+        </fieldset>
+        <fieldset class="block">
+          <legend class="block-head"><span class="mn-label">De dónde viene</span></legend>
+          <div class="segmented segmented--3" id="r-fuente"></div>
+          <p class="note">Las de Excélsior traen la lista de ingredientes original y un enlace a la receta completa. Los pasos aquí son un resumen.</p>
         </fieldset>
       </form>
 

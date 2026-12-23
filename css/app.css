@@ -313,3 +313,51 @@ input[type="range"]:disabled { cursor: not-allowed; }
 
 /* Cantidades en la receta */
 .ing .qty { font-size: 13px; color: var(--mn-text-muted); }
+
+/* --- Pestañas --- */
+.top { gap: 24px; }
+.tabs { display: flex; gap: 4px; margin-right: auto; margin-left: 24px; }
+.tabs a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px;
+  font-size: 14px; color: var(--mn-text-3); text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color var(--mn-dur-hover) var(--mn-ease), border-color var(--mn-dur-hover) var(--mn-ease);
+}
+.tabs a:hover { color: var(--mn-text); }
+.tabs a[aria-current] { color: var(--mn-text); border-bottom-color: var(--mn-accent); }
+@media (max-width: 560px) {
+  .top-meta { display: none; }
+  .tabs { margin-left: auto; margin-right: -12px; }
+}
+
+/* --- Recetario --- */
+.filters[hidden] { display: none; }
+.chip-n { margin-left: 8px; font-size: 12px; color: var(--mn-text-muted); font-variant-numeric: tabular-nums; }
+.chip[aria-pressed="true"] .chip-n { color: var(--mn-accent); }
+.segmented--3 { grid-template-columns: repeat(3, 1fr); }
+
+.ing--plain li::before { border-color: var(--mn-line-hover); }
+.ing--plain { color: var(--mn-text-2); }
+.source {
+  display: inline-flex; align-items: center; min-height: 44px; margin-top: 16px;
+  font-size: 14px; color: var(--mn-accent); text-decoration: none;
+}
+.source:hover { color: var(--mn-accent-link-hover); text-decoration: underline; text-underline-offset: 3px; }
+
+/* --- Paginación --- */
+.pager {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--mn-line);
+}
+.pager-pos { font-size: 13px; color: var(--mn-text-muted); font-variant-numeric: tabular-nums; }
+.pager-btn {
+  min-height: 44px; padding: 0 18px;
+  border: 1px solid var(--mn-line-strong); border-radius: var(--mn-radius-sharp);
+  background: transparent; color: var(--mn-text); font-size: 14px; cursor: pointer;
+  transition: border-color var(--mn-dur-hover) var(--mn-ease), color var(--mn-dur-hover) var(--mn-ease), transform 140ms var(--mn-ease);
+}
+.pager-btn:hover:not(:disabled) { border-color: var(--mn-accent); color: var(--mn-accent); }
+.pager-btn:active:not(:disabled) { transform: scale(var(--mn-press-scale)); }
+.pager-btn:disabled { color: var(--mn-text-index); cursor: default; }
+.ing .ing-sub { margin-top: 6px; font-size: 13px; color: var(--mn-text-muted); }
+.ing .ing-sub::before { display: none; }

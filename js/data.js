@@ -351,3 +351,26 @@ const CANT = {
   'caldo-queso': 'papa:3 pzas|jitomate:2 pzas|poblano:3 pzas|cebolla:½ pza|queso_fresco:250 g',
 };
 for (const r of RECETAS) r.cant = Object.fromEntries((CANT[r.id] ?? '').split('|').filter(Boolean).map(p => p.split(':')));
+
+export const CATEGORIAS = [
+  { id: 'comida', nombre: 'Guisados y platos fuertes' },
+  { id: 'desayuno', nombre: 'Desayunos y huevos' },
+  { id: 'antojito', nombre: 'Antojitos' },
+  { id: 'sopa', nombre: 'Sopas y caldos' },
+  { id: 'guarnicion', nombre: 'Guarniciones y ensaladas' },
+  { id: 'postre', nombre: 'Postres y dulces' },
+  { id: 'bebida', nombre: 'Bebidas' },
+];
+
+// Tipo de las recetas de la casa; las que no aparecen aquí son guisados.
+const TIPO = {
+  desayuno: 'huevos-mexicana huevos-chorizo huevos-salsa chilaquiles-verdes chilaquiles-rojos molletes ejotes-huevo huevo-salchicha huevo-jamon machaca-huevo huevos-rancheros',
+  antojito: 'quesadillas enfrijoladas entomatadas tacos-dorados sopes gorditas enchiladas-verdes enchiladas-nortenas enmoladas flautas tacos-bistec burritos-frijol burritos-machaca sincronizadas tostadas-sencillas',
+  sopa: 'sopa-fideo sopa-lentejas caldo-pollo caldo-res sopa-tortilla mole-olla pozole caldo-tlalpeno sopa-codito sopa-verduras sopa-elote caldo-queso',
+  guarnicion: 'arroz-rojo frijoles-olla arroz-blanco frijoles-charros ensalada-nopales platanos-crema espagueti-verde espagueti-rojo',
+};
+const tipoDe = Object.fromEntries(Object.entries(TIPO).flatMap(([cat, ids]) => ids.split(' ').map(id => [id, cat])));
+for (const r of RECETAS) r.cat = tipoDe[r.id] ?? 'comida';
+
+import { EXCELSIOR } from './excelsior.js';
+RECETAS.push(...EXCELSIOR);
