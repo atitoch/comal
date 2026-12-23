@@ -1,5 +1,5 @@
-import { GRUPOS, INGREDIENTES, RECETAS, GANAS, LO_DE_SIEMPRE, CATEGORIAS } from './data.js?v=5';
-import { sugerir, evaluar, buscar, recetario, paginar } from './logic.js?v=5';
+import { GRUPOS, GRUPOS_MAS, INGREDIENTES, RECETAS, GANAS, LO_DE_SIEMPRE, CATEGORIAS } from './data.js?v=6';
+import { sugerir, evaluar, buscar, recetario, paginar } from './logic.js?v=6';
 
 const KEY = 'comal:v1';
 const POR_PAGINA = 12;
@@ -41,11 +41,18 @@ $('ganas').innerHTML = GANAS.map(g => `
 document.querySelector(`input[name="modo"][value="${state.comprar ? 'comprar' : 'solo'}"]`).checked = true;
 $('presupuesto').value = state.presupuesto;
 
-$('despensa').innerHTML = GRUPOS.map(g => `
+const grupo = g => `
   <div class="group" role="group" aria-labelledby="g-${g.id}">
     <p class="group-name" id="g-${g.id}">${g.nombre}</p>
     <div class="chips">${g.items.map(([id, n]) => `<button type="button" class="chip" data-id="${id}" aria-pressed="false">${n}</button>`).join('')}</div>
-  </div>`).join('');
+  </div>`;
+const mas = GRUPOS_MAS.flatMap(g => g.items.map(([id]) => id));
+// Lo menos común va plegado; se abre solo si ya tienes algo marcado ahí
+$('despensa').innerHTML = GRUPOS.map(grupo).join('') + `
+  <details class="more" ${mas.some(id => state.tengo.has(id)) ? 'open' : ''}>
+    <summary>Más ingredientes<span class="chip-n">${mas.length}</span></summary>
+    ${GRUPOS_MAS.map(grupo).join('')}
+  </details>`;
 
 // --- Filtros del recetario ---
 const conteo = c => RECETAS.filter(r => c === 'todas' || r.cat === c).length;

@@ -361,3 +361,21 @@ input[type="range"]:disabled { cursor: not-allowed; }
 .pager-btn:disabled { color: var(--mn-text-index); cursor: default; }
 .ing .ing-sub { margin-top: 6px; font-size: 13px; color: var(--mn-text-muted); }
 .ing .ing-sub::before { display: none; }
+
+/* --- Más ingredientes (plegado) --- */
+.more { margin-top: 20px; border-top: 1px solid var(--mn-line); }
+.more summary {
+  display: flex; align-items: center; min-height: 48px; cursor: pointer; list-style: none;
+  font-size: 14px; color: var(--mn-accent);
+}
+.more summary::-webkit-details-marker { display: none; }
+.more summary::after {
+  content: ''; width: 8px; height: 8px; margin-left: auto;
+  border-right: 1px solid currentColor; border-bottom: 1px solid currentColor;
+  margin-right: 4px; transform: translateY(-3px) rotate(45deg); transition: transform 300ms var(--mn-ease);
+}
+.more[open] summary::after { transform: translateY(2px) rotate(-135deg); }
+.more summary:hover { color: var(--mn-accent-link-hover); }
+.more summary:focus-visible { outline: 1px solid var(--mn-accent); outline-offset: 3px; }
+.more > .group:first-of-type { margin-top: 8px; }
+@media (prefers-reduced-motion: reduce) { .more summary::after { transition: none; } }

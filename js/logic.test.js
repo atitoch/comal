@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { sugerir } from './logic.js';
-import { RECETAS, INGREDIENTES, GRUPOS, CATEGORIAS } from './data.js';
+import { RECETAS, INGREDIENTES, GRUPOS, GRUPOS_MAS, CATEGORIAS } from './data.js';
 
 // Los datos no tienen ingredientes sin precio ni recetas rotas
 for (const r of RECETAS) {
@@ -16,7 +16,7 @@ for (const r of RECETAS) {
   for (const id of Object.keys(r.cant)) assert.ok(r.req.includes(id) || r.opc.includes(id), `${r.id}: cantidad de ${id} que no está en la receta`);
 }
 assert.equal(new Set(RECETAS.map(r => r.id)).size, RECETAS.length, 'ids repetidos');
-assert.equal(GRUPOS.flatMap(g => g.items).length, Object.keys(INGREDIENTES).length, 'ingrediente repetido');
+assert.equal([...GRUPOS, ...GRUPOS_MAS].flatMap(g => g.items).length, Object.keys(INGREDIENTES).length, 'ingrediente repetido');
 
 const base = { ganas: 1, comprar: false, presupuesto: 0 };
 const tengo = new Set(['huevo', 'jitomate', 'cebolla', 'serrano']);
