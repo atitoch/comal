@@ -1,5 +1,5 @@
-import { GRUPOS, GRUPOS_MAS, INGREDIENTES, RECETAS, GANAS, LO_DE_SIEMPRE, CATEGORIAS } from './data.js?v=7';
-import { sugerir, evaluar, buscar, recetario, paginar } from './logic.js?v=7';
+import { GRUPOS, GRUPOS_MAS, INGREDIENTES, RECETAS, GANAS, LO_DE_SIEMPRE, CATEGORIAS } from './data.js?v=8';
+import { sugerir, evaluar, buscar, recetario, paginar } from './logic.js?v=8';
 
 const KEY = 'comal:v1';
 const POR_PAGINA = 12;
